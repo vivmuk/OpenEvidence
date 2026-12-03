@@ -4,14 +4,22 @@
 # Installed as .git/hooks/pre-commit (see scripts/install_hooks.sh).
 #
 # Runs on EVERY commit to this repo, including the ones made by the daily and
-# weekly research jobs. Four jobs, in this order:
+# weekly research jobs. Six steps, in this order:
 #
 #   1. Auto-heal the research/benchmark data (merge duplicates, backfill ids,
-#      normalise dates) and the site prose (em-dashes are banned by the design
-#      doctrine).
-#   2. Refresh the derived front-end data (signals, search index, scoreboard,
-#      matrix diff, and the metrics/stat layer) from the healed sources.
-#   3. Validate, and block the commit if the data is still broken.
+#      normalise dates), the site prose (em-dashes are banned by the design
+#      doctrine) and missing separating commas in the JS data files.
+#   2. Parse-check every data/*.js. A file that does not parse never defines
+#      its data variable, so its page renders an EMPTY section - this gate
+#      runs BEFORE the derived rebuild so a syntax error is reported as itself
+#      rather than as a downstream crash.
+#   3. Refresh the derived front-end data (signals, search index, scoreboard,
+#      matrix diff, the metrics/stat layer and the semantic chat index) from
+#      the healed sources.
+#   4. Validate, and block the commit if the data is still broken.
+#   5. Render every page that reads a data file, and block if a section would
+#      come out empty.
+#   6. Reject root-relative asset paths.
 #
 # Order matters. The healers change research.json and benchmarks.json (dedupe
 # merges records, so counts shrink), and every derived file is a projection of
@@ -58,14 +66,62 @@ if [ "$DATA_CHANGED" -eq 1 ]; then
     python3 scripts/fix_copy_tells.py --apply >/dev/null 2>&1 || true
   fi
 
+
   # Re-stage anything the healers rewrote.
   git add data/research.json data/benchmarks.json 2>/dev/null || true
   git add '*.html' 'data/*.js' 2>/dev/null || true
   git add data/*.csv data/*.json 2>/dev/null || true
 fi
 
+# Auto-heal missing separating commas in the JS data files. A tracker append
+# that lands without the comma between it and the previous entry stops the
+# file parsing - and a file that does not parse never defines its data
+# variable, so the page renders an EMPTY section with no error anywhere.
+#
+# This runs on EVERY commit, not only when research.json or benchmarks.json
+# changed: the files it guards (timeline.js, emergingTrends.js, globalMatrix.js,
+# regulatory.js, ...) are written by other tracker jobs. It only writes when it
+# actually finds a missing comma, so it is free otherwise.
+if [ -f scripts/fix_data_commas.py ] && command -v python3 >/dev/null 2>&1; then
+  python3 scripts/fix_data_commas.py >/tmp/oe-commas.out 2>&1 || true
+  if grep -q "^fixed " /tmp/oe-commas.out 2>/dev/null; then
+    cat /tmp/oe-commas.out >&2
+    git add data/*.js 2>/dev/null || true
+  fi
+fi
+
 # --------------------------------------------------------------------------
-# 2. Regenerate the derived front-end data from the healed sources
+# 2. Parse-check the data files. Block on real errors.
+# --------------------------------------------------------------------------
+# validate_data.py only covers research.json and benchmarks.json. A tracker
+# data file with a syntax error (e.g. a missing trailing comma) passes that
+# check, because nothing ever parses it as JavaScript -- and a file that
+# fails to parse never defines its data variable, so the page renders an
+# EMPTY section with no error anywhere. That shipped twice on global.html
+# (globalTimeline.js, emergingTrends.js and globalMatrix.js, Oct 30 2026).
+# node --check is the only thing that catches it.
+JS_BAD=""
+for f in data/*.js; do
+  [ -e "$f" ] || continue
+  if ! node --check "$f" >/tmp/oe-jscheck.out 2>&1; then
+    JS_BAD="$JS_BAD $f"
+  fi
+done
+if [ -n "$JS_BAD" ]; then
+  echo "" >&2
+  echo "┌──────────────────────────────────────────────────────────────┐" >&2
+  echo "│  COMMIT BLOCKED - OpenEvidence data file has a syntax error   │" >&2
+  echo "└──────────────────────────────────────────────────────────────────────┘" >&2
+  for f in $JS_BAD; do echo "  $f" >&2; done
+  echo "" >&2
+  cat /tmp/oe-jscheck.out >&2
+  echo "The file must be valid JavaScript. A file that does not parse never" >&2
+  echo "defines its data variable, so the page renders an empty section." >&2
+  exit 1
+fi
+
+# --------------------------------------------------------------------------
+# 3. Regenerate the derived front-end data from the healed sources
 # --------------------------------------------------------------------------
 SRC_DATA="data/timeline.js data/competitors.js data/partners.js data/globalMatrix.js data/research.json data/benchmarks.json"
 DERIVED="data/signals.js data/search-index.js data/scoreboard.js data/matrix-changes.js data/matrix-history.json"
@@ -143,7 +199,7 @@ if [ -f scripts/sync_site.js ] && command -v node >/dev/null 2>&1; then
 fi
 
 # --------------------------------------------------------------------------
-# 3. Validate. Block on real errors.
+# 4. Validate. Block on real errors.
 # --------------------------------------------------------------------------
 if [ "$DATA_CHANGED" -eq 1 ]; then
   if ! python3 scripts/validate_data.py --quiet >/tmp/oe-validate.out 2>&1; then
@@ -161,7 +217,7 @@ if [ "$DATA_CHANGED" -eq 1 ]; then
 fi
 
 # --------------------------------------------------------------------------
-# 4b. Every page that renders from a data file must actually render.
+# 5. Every page that renders from a data file must actually render.
 # --------------------------------------------------------------------------
 # A whole family of silent failures: the tracker jobs rewrite data files, and
 # a page renderer that expects one shape will throw and render an EMPTY
@@ -190,7 +246,7 @@ if [ -f scripts/check_pages_render.js ] && command -v node >/dev/null 2>&1; then
 fi
 
 # --------------------------------------------------------------------------
-# 5. Reject root-relative asset paths. Block on real errors.
+# 6. Reject root-relative asset paths. Block on real errors.
 # --------------------------------------------------------------------------
 # The site has TWO deployments: Railway (primary) serves it from the domain
 # root, GitHub Pages (fallback) serves it from the /OpenEvidence/ subpath.
@@ -217,36 +273,6 @@ if [ -n "$ROOTREL" ]; then
   echo "" >&2
   echo "Use a relative path so the site works both at a domain root" >&2
   echo "(Railway) and under a subpath (GitHub Pages -> /OpenEvidence/)." >&2
-  exit 1
-fi
-
-# --------------------------------------------------------------------------
-# 6. Parse-check the data files. Block on real errors.
-# --------------------------------------------------------------------------
-# validate_data.py only covers research.json and benchmarks.json. A tracker
-# data file with a syntax error (e.g. a missing trailing comma) passes that
-# check, because nothing ever parses it as JavaScript -- and a file that
-# fails to parse never defines its data variable, so the page renders an
-# EMPTY section with no error anywhere. That shipped twice on global.html
-# (globalTimeline.js, emergingTrends.js and globalMatrix.js, Oct 30 2026).
-# node --check is the only thing that catches it.
-JS_BAD=""
-for f in data/*.js; do
-  [ -e "$f" ] || continue
-  if ! node --check "$f" >/tmp/oe-jscheck.out 2>&1; then
-    JS_BAD="$JS_BAD $f"
-  fi
-done
-if [ -n "$JS_BAD" ]; then
-  echo "" >&2
-  echo "┌──────────────────────────────────────────────────────────────┐" >&2
-  echo "│  COMMIT BLOCKED - OpenEvidence data file has a syntax error   │" >&2
-  echo "└──────────────────────────────────────────────────────────────────────┘" >&2
-  for f in $JS_BAD; do echo "  $f" >&2; done
-  echo "" >&2
-  cat /tmp/oe-jscheck.out >&2
-  echo "The file must be valid JavaScript. A file that does not parse never" >&2
-  echo "defines its data variable, so the page renders an empty section." >&2
   exit 1
 fi
 

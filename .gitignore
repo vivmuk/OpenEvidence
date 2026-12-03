@@ -14,3 +14,8 @@ data/*.bak
 # verifier output
 .verify/artifacts/
 .cache/
+
+# Scratch helpers a tracker job may leave behind - they are debugging
+# tools, not site content, and should not be published.
+check_syntax.js
+fix_commas.py
