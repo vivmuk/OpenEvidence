@@ -565,6 +565,20 @@
       "type": "Content · Cochrane Database of Systematic Reviews, Cochrane Clinical Answers",
       "date": "Nov 16, 2026",
       "url": "https://www.abridge.com/press-release/abridge-wiley-cochrane-partnership",
+      "new": false
+    },
+    {
+      "name": "MemorialCare",
+      "type": "Health system · 4 hospitals, 200+ sites, LA/Orange County, Visit Dx",
+      "date": "Dec 2, 2026",
+      "url": "https://www.abridge.com/blog/visit-dx-at-memorialcare",
+      "new": true
+    },
+    {
+      "name": "Adventist Health",
+      "type": "Health system · skipped pilot, clinician self-nomination model",
+      "date": "Nov 29, 2026",
+      "url": "https://case-studies.ai/case-studies/document-intelligence/DI-085-ambient-clinical-documentation-adventist-health/",
       "new": true
     }
   ],
@@ -644,6 +658,42 @@
   ],
   "timeline": [
     {
+      "date": "2026-12-03",
+      "cat": "Competitor",
+      "title": "MedCity News: Ambience Healthcare Bets on Care Orchestration Over Scribing",
+      "desc": "MedCity News publishes an in-depth interview with Ambience Healthcare CEO Nikhil Buduma, who argues the company's deep Epic integration and underlying platform layer differentiate it from Abridge, Suki, Nabla, and Nuance. Buduma frames Ambience as building care orchestration rather than a recording device, positioning the company for health system success beyond ambient note generation. The piece signals competitor positioning shifting from note quality to workflow orchestration as the scribe market commoditizes.",
+      "src": "MedCity News",
+      "url": "https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/",
+      "new": true
+    },
+    {
+      "date": "2026-12-02",
+      "cat": "Partnership",
+      "title": "MemorialCare Deploys Visit Dx to Align Diagnoses Between Note and EHR",
+      "desc": "Abridge published a case study with Dr. Vinh Nguyen, CMIO of MemorialCare, a nonprofit integrated health system with four hospitals and 200+ sites in Los Angeles and Orange County. MemorialCare added Visit Dx in February 2026, eliminating double documentation by aligning EHR diagnoses with note language. Clinicians report fewer coding queries, reduced clicks, and less cognitive load, especially for last-minute 'doorknob diagnoses.' The case study is the first public confirmation that MemorialCare is an Abridge enterprise customer.",
+      "src": "Abridge",
+      "url": "https://www.abridge.com/blog/visit-dx-at-memorialcare",
+      "new": true
+    },
+    {
+      "date": "2026-12-02",
+      "cat": "Company",
+      "title": "PhysEmp Legal Analysis: Ambient Scribes in Court — Who Asked the Patient?",
+      "desc": "A legal analysis on PhysEmp synthesizes six sources from the week ending Dec 1, 2026, examining the class-action lawsuits against Dayton Children's Hospital and Allegheny Health Network over Abridge AI recordings. The piece argues every ambient AI scribe rollout depends on one sentence clinicians must say before the visit starts, and that courts will test whether health systems obtained informed consent for recording, transmission, and AI training. The analysis frames patient consent as the defining legal risk for the ambient AI category.",
+      "src": "PhysEmp",
+      "url": "https://www.physemp.com/blog/ambient-scribes-in-court-who-asked-the-patient/",
+      "new": true
+    },
+    {
+      "date": "2026-11-29",
+      "cat": "Partnership",
+      "title": "Adventist Health Skips Pilot, Lets Clinicians Self-Nominate for Abridge Ambient AI",
+      "desc": "A third-party case study on case-studies.ai reports that Adventist Health skipped the pilot phase and allowed clinicians to nominate themselves for Abridge's ambient AI scribe, which drafts visit notes clinicians send to the EHR with one click. The self-nomination model contrasts with Abridge's typical enterprise wave-based deployment. The case study is the first public confirmation that Adventist Health is an Abridge customer.",
+      "src": "case-studies.ai",
+      "url": "https://case-studies.ai/case-studies/document-intelligence/DI-085-ambient-clinical-documentation-adventist-health/",
+      "new": true
+    },
+    {
       "date": "2026-11-24",
       "cat": "Product",
       "title": "Abridge November 2026 Release: Impact Dashboard, Endocrinology Notes, Enhanced Pre-Visit Summaries, Inpatient Summaries in Haiku",
@@ -713,7 +763,7 @@
       "desc": "Modern Healthcare profiles CEO Shiv Rao on Abridge's strategic shift from ambient documentation toward a full clinical AI platform. Despite leading one of the most well-funded AI clinical documentation companies, Rao sees room for further growth and outlines the company's push into clinical decision support, revenue cycle, and agentic workflows that coordinate work across fragmented systems.",
       "src": "Modern Healthcare",
       "url": "https://www.modernhealthcare.com/health-tech/mh-abridge-shiv-rao-ai-scribing/",
-      "new": true
+      "new": false
     },
     {
       "date": "2026-11-16",
@@ -722,7 +772,7 @@
       "desc": "In a blog post titled Healthcare Is Presence, Shiv Rao revealed Abridge is building an enterprise-grade AI assistant that coordinates work across fragmented systems - entering registry data, calling pharmacies, navigating payer portals for prior auths, and scheduling follow-ups. The assistant tracks task completion, recognizes when work is unfinished, and brings clinicians back in when judgment is needed. Rao demoed the experience at Abridge's annual customer event in San Diego; it is live in early environments with select partners. The vision extends Abridge from documentation and CDS into autonomous clinical workflow coordination.",
       "src": "Abridge",
       "url": "https://www.abridge.com/blog/learning-health-system",
-      "new": true
+      "new": false
     },
     {
       "date": "2026-11-16",
@@ -731,7 +781,7 @@
       "desc": "Abridge announced a multi-year partnership with Wiley to license Cochrane's Database of Systematic Reviews (nearly 10,000 reviews) and Cochrane Clinical Answers (about 4,000) for use within the Abridge Assistant. Cochrane evidence will appear as concise, cited summaries alongside existing sources like UpToDate, NEJM, and JAMA. The deal adds a gold-standard evidence synthesis layer to Abridge's clinical decision support and positions Wiley's content in leading-edge healthcare AI workflows across 300+ U.S. health systems.",
       "src": "Abridge / BusinessWire",
       "url": "https://www.businesswire.com/news/home/20261116095169/en/Wiley-and-Abridge-Partner-to-Bring-the-Evidence-that-Informs-Clinical-Guidelines-Worldwide-into-the-Abridge-Assistant",
-      "new": true
+      "new": false
     },
     {
       "date": "2026-11-16",
@@ -740,7 +790,7 @@
       "desc": "Fierce Healthcare reports Abridge is building computer-use agents with OpenAI to help clinicians carry out care plans across applications without APIs - navigating EHRs, payer portals, and other software the way a human does. Abridge plans an inpatient use case where agents work concurrently on medication access and home health coordination using computer interaction alongside calls and messages. OpenAI's GPT-6 Astra model was evaluated on EHR inbox tasks: 99% of 325 reviewed tasks rated clinically safe, and physicians rated the model 'very helpful' or 'extremely helpful' in 93% of 646 assessments. CVS Health, Cigna Healthcare, and Ambience are also collaborating with OpenAI on computer-use agents for referrals, prior authorizations, and care coordination.",
       "src": "Fierce Healthcare",
       "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/hlth26-cvs-health-cigna-and-ambience-collaborating-openai-test-computer-use",
-      "new": true
+      "new": false
     },
     {
       "date": "2026-11-13",
@@ -749,7 +799,7 @@
       "desc": "Abridge and the National Association of Community Health Centers announced the Abridge Assistant will be available at no cost to 108,000 clinicians at all NACHC member community health centers, covering 52 million patients. The partnership marks Abridge's first move into the community health center segment and significantly expands its footprint beyond large enterprise health systems.",
       "src": "BusinessWire / Abridge",
       "url": "https://www.businesswire.com/news/home/20261113670286/en/Abridge-and-NACHC-Making-the-Abridge-Assistant-Available-to-108000-Community-Health-Center-Clinicians",
-      "new": true
+      "new": false
     },
     {
       "date": "2026-11-13",
@@ -758,7 +808,7 @@
       "desc": "Abridge CEO Shiv Rao told the Lightspeed podcast that ambient note-taking was never the endgame - it was the entry point into an AI-native health system. Rao said the Abridge Assistant now reads charts before visits, files prior authorizations on its own, and flags patients who may qualify for clinical trials. He was blunt about clinicians being the bottleneck on shipping speed, signaling that Abridge's roadmap is shifting from documentation toward autonomous clinical workflow agents.",
       "src": "Techflier / Lightspeed Podcast",
       "url": "https://techflier.com/2026/11/13/abridges-founder-on-why-the-ai-scribe-was-only-a-wedge/",
-      "new": true
+      "new": false
     },
     {
       "date": "2026-11-12",
@@ -767,7 +817,7 @@
       "desc": "Abridge announced support for Local Pathways, a new capability within the Abridge Assistant that surfaces a health system's own care plans and clinical guidance alongside published medical literature. The feature cites the original pathway document and operates within existing security frameworks. UC Irvine Health and Dayton Children's Hospital are cited as design partners. The move positions Abridge's knowledge layer as a governance asset for health systems.",
       "src": "Abridge / The Health Tech Signal",
       "url": "https://www.abridge.com/press-release/local-pathways-abridge-assistant",
-      "new": true
+      "new": false
     },
     {
       "date": "2026-11-12",
@@ -776,7 +826,7 @@
       "desc": "A legal analysis on LexBlog examines the class-action lawsuit against Allegheny Health Network over Abridge AI recordings, arguing that patient disclosure must explain what is recorded, who receives it, and how it may be used - not simply that an AI tool is involved. The piece frames the case as a practical compliance lesson for health systems adopting ambient AI: consent forms and verbal notices must cover data flows to third parties like Abridge, not just the fact of recording.",
       "src": "LexBlog",
       "url": "https://www.lexblog.com/2026/11/12/ai-in-the-exam-room-patient-consent-is-more-than-a-notice/",
-      "new": true
+      "new": false
     },
     {
       "date": "2026-11-09",
@@ -785,7 +835,7 @@
       "desc": "Abridge released Visit Dx enhancements that let clinicians organize diagnoses under problem headers so the assessment reads the way clinicians think, search and replace diagnoses without leaving the note, and refine diagnoses with specificity modifiers like laterality and acuity. The update reduces back-and-forth between the note and the problem list and moves diagnosis refinement into the documentation workflow itself.",
       "src": "Abridge / LinkedIn",
       "url": "https://www.linkedin.com/posts/abridgehq_new-abridge-visit-dx-enhancements-give-clinicians-activity-7525593317217255425-gVyy",
-      "new": true
+      "new": false
     },
     {
       "date": "2026-11-10",
@@ -803,7 +853,7 @@
       "desc": "Abridge and the National Association of Community Health Centers (NACHC) announced the Abridge Assistant will be available at no cost to 108,000 clinicians at all NACHC member community health centers, serving approximately 52 million patients - nearly one in seven Americans and one in three rural residents. Clinicians can use the Assistant for clinical decision support with cited evidence regardless of whether they use Abridge's documentation product. CEO Shiv Rao framed it as expanding access and equity through AI. NACHC's Sean Roddy cited the partnership's potential to put practical AI tools within reach of more community health center clinicians.",
       "src": "Abridge",
       "url": "https://www.abridge.com/press-release/abridge-national-association-community-health-centers",
-      "new": true
+      "new": false
     },
     {
       "date": "2026-10-07",
@@ -821,7 +871,7 @@
       "desc": "Machine.net reports that Abridge (valued at $5.3B) and Heidi Health (Australian rival valued at A$1.26B) both cut staff within days of each other, signaling a consolidation phase in the ambient AI scribe market. The analysis ties the dual layoffs to Epic native AI charting tool compressing the standalone scribe market, with hospital procurement cycles slowing as EHR-bundled alternatives reduce willingness to pay for third-party tools. The piece frames this as the most crowded corner of healthcare AI entering a shakeout.",
       "src": "Machine.net",
       "url": "https://machine.net/news/abridge-heidi-ai-medical-scribe-layoffs-epic-ai-charting-squeeze/",
-      "new": true
+      "new": false
     },
     {
       "date": "2026-11-09",
@@ -1597,7 +1647,23 @@
     {
       "name": "Bloomberg Law - Dayton Children's Hospital sued over Abridge AI recordings of minors (Nov 20, 2026)",
       "url": "https://news.bloomberglaw.com/business-and-practice/hospital-sued-over-using-child-patient-recordings-to-train-ai"
+    },
+    {
+      "name": "Abridge - MemorialCare Visit Dx case study (Dec 2, 2026)",
+      "url": "https://www.abridge.com/blog/visit-dx-at-memorialcare"
+    },
+    {
+      "name": "case-studies.ai - Adventist Health ambient AI scribe deployment (Nov 29, 2026)",
+      "url": "https://case-studies.ai/case-studies/document-intelligence/DI-085-ambient-clinical-documentation-adventist-health/"
+    },
+    {
+      "name": "PhysEmp - Ambient scribes in court legal analysis (Dec 2, 2026)",
+      "url": "https://www.physemp.com/blog/ambient-scribes-in-court-who-asked-the-patient/"
+    },
+    {
+      "name": "MedCity News - Ambience Healthcare care orchestration (Dec 3, 2026)",
+      "url": "https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/"
     }
   ],
-  "updated": "2026-11-26"
+  "updated": "2026-12-03"
 }

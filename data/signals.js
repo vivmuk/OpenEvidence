@@ -28,18 +28,6 @@ var signalsData = [
   "comparative": false
  },
  {
-  "date": "2026-11-16",
-  "cat": "Partnership",
-  "title": "Apple and OpenEvidence launch health AI study app",
-  "desc": "Apple partners with OpenEvidence to launch a U.S. study app letting users ask health questions answered from clinical literature (NEJM, JAMA, Nature), seeking up to 200,000 participants over 12+ months. Requires iPhone 15+, iOS 26, Apple Intelligence; HealthKit data optional; answers rated and feedb",
-  "src": "AI123",
-  "url": "https://ai123.com/newshub/18263",
-  "score": 91,
-  "confidence": "reported",
-  "competitors": [],
-  "comparative": false
- },
- {
   "date": "2026-06-23",
   "cat": "Media",
   "title": "Nature Medicine Study: General-Purpose LLMs Outperform Specialized Clinical AI",
@@ -93,6 +81,18 @@ var signalsData = [
   "competitors": [
    "Elsevier"
   ],
+  "comparative": false
+ },
+ {
+  "date": "2026-11-16",
+  "cat": "Partnership",
+  "title": "Apple and OpenEvidence launch health AI study app",
+  "desc": "Apple partners with OpenEvidence to launch a U.S. study app letting users ask health questions answered from clinical literature (NEJM, JAMA, Nature), seeking up to 200,000 participants over 12+ months. Requires iPhone 15+, iOS 26, Apple Intelligence; HealthKit data optional; answers rated and feedb",
+  "src": "AI123",
+  "url": "https://ai123.com/newshub/18263",
+  "score": 87,
+  "confidence": "reported",
+  "competitors": [],
   "comparative": false
  },
  {
@@ -336,36 +336,12 @@ var signalsData = [
   "comparative": false
  },
  {
-  "date": "2026-11-19",
+  "date": "2026-12-01",
   "cat": "Partnership",
-  "title": "OpenEvidence partners with Oncology Brothers for community oncology expertise",
-  "desc": "The Oncology Brothers (@OncBrothers) announced a partnership with OpenEvidence to incorporate expert quotes and community practices 'in the right context, especially where data is limited.' They emphasized collaboration: 'It's not AI vs us, but how we incorporate these tools together to deliver bett",
-  "src": "X/Twitter",
-  "url": "https://x.com/OncBrothers/status/2123230104155238862",
-  "score": 81,
-  "confidence": "reported",
-  "competitors": [],
-  "comparative": false
- },
- {
-  "date": "2026-11-16",
-  "cat": "Partnership",
-  "title": "Every Cure and OpenEvidence partner for drug repurposing",
-  "desc": "Every Cure nonprofit biotech partners with OpenEvidence to turn existing medicines into new treatments for patients who have run out of options. Focus on areas where no commercial incentive to repurpose. Connects Every Cure AI engine with OpenEvidence models and nationwide physician reach.",
-  "src": "BusinessWire",
-  "url": "https://www.openevidence.com/announcements/every-cure-and-openevidence-partner-to-repurpose-drugs-where-commercial-incentives-fall-short",
-  "score": 81,
-  "confidence": "confirmed",
-  "competitors": [],
-  "comparative": false
- },
- {
-  "date": "2026-11-16",
-  "cat": "Partnership",
-  "title": "Every Cure and OpenEvidence Partner to Repurpose Drugs Where Commercial Incentives Fall Short",
-  "desc": "Every Cure, a nonprofit biotech organization dedicated to saving and improving lives through drug repurposing, partnered with OpenEvidence to turn existing medicines into new treatments for patients who have run out of options. The collaboration connects Every Cure's AI-driven engine with OpenEviden",
+  "title": "American College of Surgeons and OpenEvidence launch landmark collaboration for surgical care",
+  "desc": "ACS and OpenEvidence announce a landmark collaboration to bring ACS surgical guidelines, quality standards, and educational resources into OpenEvidence. When relevant to a clinician's question, OpenEvidence surfaces ACS guidance, education resources and peer-reviewed literature, cited and linked str",
   "src": "OpenEvidence",
-  "url": "https://www.openevidence.com/announcements/every-cure-and-openevidence-partner-to-repurpose-drugs-where-commercial-incentives-fall-short",
+  "url": "https://www.openevidence.com/announcements/american-college-of-surgeons-and-openevidence-launch-landmark-collaboration-to-advance-surgical-care-through-personalized-medical-education",
   "score": 81,
   "confidence": "confirmed",
   "competitors": [],
@@ -416,6 +392,42 @@ var signalsData = [
   "url": "https://www.cnbc.com/2025/02/19/ai-startup-openevidence-secures-sequoia-funding-1-billion-valuation.html",
   "score": 79,
   "confidence": "reported",
+  "competitors": [],
+  "comparative": false
+ },
+ {
+  "date": "2026-11-19",
+  "cat": "Partnership",
+  "title": "OpenEvidence partners with Oncology Brothers for community oncology expertise",
+  "desc": "The Oncology Brothers (@OncBrothers) announced a partnership with OpenEvidence to incorporate expert quotes and community practices 'in the right context, especially where data is limited.' They emphasized collaboration: 'It's not AI vs us, but how we incorporate these tools together to deliver bett",
+  "src": "X/Twitter",
+  "url": "https://x.com/OncBrothers/status/2123230104155238862",
+  "score": 77,
+  "confidence": "reported",
+  "competitors": [],
+  "comparative": false
+ },
+ {
+  "date": "2026-11-16",
+  "cat": "Partnership",
+  "title": "Every Cure and OpenEvidence partner for drug repurposing",
+  "desc": "Every Cure nonprofit biotech partners with OpenEvidence to turn existing medicines into new treatments for patients who have run out of options. Focus on areas where no commercial incentive to repurpose. Connects Every Cure AI engine with OpenEvidence models and nationwide physician reach.",
+  "src": "BusinessWire",
+  "url": "https://www.openevidence.com/announcements/every-cure-and-openevidence-partner-to-repurpose-drugs-where-commercial-incentives-fall-short",
+  "score": 77,
+  "confidence": "confirmed",
+  "competitors": [],
+  "comparative": false
+ },
+ {
+  "date": "2026-11-16",
+  "cat": "Partnership",
+  "title": "Every Cure and OpenEvidence Partner to Repurpose Drugs Where Commercial Incentives Fall Short",
+  "desc": "Every Cure, a nonprofit biotech organization dedicated to saving and improving lives through drug repurposing, partnered with OpenEvidence to turn existing medicines into new treatments for patients who have run out of options. The collaboration connects Every Cure's AI-driven engine with OpenEviden",
+  "src": "OpenEvidence",
+  "url": "https://www.openevidence.com/announcements/every-cure-and-openevidence-partner-to-repurpose-drugs-where-commercial-incentives-fall-short",
+  "score": 77,
+  "confidence": "confirmed",
   "competitors": [],
   "comparative": false
  },
@@ -727,18 +739,6 @@ var signalsData = [
   "src": "OpenEvidence",
   "url": "https://www.openevidence.com/announcements/sutter-health-collaborates-with-openevidence-to-bring-evidence-based-ai-powered-insights-into-physician-workflows",
   "score": 77,
-  "confidence": "confirmed",
-  "competitors": [],
-  "comparative": false
- },
- {
-  "date": "2026-11-11",
-  "cat": "Product",
-  "title": "OpenEvidence launches Access Intelligence for medication affordability and access",
-  "desc": "Suite of tools showing clinicians copay savings, patient assistance programs, enrollment and prior authorization steps. Brings cost and coverage answers into the clinical conversation.",
-  "src": "BusinessWire",
-  "url": "https://www.businesswire.com/news/home/20261111598134/en/",
-  "score": 73,
   "confidence": "confirmed",
   "competitors": [],
   "comparative": false
