@@ -162,4 +162,6 @@ var phaSourcesData = [
   {name:"Business Wire / Holistic - Free health guide via text (Dec 1, 2026)", url:"https://www.businesswire.com/news/home/20261124490660/en/No-New-App-No-Wearable-No-Blood-Draw-Holistic-Launches-a-Free-Health-Guide-You-Just-Text"},
   {name:"PR Newswire / Carrot - Good Answers AI agent for women's health (Dec 1, 2026)", url:"https://www.prnewswire.com/news-releases/carrot-launches-good-answers-an-ai-agent-that-finds-and-grades-clinical-evidence-to-deliver-the-most-trusted-responses-to-womens-health-questions--starting-with-pregnancy-and-postpartum-302953255.html"},
   {name:"Springer / Discover Medicine - Framework for evaluating LLM health info for safe patient action (Nov 28, 2026)", url:"https://link.springer.com/article/10.1007/s44337-026-00760-z"},
+  {name:"arXiv - CareHarness: Biopsychosocial Clinical Reasoning Harness for Longitudinal Healthcare Agents (Dec 2, 2026)", url:"https://arxiv.org/abs/2612.03330"},
+  {name:"AllAIWear - AI fitness coaches compared: WHOOP, Google, Oura, Apple, Garmin, Samsung (Dec 1, 2026)", url:"https://allaiwear.com/guides/ai-fitness-coaches-compared/"},
 ];
