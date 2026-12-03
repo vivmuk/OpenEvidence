@@ -338,8 +338,8 @@ var signalsData = [
  {
   "date": "2026-12-01",
   "cat": "Partnership",
-  "title": "American College of Surgeons and OpenEvidence launch landmark collaboration for surgical care",
-  "desc": "ACS and OpenEvidence announce a landmark collaboration to bring ACS surgical guidelines, quality standards, and educational resources into OpenEvidence. When relevant to a clinician's question, OpenEvidence surfaces ACS guidance, education resources and peer-reviewed literature, cited and linked str",
+  "title": "American College of Surgeons and OpenEvidence Launch Landmark Collaboration to Advance Surgical Care Through Personalized Medical Education",
+  "desc": "The American College of Surgeons (ACS), the world's largest organization of surgeons, and OpenEvidence announced a landmark collaboration to bring ACS surgical knowledge and resources into OpenEvidence. The platform will surface ACS content including guidelines, quality standards, and educational re",
   "src": "OpenEvidence",
   "url": "https://www.openevidence.com/announcements/american-college-of-surgeons-and-openevidence-launch-landmark-collaboration-to-advance-surgical-care-through-personalized-medical-education",
   "score": 81,

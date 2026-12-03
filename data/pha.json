@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-03",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -22,6 +22,24 @@
     "safety": "independent coverage reported safety gaps in a meaningful share of generated summaries"
   },
   "timeline": [
+    {
+      "date": "2026-12-01",
+      "cat": "Product",
+      "title": "Holistic Launches Free Health Guide That Lives in iMessage and Google Messages",
+      "desc": "Holistic launched a free personal health guide that works through iMessage and Google Messages with no app, wearable, or blood draw required. The AI guide looks at the whole person, gives next best steps grounded in more than 2 million research papers, and helps people act across labs, supplements, doctors, nutrition and lifestyle, then checks in. Represents the messaging-native, zero-friction design pattern for personal health agents: meet users where they already are rather than requiring a new download or device. Vendor claim: health guide, not a medical device.",
+      "src": "Business Wire / Holistic",
+      "url": "https://www.businesswire.com/news/home/20261124490660/en/No-New-App-No-Wearable-No-Blood-Draw-Holistic-Launches-a-Free-Health-Guide-You-Just-Text",
+      "new": true
+    },
+    {
+      "date": "2026-12-01",
+      "cat": "Product",
+      "title": "Carrot Launches 'Good Answers' AI Agent for Women's Health, Starting with Pregnancy and Postpartum",
+      "desc": "Carrot, the global fertility and family care company, launched Good Answers, a first-of-its-kind conversational AI agent for maternal health with persistent context, predictive capabilities, and hyper-personalized support. The agent finds and grades clinical evidence to deliver trusted responses to women's health questions, starting with pregnancy and postpartum. Represents the condition-specific, evidence-graded design pattern for personal health agents in women's health, where the agent grounds its responses in graded clinical evidence rather than general knowledge. Vendor claim: AI companion for maternal health, not a medical device.",
+      "src": "PR Newswire / Carrot Fertility",
+      "url": "https://www.prnewswire.com/news-releases/carrot-launches-good-answers-an-ai-agent-that-finds-and-grades-clinical-evidence-to-deliver-the-most-trusted-responses-to-womens-health-questions--starting-with-pregnancy-and-postpartum-302953255.html",
+      "new": true
+    },
     {
       "date": "2026-11-25",
       "cat": "Regulatory",
@@ -64,8 +82,7 @@
       "title": "Red Teaming a Patient-Facing Clinical AI Platform: 2-Phase Prospective Study Shows Iterative Safety Improvement",
       "desc": "JMIR AI published a peer-reviewed 2-phase prospective simulation study of structured red teaming for PatientGPT (K Health), an EHR-integrated patient-facing clinical AI platform deployed at a single academic health system. Phase 1 enrolled 48 healthcare professionals across 6 randomized scenarios; high-risk failure rate was 30.2% vs 5.6% for medium-risk. After targeted remediation guided by phase 1 findings, phase 2 enrolled 27 additional participants across 8 high-risk scenarios; high-risk failure rate dropped to 8.5%, a 72% relative reduction. Residual failures clustered around triage calibration errors and scope violations. Demonstrates that structured iterative red teaming with a 5-domain safety rubric can drive measurable safety improvement in patient-facing clinical AI. Peer-reviewed.",
       "src": "JMIR AI",
-      "url": "https://ai.jmir.org/2026/1/e101912",
-      "new": true
+      "url": "https://ai.jmir.org/2026/1/e101912"
     },
     {
       "date": "2026-11-23",
@@ -82,8 +99,7 @@
       "title": "Moraph Maps Consumer Health Data Privacy Laws Outside HIPAA Across Six States as of November 2026",
       "desc": "Moraph Insights published a comprehensive state-by-state analysis finding six states with statutes protecting health data outside HIPAA as of November 14, 2026. Washington and Nevada have stand-alone acts in force since March 2024, Connecticut and Maryland include rules in their privacy acts, Vermont follows from January 2028, and Virginia covers only reproductive or sexual health information. Maps the fragmented regulatory landscape that consumer health AI products must navigate across US states.",
       "src": "Moraph Insights",
-      "url": "https://insights.moraph.com/states/consumer-health-data",
-      "new": true
+      "url": "https://insights.moraph.com/states/consumer-health-data"
     },
     {
       "date": "2026-11-11",
@@ -142,8 +158,7 @@
       "title": "iOS 27.3 Redesigned Apple Health App Requires AI-Compatible iPhone, Limiting Availability",
       "desc": "9to5Mac reports that iOS 27.3's all-new Apple Health app, built with Apple Intelligence at its core, will require an AI-compatible iPhone to run. The redesigned app features personalized insights, a Longevity tab, and Health Age scoring, but users with older iPhones that lack Apple Intelligence support will not have access. The requirement narrows the addressable audience for Apple's most significant health AI upgrade to date and raises questions about equitable access to AI-driven health features. Vendor claim: hardware requirement for AI features, not a medical device.",
       "src": "9to5Mac",
-      "url": "https://9to5mac.com/2026/11/17/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
-      "new": true
+      "url": "https://9to5mac.com/2026/11/17/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/"
     },
     {
       "date": "2026-11-16",
@@ -151,8 +166,7 @@
       "title": "Siri AI Confirmed to Access Health App Data in iOS 27.3 Beta 2",
       "desc": "iOS 27.3 beta 2, released November 16, enables Siri AI to access and answer questions about Health app data including sleep, workouts and other health metrics. Users can ask questions like 'How did I sleep last night?' and Siri AI will pull from the Health app to answer. This confirms the capability first leaked in beta 1 on November 11, marking the first time Siri AI can directly reason over a user's health data. Extends Apple Intelligence from the Health app to conversational health queries via Siri. Vendor claim: beta feature, not yet publicly released.",
       "src": "9to5Mac",
-      "url": "https://9to5mac.com/2026/11/16/siri-ai-health-app-questions-ios-27/",
-      "new": true
+      "url": "https://9to5mac.com/2026/11/16/siri-ai-health-app-questions-ios-27/"
     },
     {
       "date": "2026-11-16",
@@ -160,8 +174,7 @@
       "title": "Pear Health Labs Launches Pear Health Companion, an Agentic AI Platform for Health Plans",
       "desc": "Pear Health Labs launched Pear Health Companion, an agentic AI platform providing hyper-personalized, adaptive fitness and wellness coaching for health plan members. The patent-pending technology combines proprietary Training science with AI to help members preserve strength and stay on track amid rising GLP-1 treatment use, while showing data-backed client ROI. Represents the health-plan-channel agentic AI model for consumer health, where the agent serves the payer rather than the direct consumer. Vendor claim: adaptive coaching platform, not a medical device.",
       "src": "GlobeNewswire / Pear Health Labs",
-      "url": "https://www.globenewswire.com/news-release/2026/11/16/3403730/0/en/pear-health-labs-launches-pear-health-companion-an-agentic-ai-platform-for-health-plans-and-providers.html",
-      "new": true
+      "url": "https://www.globenewswire.com/news-release/2026/11/16/3403730/0/en/pear-health-labs-launches-pear-health-companion-an-agentic-ai-platform-for-health-plans-and-providers.html"
     },
     {
       "date": "2026-11-15",
@@ -169,8 +182,7 @@
       "title": "Apple Launches Health AI Usage Study App in Collaboration with OpenEvidence",
       "desc": "Apple announced the Apple Health AI Usage Study, a virtual research study and associated app designed to evaluate trust, comprehension, and real-world health AI engagement. The study app answers health questions using trusted medical research and is conducted in collaboration with OpenEvidence. Aims to inform the responsible design of health AI experiences by examining what drives user trust, response quality, comprehension, and everyday health actions. Represents Apple's first direct-to-consumer health AI study app, testing whether grounding AI responses in trusted medical research can build user trust before broader deployment. Vendor claim: research study, not a medical device.",
       "src": "Apple / ABC News",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/",
-      "new": true
+      "url": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/"
     },
     {
       "date": "2026-11-16",
@@ -178,8 +190,7 @@
       "title": "Lumeris Launches Tom Health, an AI-Powered Primary Care Team Member for Provider Organizations",
       "desc": "Lumeris launched Tom Health, a new company focused on addressing the primary care crisis in the United States. Tom, the company's AI-powered primary care team member, enables provider organizations to deliver more continuous, coordinated care to their patients. The launch addresses demand for primary care that is four times greater than the available supply of primary care physicians, with demand growing by 20% annually. Represents the provider-organization model for consumer health AI: the agent operates within existing care relationships rather than as a standalone consumer product. Vendor claim: AI-powered primary care support, not a replacement for medical care.",
       "src": "PR Newswire / Lumeris",
-      "url": "https://www.prnewswire.com/news-releases/tom-health-takes-on-the-us-primary-care-crisis-with-always-on-always-accessible-care-302939837.html",
-      "new": true
+      "url": "https://www.prnewswire.com/news-releases/tom-health-takes-on-the-us-primary-care-crisis-with-always-on-always-accessible-care-302939837.html"
     },
     {
       "date": "2026-11-12",
@@ -187,8 +198,7 @@
       "title": "Enhanced Group Launches Enhanced OS, Combining Diagnostics, Medical Records and Wearables for Personalized Protocols",
       "desc": "Enhanced Group (NYSE: ENHA) launched Enhanced OS, an AI platform that combines diagnostics, medical records, wearables and individual goals to generate personalized health protocols. The platform is trained on protocol work from Enhanced's athlete clinical study and uses an invitation-based access model ahead of a planned full launch in January 2027. Represents the athlete-tested, protocol-first design pattern for personal health agents, extending performance medicine to consumers. Vendor claim: personalized protocol recommendations, not a medical device.",
       "src": "Enhanced Group",
-      "url": "https://investors.enhanced.com/enhanced-group-brings-athlete-tested-personalized-protocol-making-to-consumers-with-launch-of-enhanced-os-expanding-its-offering-beyond-individual-products/",
-      "new": true
+      "url": "https://investors.enhanced.com/enhanced-group-brings-athlete-tested-personalized-protocol-making-to-consumers-with-launch-of-enhanced-os-expanding-its-offering-beyond-individual-products/"
     },
     {
       "date": "2026-11-11",
@@ -1762,6 +1772,15 @@
   ],
   "research": [
     {
+      "title": "A Framework for Evaluating Health Information Generated by Large Language Models for Safe Patient Action",
+      "type": "Peer-reviewed · evaluation framework",
+      "date": "Nov 28, 2026",
+      "venue": "Discover Medicine (Springer)",
+      "finding": "Proposes a patient-centered framework for evaluating LLM-generated health information across three interrelated layers: content integrity, communication usability, and contextual safety and care integration. The framework distinguishes clinical correctness from completeness and source transparency; understandability from actionability; and general safety from context-specific safety. Addresses the problem that an LLM may generate information that is factually correct, readable, and apparently reassuring while still failing to support safe patient action, especially when appropriateness depends on treatment phase, symptom severity, functional impairment, or escalation thresholds.",
+      "caveat": "Framework paper, not an empirical study with clinical outcomes. The framework has not been validated against real patient interactions or deployed in a consumer health agent. Generalisability across different LLM architectures and health domains is not established.",
+      "url": "https://link.springer.com/article/10.1007/s44337-026-00760-z"
+    },
+    {
       "title": "Evaluating Human and AI-Based Triage Performance in the Emergency Department: Real-World Cohort Study",
       "type": "Peer-reviewed · retrospective cohort study",
       "date": "Nov 24, 2026",
@@ -3040,6 +3059,18 @@
     {
       "name": "arXiv - MedicalRSI: Medical Recursive Self-Improving Agents (Nov 19, 2026)",
       "url": "https://arxiv.org/abs/2611.26806v1"
+    },
+    {
+      "name": "Business Wire / Holistic - Free health guide via text (Dec 1, 2026)",
+      "url": "https://www.businesswire.com/news/home/20261124490660/en/No-New-App-No-Wearable-No-Blood-Draw-Holistic-Launches-a-Free-Health-Guide-You-Just-Text"
+    },
+    {
+      "name": "PR Newswire / Carrot - Good Answers AI agent for women's health (Dec 1, 2026)",
+      "url": "https://www.prnewswire.com/news-releases/carrot-launches-good-answers-an-ai-agent-that-finds-and-grades-clinical-evidence-to-deliver-the-most-trusted-responses-to-womens-health-questions--starting-with-pregnancy-and-postpartum-302953255.html"
+    },
+    {
+      "name": "Springer / Discover Medicine - Framework for evaluating LLM health info for safe patient action (Nov 28, 2026)",
+      "url": "https://link.springer.com/article/10.1007/s44337-026-00760-z"
     }
   ],
   "freeTierDefaults": [

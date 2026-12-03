@@ -12128,7 +12128,12 @@
       "Artsi Y",
       "Sorin V",
       "Glicksberg BS",
-      "et al."
+      "et al.",
+      "Freeman R",
+      "Korfiatis P",
+      "Bratt AK",
+      "Nadkarni GN",
+      "Klang E"
     ],
     "abstract": "Systematic review of studies evaluating OpenEvidence for clinical question answering and decision support. Searched MEDLINE/PubMed, Scopus, Web of Science, and Google Scholar from inception to January 2026. Eleven studies included. OpenEvidence generally generated clinically relevant, evidence-supported responses and demonstrated lower rates of fabricated citations than general-purpose large language models in studies assessing hallucination.",
     "url": "https://www.nature.com/articles/s41746-026-03077-4",
@@ -12146,7 +12151,10 @@
       "clinical question answering",
       "hallucination",
       "evidence-based medicine",
-      "evaluation"
+      "evaluation",
+      "clinical decision support",
+      "citations",
+      "RAG"
     ],
     "relevance": "high",
     "key_findings": "Eleven studies included. OpenEvidence generated clinically relevant, evidence-supported responses with lower fabricated citation rates than general-purpose LLMs. First systematic review of OpenEvidence evaluations.",
@@ -22458,5 +22466,688 @@
       "Claude",
       "pregnancy"
     ]
+  },
+  {
+    "id": "arxiv:2611.39634",
+    "source": "arXiv",
+    "type": "evaluation",
+    "title": "Patient Register Does Not Alter Clinical AI Diagnosis: A 115,200-Call Paired Equivalence Study",
+    "authors": [
+      "Jingsong Xia"
+    ],
+    "abstract": "Rewrote 400 real outpatient and emergency cases into 6 clinically equivalent registers (baseline, polite, low education, anxious, dialectal, health literate) in Chinese and English. Eight models completed 115,200 calls at temperature 0. Diagnostic accuracy and output semantic similarity assessed under equivalence framework. Patient register does not alter clinical AI diagnosis.",
+    "url": "http://arxiv.org/abs/2611.39634v1",
+    "pdf_url": "http://arxiv.org/pdf/2611.39634v1",
+    "published": "2026-11-29",
+    "updated": "2026-11-29",
+    "journal": "arXiv preprint",
+    "tags": [
+      "clinical AI",
+      "diagnostic accuracy",
+      "patient communication",
+      "equivalence study",
+      "LLM",
+      "register",
+      "robustness"
+    ],
+    "relevance": "medium",
+    "key_findings": "115,200-call paired equivalence study across 8 models and 6 communication registers. Patient register does not significantly alter AI diagnostic accuracy when clinical content is locked. Finding generalizes from conversational to one-shot submission paradigm.",
+    "tools_evaluated": [
+      "8 LLM models (not named in abstract)"
+    ],
+    "scale": "400 cases, 6 registers, 8 models, 115,200 calls",
+    "status": "preprint",
+    "category": "clinical_ai_evaluation",
+    "keywords": [
+      "clinical AI",
+      "patient register",
+      "diagnosis",
+      "equivalence study",
+      "frontier models"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "PMID:43125591",
+    "title": "Generalizability of a Biology-Driven Clinical Decision-Support System Across Ovarian Stimulation Protocols and Gonadotropin Preparations",
+    "authors": [
+      "Huiyu Xu",
+      "Guoshuang Feng",
+      "Yaodong Zhang",
+      "Congcong Ma",
+      "Lina Wang",
+      "Shuo Yang",
+      "Hongbin Chi",
+      "Rui Yang",
+      "Rong Li"
+    ],
+    "published": "2026-12-02",
+    "source": "JMIR Med Inform",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125591/",
+    "abstract": "Retrospective single-center model evaluation of POvaStim CDSS for gonadotropin dosing across ovarian stimulation protocols. 12,243 starting-dose cycles. Frozen model MAE 44-57 IU, within equivalence margin vs group-specific models. Accuracy should be reported on the dose scale.",
+    "category": "cdss_evaluation",
+    "keywords": [
+      "CDSS",
+      "ovarian stimulation",
+      "gonadotropin dosing",
+      "generalizability",
+      "clinical decision support"
+    ],
+    "added": "2026-12-03",
+    "pmid": "43125591"
+  },
+  {
+    "id": "PMID:43123787",
+    "title": "Doctors' knowledge, attitudes, and adoption needs regarding artificial intelligence in healthcare: An exploratory cross-sectional study in a UK NHS trust",
+    "authors": [
+      "Emmanuel Ogbuagu",
+      "Dimitrios Spyridonidis",
+      "Panagiotis Kechagioglou"
+    ],
+    "published": "2026-12-02",
+    "source": "Health Inform J",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123787/",
+    "abstract": "Survey of 104 NHS doctors. Over 80% reported low familiarity with AI applications, 75% lacked confidence. 54.6% supported AI-assisted clinical decision-making only with substantial human oversight. 90.5% reported no formal AI training. Supports AI literacy, transparent governance, phased implementation.",
+    "category": "physician_ai_adoption",
+    "keywords": [
+      "physician AI attitudes",
+      "NHS",
+      "clinical AI adoption",
+      "human oversight",
+      "AI literacy"
+    ],
+    "added": "2026-12-03",
+    "pmid": "43123787"
+  },
+  {
+    "id": "PMID:43123659",
+    "title": "A Clinical Dashboard to Monitor the Safe Use of Pharmacotherapy of Previously Reported Pharmacogenomics Results: Development and Initial Analyses",
+    "authors": [
+      "Rebecca Uber",
+      "Viktoria A. Hayduk",
+      "Andrew Flango",
+      "Tyler Ward",
+      "Lauren Webster",
+      "Eric A. Wright"
+    ],
+    "published": "2026-12-01",
+    "source": "J Am Coll Clin Pharm",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123659/",
+    "abstract": "Clinical dashboard (CDSS) at Geisinger for pharmacogenomics safety. 1,267 patients with high-risk phenotypes, 23 critical drug-gene interactions identified. Real-time dashboard evaluates previously tested PGx cohort longitudinally for prescribing safety.",
+    "category": "cdss_deployment",
+    "keywords": [
+      "pharmacogenomics",
+      "clinical dashboard",
+      "drug-gene interactions",
+      "CDSS",
+      "pharmacist-led interventions"
+    ],
+    "added": "2026-12-03",
+    "pmid": "43123659"
+  },
+  {
+    "id": "PMID:43123579",
+    "title": "Digital transformation in intensive care: A risk-management framework for AI-enabled safety-critical infrastructure",
+    "authors": [
+      "Joana Frutuoso",
+      "Gabriel Martins",
+      "Pedro Póvoa"
+    ],
+    "published": "2026-12-02",
+    "source": "J Healthc Risk Manag",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123579/",
+    "abstract": "Structured narrative review developing ICU Digital Risk-Management Framework. 7 domains, 4 cross-cutting controls: named accountability, audit-ready traceability, escalation/override pathways, post-deployment surveillance. Digital transformation in ICU should be managed as safety-critical clinical infrastructure.",
+    "category": "clinical_ai_safety",
+    "keywords": [
+      "ICU",
+      "AI safety",
+      "risk management",
+      "CDSS",
+      "clinical infrastructure",
+      "governance"
+    ],
+    "added": "2026-12-03",
+    "pmid": "43123579"
+  },
+  {
+    "id": "PMID:43123255",
+    "title": "Validation of an execution-based AI agent for automated adverse drug reaction report review and WHO-UMC causality assessment: a head-to-head comparison with clinical pharmacists",
+    "authors": [
+      "Lin Ma",
+      "Jing Liang",
+      "Qian Li",
+      "Fang Wang",
+      "Jing Liu",
+      "Shuang Li",
+      "Xiaojun Hao",
+      "Tao Wang"
+    ],
+    "published": "2026-12-02",
+    "source": "Int J Clin Pharm",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123255/",
+    "abstract": "Codex execution agent with DeepSeek V4 LLM validated for ADR report review. 100% task completion, 0.0055 min/case vs 38.48 min manual. Overall concordance with pharmacists 38.34%. Agent downgraded 15/16 'certain' causality cases. Should be used only within pharmacist-supervised workflows.",
+    "category": "clinical_ai_agent_evaluation",
+    "keywords": [
+      "AI agent",
+      "adverse drug reactions",
+      "DeepSeek V4",
+      "pharmacovigilance",
+      "WHO-UMC causality"
+    ],
+    "added": "2026-12-03",
+    "pmid": "43123255"
+  },
+  {
+    "id": "PMID:43122739",
+    "title": "Digital risk calculators for screening: balancing regulatory, safety, and innovation aspects",
+    "authors": [
+      "Filippo Censi",
+      "Lucrezia Palmieri",
+      "Benedetta Formenti",
+      "Hanna Tolonen",
+      "Hanna M. Elonheimo",
+      "Jaana Lindstrom",
+      "Eeva Rantala",
+      "Mikael Färm",
+      "Sanna Koski",
+      "Cristiana Giacomozzi",
+      "Giovanni Calcagnini",
+      "Elena Mattei",
+      "Graziano Onder",
+      "Beatrice Armocida"
+    ],
+    "published": "2026-12-02",
+    "source": "Expert Rev Med Devices",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43122739/",
+    "abstract": "Examines regulatory framework around digital risk calculators used in screening. Whether software is a digital implementation, self-assessment tool, clinical decision-support software, or medical device software subject to MDR. Reviews EU, US, UK approaches and EFPIA proposal.",
+    "category": "cdss_regulatory",
+    "keywords": [
+      "risk calculators",
+      "regulatory framework",
+      "CDSS classification",
+      "medical device regulation",
+      "screening"
+    ],
+    "added": "2026-12-03",
+    "pmid": "43122739"
+  },
+  {
+    "id": "PMID:43121894",
+    "title": "From model performance to clinical action: artificial intelligence in perioperative gallbladder cancer care",
+    "authors": [
+      "Yong-Jin Jiang",
+      "Hao-Yu Xiong",
+      "Shan-Shan Jin",
+      "Dong-Mei Chen",
+      "Jian-Wei Zhang",
+      "Ting-Ting Chen",
+      "Tao Wang"
+    ],
+    "published": "2026-11-17",
+    "source": "Front Surg",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43121894/",
+    "abstract": "Review of AI along perioperative clinical pathway for gallbladder cancer. Diagnostic studies provide stronger evidence with prospective cohorts and external validation. AI as investigational aid to clinical decision-making, not autonomous decision maker. Progress depends on workflow-based human-AI studies.",
+    "category": "clinical_ai_cds_review",
+    "keywords": [
+      "gallbladder cancer",
+      "perioperative AI",
+      "clinical decision support",
+      "human-AI evaluation"
+    ],
+    "added": "2026-12-03",
+    "pmid": "43121894"
+  },
+  {
+    "id": "PMID:43120221",
+    "title": "Large Language Model-Guided Evaluation of Clinical Pharmacology in Clinical Trial Protocols: A Proof-of-Concept Study with Rifampin",
+    "authors": [
+      "Aman G. Bhat",
+      "Eunhee Shin",
+      "Robert R. Bies",
+      "Murali Ramanathan"
+    ],
+    "published": "2026-12-01",
+    "source": "AAPS J",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43120221/",
+    "abstract": "ChatGPT evaluated for extracting and assessing clinical pharmacology components of trial protocols. Generated PK simulations aligned with Svensson et al. NONMEM model. LLM can extract relevant info from clinical trial documents and generate structured, context-specific outputs.",
+    "category": "llm_clinical_evaluation",
+    "keywords": [
+      "LLM",
+      "clinical pharmacology",
+      "ChatGPT",
+      "trial protocols",
+      "pharmacokinetic simulation"
+    ],
+    "added": "2026-12-03",
+    "pmid": "43120221"
+  },
+  {
+    "id": "PMID:43120050",
+    "title": "Clinical decision support in nasopharyngeal carcinoma: comparative evaluation of large reasoning and language models",
+    "authors": [
+      "Long Wang",
+      "Ling Wu",
+      "Feng Jiang",
+      "Yu Yang",
+      "Senxiang Yan",
+      "Danfang Yan"
+    ],
+    "published": "2026-08-21",
+    "source": "NPJ Digit Med",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43120050/",
+    "abstract": "5 AI models (3 LLMs + 2 LRMs) evaluated on 50 NPC management questions. Grok 3 (Think) highest accuracy 84.0% and relevance 91.6%. Deepseek-R1 highest comprehensiveness 83.2%. LRMs outperformed LLMs in complex domains. All models had outdated content, hallucinations, limited evidence traceability.",
+    "category": "llm_clinical_cds_benchmark",
+    "keywords": [
+      "nasopharyngeal carcinoma",
+      "LLM",
+      "large reasoning models",
+      "clinical decision support",
+      "comparative evaluation"
+    ],
+    "added": "2026-12-03",
+    "pmid": "43120050"
+  },
+  {
+    "id": "PMID:43120043",
+    "title": "A validated digital prostate model for clinical decision support",
+    "authors": [
+      "Fei Liu",
+      "Di Li",
+      "Wei Cao",
+      "Lei Wu",
+      "Rong Chen",
+      "et al."
+    ],
+    "published": "2026-12-01",
+    "source": "Nat Biomed Eng",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43120043/",
+    "abstract": "Digital prostate model (DPM) developed from 200,000+ individuals, multi-centre consortium. Integrates clinical records, multi-omics, MRI, digital pathology. Validated on external datasets. Accurate in diagnosis, staging, prediction, treatment efficacy, long-term prognosis. Generalizable blueprint for organ-specific digital models.",
+    "category": "cdss_model_validation",
+    "keywords": [
+      "digital twin",
+      "prostate model",
+      "clinical decision support",
+      "multi-omics",
+      "validated"
+    ],
+    "added": "2026-12-03",
+    "pmid": "43120043"
+  },
+  {
+    "id": "PMID:43120014",
+    "title": "Modernizing evidence generation for clinical artificial intelligence: the case for adaptive platform trials",
+    "authors": [
+      "Dionne van de Sande",
+      "Iris Bloemen",
+      "Stefan Sleijfer",
+      "M. Arfan Ikram",
+      "Lotty Hooft",
+      "Diederik Gommers",
+      "Michiel E. van Genderen"
+    ],
+    "published": "2026-08-20",
+    "source": "NPJ Digit Med",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43120014/",
+    "abstract": "Adaptive platform trials proposed as scalable framework for continuous, comparative, equity-focused evaluation of clinical AI systems. Master protocol standardizes populations, endpoints, decision rules, governance. Allows dynamic addition/removal of arms and reuse of control groups.",
+    "category": "clinical_ai_evaluation_methodology",
+    "keywords": [
+      "adaptive platform trials",
+      "clinical AI evaluation",
+      "continuous evaluation",
+      "master protocol"
+    ],
+    "added": "2026-12-03",
+    "pmid": "43120014"
+  },
+  {
+    "id": "PMID:43119481",
+    "title": "When the algorithm and the bedside disagree: Nurses' critical experiences of overreliance, override, deskilling, and accountability in AI-enabled and algorithmic clinical practice",
+    "authors": [
+      "Wael Badawy",
+      "Mohamed Shaban"
+    ],
+    "published": "2026-09-25",
+    "source": "Appl Nurs Res",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43119481/",
+    "abstract": "Multicenter qualitative study of 32 nurses, 47 discordant AI incidents. Four themes: 'screen speaks louder' (postponed escalation), 'stopped doing the maths' (cognitive offloading), 'safer to follow than argue' (accountability void), 'gave time back to machine not patient' (relational displacement). Supports protected override procedures.",
+    "category": "clinical_ai_safety",
+    "keywords": [
+      "nurses",
+      "AI overreliance",
+      "clinical AI safety",
+      "override",
+      "accountability",
+      "deskilling"
+    ],
+    "added": "2026-12-03",
+    "pmid": "43119481"
+  },
+  {
+    "id": "PMID:43118973",
+    "title": "Development and Applicability Evaluation of a Korean Clinical Evaluation Framework for Large Language Models",
+    "authors": [
+      "Jae-Hoon Lee",
+      "Joongyub Shin",
+      "Buhm Cho"
+    ],
+    "published": "2026-11-30",
+    "source": "J Korean Med Sci",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43118973/",
+    "abstract": "Korean clinical evaluation framework for LLMs with 5 metrics: appropriateness/relevance, completeness/comprehensiveness, safety/harmfulness, clarity/readability, helpfulness/acceptability. Framework group showed higher inter-rater agreement (0.62-0.58 vs 0.45-0.29). Supports safer integration of LLM services into clinical practice.",
+    "category": "llm_clinical_benchmark",
+    "keywords": [
+      "LLM evaluation",
+      "Korean",
+      "clinical framework",
+      "inter-rater agreement",
+      "safety"
+    ],
+    "added": "2026-12-03",
+    "pmid": "43118973"
+  },
+  {
+    "id": "PMID:43118486",
+    "title": "Traditional Chinese Medicine Knowledge Graph for Hypertension With Emotional Comorbidity: Development and Blinded Question-Answering Evaluation Study",
+    "authors": [
+      "Xin Su",
+      "Xin Zhao",
+      "Guanlin Yao",
+      "Yong Wang"
+    ],
+    "published": "2026-12-01",
+    "source": "JMIR Med Inform",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43118486/",
+    "abstract": "TCM knowledge graph for hypertension with anxiety/depression/insomnia. Qwen2.5-7B-Instruct generated candidates from 419 Chinese-language records, expert curation. 73 questions authored by 3 clinicians, blinded QA evaluation. Graph retrieval with fixed generation model.",
+    "category": "kg_based_cdss",
+    "keywords": [
+      "traditional Chinese medicine",
+      "knowledge graph",
+      "hypertension",
+      "RAG",
+      "clinical decision support"
+    ],
+    "added": "2026-12-03",
+    "pmid": "43118486"
+  },
+  {
+    "id": "pubmed:43125482",
+    "source": "PubMed",
+    "type": "evaluation",
+    "title": "Blinded comparison of generative artificial intelligence and a guideline-derived patient FAQ for patient education in benign paroxysmal positional vertigo.",
+    "authors": [
+      "Hack S",
+      "Saibaba S",
+      "Schubert MC",
+      "Raymond M",
+      "Bennett ML",
+      "Pryor S",
+      "Zalzal HG",
+      "Karni JE",
+      "Moberly AC"
+    ],
+    "abstract": "Compared quality of patient-facing responses about BPPV from five GenAI systems (OpenEvidence, GPT-4o, Gemini 2.5 Pro, Claude Sonnet 4.5, GPT-5) vs AAO-HNS FAQ. Five blinded experts rated outputs using the six-domain QAMAI tool. Composite scores ranged from 2.69 (AAO-HNS FAQ) to 4.58 (OpenEvidence), with GPT-4o at 4.28, Gemini 3.85, Claude 3.71, GPT-5 3.07. OpenEvidence scored highest, driven by sources/references domain. None achieved recommended sixth-grade readability.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125482/",
+    "pdf_url": "",
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "journal": "Journal of Vestibular Research",
+    "tags": [
+      "OpenEvidence",
+      "GPT-4o",
+      "Gemini",
+      "Claude",
+      "GPT-5",
+      "patient education",
+      "BPPV",
+      "head-to-head",
+      "QAMAI"
+    ],
+    "relevance": "high",
+    "key_findings": "OpenEvidence scored highest (4.58/6 composite) among 5 GenAI systems and guideline FAQ. Differences sensitive to citation scoring. Longer responses correlated with higher ratings. None met sixth-grade readability.",
+    "tools_evaluated": [
+      "OpenEvidence",
+      "GPT-4o",
+      "Gemini 2.5 Pro",
+      "Claude Sonnet 4.5",
+      "GPT-5",
+      "AAO-HNS FAQ"
+    ],
+    "scale": "14 FAQs, 5 GenAI systems, 5 blinded expert raters",
+    "status": "published"
+  },
+  {
+    "id": "pubmed:43085212",
+    "source": "PubMed",
+    "type": "evaluation",
+    "title": "Assessment of artificial intelligence chatbot responses for gynecologic cancer management.",
+    "authors": [
+      "Barger A",
+      "Negatu D",
+      "Cosgrove C",
+      "Zighelboim I",
+      "Taylor N",
+      "Chen YS",
+      "Graul A",
+      "Huepenbecker SP"
+    ],
+    "abstract": "Compared Microsoft CoPilot GPT 5.1, ChatGPT 5.0 Basic, and OpenEvidence 2026 on 20 gynecologic oncology management questions. OpenEvidence was most accurate and complete (1.45), followed by ChatGPT (1.22) and CoPilot (0.98, p=0.028). OpenEvidence had highest DISCERN score (50.7 vs 41.0 vs 40.08, p<0.001). ChatGPT had highest PEMAT score for patient understandability.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43085212/",
+    "pdf_url": "",
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "journal": "Gynecologic Oncology",
+    "tags": [
+      "OpenEvidence",
+      "ChatGPT",
+      "CoPilot",
+      "gynecologic oncology",
+      "head-to-head",
+      "DISCERN",
+      "PEMAT"
+    ],
+    "relevance": "high",
+    "key_findings": "OpenEvidence most accurate and complete (1.45/2) among 3 chatbots for gynecologic oncology. Highest DISCERN quality score (50.7). ChatGPT had highest patient understandability (PEMAT 82.2%). OpenEvidence had highest reading grade level (17.9 FKGL).",
+    "tools_evaluated": [
+      "OpenEvidence 2026",
+      "ChatGPT 5.0 Basic",
+      "Microsoft CoPilot GPT 5.1"
+    ],
+    "scale": "20 gynecologic oncology management questions, 3 chatbots",
+    "status": "published"
+  },
+  {
+    "id": "pubmed:43083176",
+    "source": "PubMed",
+    "type": "evaluation",
+    "title": "Agreement across regulatory, digital, and generative artificial intelligence tools in detecting potential drug-drug interactions.",
+    "authors": [
+      "Carollo M",
+      "Cristini I",
+      "Crisafulli S",
+      "Cascone D",
+      "L'Abbate L",
+      "Trifirò G"
+    ],
+    "abstract": "Compared AIFA SmPC, FDA Prescribing Information, Micromedex, Drugs.com, ChatGPT, and OpenEvidence for DDI detection on 100 drug pairs. 56 pairs interacting by at least one source, 8 by all six. Overall agreement moderate (AC1 0.57). Severity classification highly inconsistent (AC2 0.13). ChatGPT and OpenEvidence outputs consistent across repeated trials.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43083176/",
+    "pdf_url": "",
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "journal": "Expert Opinion on Drug Metabolism & Toxicology",
+    "tags": [
+      "OpenEvidence",
+      "ChatGPT",
+      "Micromedex",
+      "Drugs.com",
+      "drug-drug interactions",
+      "DDI",
+      "head-to-head",
+      "agreement study"
+    ],
+    "relevance": "high",
+    "key_findings": "100 drug pairs evaluated by 6 sources. DDI detection agreement moderate (AC1 0.57); severity classification poor (AC2 0.13). AI tools may assist but variability limits interchangeability with established resources. ChatGPT most sensitive (49 interactions), Micromedex most conservative (17).",
+    "tools_evaluated": [
+      "AIFA SmPC",
+      "FDA Prescribing Information",
+      "Micromedex",
+      "Drugs.com",
+      "ChatGPT",
+      "OpenEvidence"
+    ],
+    "scale": "100 drug pairs, 6 sources",
+    "status": "published"
+  },
+  {
+    "id": "arxiv:2611.39723",
+    "source": "arXiv",
+    "type": "benchmark",
+    "title": "BanTMedQA: A Multimodal Benchmark for Open-Ended Bangla Medical Question Answering",
+    "authors": [
+      "Rafid Ahmed",
+      "Md. Faiyaz Abdullah Sayeedi",
+      "Fariha Anjum Shifa",
+      "Mir Sazzat Hossain",
+      "Faria Iffat Reshma"
+    ],
+    "abstract": "Multimodal benchmark for medical QA in Bangla/English/transliterated Bangla with medical images. Addresses gap in medical AI benchmarks for low-income countries. Open-ended format rather than multiple-choice.",
+    "url": "http://arxiv.org/abs/2611.39723v1",
+    "pdf_url": "http://arxiv.org/pdf/2611.39723v1",
+    "published": "2026-11-29",
+    "updated": "2026-11-29",
+    "journal": "arXiv preprint",
+    "tags": [
+      "medical benchmark",
+      "multimodal",
+      "Bangla",
+      "low-resource",
+      "open-ended QA"
+    ],
+    "relevance": "medium",
+    "key_findings": "First multimodal open-ended medical QA benchmark for Bangla. Addresses real-world patient communication patterns in Bangladesh including code-switching.",
+    "tools_evaluated": [],
+    "scale": "Benchmark dataset",
+    "status": "preprint"
+  },
+  {
+    "id": "arxiv:2611.33012",
+    "source": "arXiv",
+    "type": "safety evaluation",
+    "title": "Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study",
+    "authors": [
+      "Neda Ghafouri"
+    ],
+    "abstract": "Investigates whether LLM judges can reliably recognize clinically dangerous mistakes by clinical AI agents. 416 faulty trajectories, 8 error categories, 6 open-weight LLM judges. Access to clinical evidence significantly improves judge reliability. Findings show judges may not genuinely recognize errors but simply flag more actions as unsafe.",
+    "url": "http://arxiv.org/abs/2611.33012v1",
+    "pdf_url": "http://arxiv.org/pdf/2611.33012v1",
+    "published": "2026-11-24",
+    "updated": "2026-11-24",
+    "journal": "arXiv preprint",
+    "tags": [
+      "clinical AI safety",
+      "LLM judges",
+      "fault injection",
+      "MedAgentBench",
+      "EHR",
+      "unsafe actions"
+    ],
+    "relevance": "high",
+    "key_findings": "416 faulty trajectories with 8 error categories tested against 6 LLM judges. Access to clinical evidence significantly improves judge reliability. Judges may flag more actions rather than genuinely recognizing errors. Highlights risks of using LLMs to evaluate clinical AI safety.",
+    "tools_evaluated": [
+      "6 open-weight LLM judges (via MedAgentBench)"
+    ],
+    "scale": "416 faulty trajectories, 8 error categories, 6 LLM judges",
+    "status": "preprint"
+  },
+  {
+    "id": "arxiv:2611.30990",
+    "source": "arXiv",
+    "type": "platform",
+    "title": "The AMPEL Platform: An Open-Source Project for Developing Hospital-Wide Clinical Decision Support Systems under EU-Regulation",
+    "authors": [
+      "Alexander Twrdik",
+      "Daniel Steinbach",
+      "Martin Federbusch",
+      "Clemens Malkawi",
+      "Maria Schmidt"
+    ],
+    "abstract": "Open-source platform for creating clinical decision support systems (CDSS) that fulfill EU Medical Device Regulation (MDR) requirements. Centered around a scalable microservice architecture for hospital-wide CDSS deployment.",
+    "url": "http://arxiv.org/abs/2611.30990v1",
+    "pdf_url": "http://arxiv.org/pdf/2611.30990v1",
+    "published": "2026-11-23",
+    "updated": "2026-11-23",
+    "journal": "arXiv preprint",
+    "tags": [
+      "clinical decision support",
+      "CDSS",
+      "open-source",
+      "EU MDR",
+      "hospital-wide",
+      "platform"
+    ],
+    "relevance": "medium",
+    "key_findings": "Open-source CDSS platform meeting EU MDR requirements. Microservice architecture for hospital-wide deployment. Addresses regulatory and technical barriers to in-house CDSS development.",
+    "tools_evaluated": [],
+    "scale": "Platform description",
+    "status": "preprint"
+  },
+  {
+    "id": "arxiv:2611.30858",
+    "source": "arXiv",
+    "type": "platform",
+    "title": "The AMPEL Platform: A Concept for Open-Source Collaboration in Developing In-House Medical Device Software under EU-Regulation",
+    "authors": [
+      "Daniel Steinbach",
+      "Maria Schmidt",
+      "Alexander Twrdik",
+      "Clemens Malkawi",
+      "Toralf Kirsten"
+    ],
+    "abstract": "Companion paper on AMPEL platform focusing on in-house medical device software (MDSW) under Article 5(5) MDR. Addresses evidence gap for CDSS patient outcomes and regulatory constraints for studying such software.",
+    "url": "http://arxiv.org/abs/2611.30858v1",
+    "pdf_url": "http://arxiv.org/pdf/2611.30858v1",
+    "published": "2026-11-23",
+    "updated": "2026-11-23",
+    "journal": "arXiv preprint",
+    "tags": [
+      "CDSS",
+      "in-house MDSW",
+      "EU MDR",
+      "open-source",
+      "collaboration"
+    ],
+    "relevance": "low",
+    "key_findings": "Concept for open-source collaboration on in-house medical device software under EU MDR Article 5(5). Addresses evidence gap for CDSS outcomes.",
+    "tools_evaluated": [],
+    "scale": "Concept paper",
+    "status": "preprint"
+  },
+  {
+    "id": "arxiv:2611.27301",
+    "source": "arXiv",
+    "type": "evaluation methodology",
+    "title": "Observed, Curated, Reused: Observation Bias in Clinical AI Evaluation",
+    "authors": [
+      "Md Shamim Ahmed",
+      "Lukas Galke Poech",
+      "Richard Röttger"
+    ],
+    "abstract": "Clinical AI evaluations vulnerable to observation bias in routine medical documentation. Tracked 6,503 clinical cases across 6 HPO releases (Oct 2021-Jun 2026). Self-referential loops where patients evaluated against clues from their own published case reports.",
+    "url": "http://arxiv.org/abs/2611.27301v1",
+    "pdf_url": "http://arxiv.org/pdf/2611.27301v1",
+    "published": "2026-11-20",
+    "updated": "2026-11-20",
+    "journal": "arXiv preprint",
+    "tags": [
+      "observation bias",
+      "clinical AI evaluation",
+      "HPO",
+      "knowledge graphs",
+      "benchmark validity"
+    ],
+    "relevance": "medium",
+    "key_findings": "Observation bias in clinical AI evaluation: unexamined symptoms blur with confirmed negatives. Self-referential loops in benchmarks where patients evaluated against their own published cases. 6,503 cases tracked across 6 HPO releases.",
+    "tools_evaluated": [],
+    "scale": "6,503 clinical cases, 6 HPO releases (Oct 2021-Jun 2026)",
+    "status": "preprint"
   }
 ]

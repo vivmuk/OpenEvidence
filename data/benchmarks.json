@@ -4335,7 +4335,12 @@
       "Artsi Y",
       "Sorin V",
       "Glicksberg BS",
-      "et al."
+      "et al.",
+      "Freeman R",
+      "Korfiatis P",
+      "Bratt AK",
+      "Nadkarni GN",
+      "Klang E"
     ],
     "journal": "npj Digital Medicine",
     "published": "2026",
@@ -4352,7 +4357,10 @@
       "systematic review",
       "clinical AI",
       "evaluation",
-      "hallucination"
+      "hallucination",
+      "clinical decision support",
+      "citations",
+      "RAG"
     ],
     "status": "published"
   },
@@ -8934,5 +8942,292 @@
     "key_result": "Alignment with FMF: GPT-6 0.999, Mistral 0.988, Grok 0.917, Claude 0.894. Others predicted 1.2-9x higher risks",
     "domain": "Obstetrics / prenatal risk",
     "category": "llm_vs_clinical_model"
+  },
+  {
+    "id": "PMID:43120050",
+    "title": "LLM/LRM Comparison on NPC Clinical Decisions",
+    "source": "NPJ Digit Med",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43120050/",
+    "published": "2026-08-21",
+    "models_evaluated": [
+      "ChatGPT-4",
+      "ChatGPT-4o",
+      "Gemini 2.0 Flash",
+      "Deepseek-R1",
+      "Grok 3 (Think)"
+    ],
+    "task": "50 open-ended clinical management questions for nasopharyngeal carcinoma across 5 modules",
+    "key_findings": "Grok 3 (Think) highest accuracy 84.0% and relevance 91.6%. Deepseek-R1 highest comprehensiveness 83.2%. LRMs outperformed LLMs in complex domains. All models had outdated content, hallucinations, limited evidence traceability.",
+    "added": "2026-12-03",
+    "pmid": "43120050"
+  },
+  {
+    "id": "PMID:43118973",
+    "title": "Korean Clinical Evaluation Framework for LLMs",
+    "source": "J Korean Med Sci",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43118973/",
+    "published": "2026-11-30",
+    "models_evaluated": [
+      "LLM outputs (general)"
+    ],
+    "task": "5-metric evaluation framework: appropriateness/relevance, completeness/comprehensiveness, safety/harmfulness, clarity/readability, helpfulness/acceptability. 4 evaluators, inter-rater agreement comparison.",
+    "key_findings": "Framework group higher inter-rater agreement: appropriateness 0.62 vs 0.45, completeness 0.63 vs 0.41, safety 0.58 vs 0.29, helpfulness 0.58 vs 0.48.",
+    "added": "2026-12-03",
+    "pmid": "43118973"
+  },
+  {
+    "id": "PMID:43123255",
+    "title": "AI Agent for ADR Report Review vs Pharmacists",
+    "source": "Int J Clin Pharm",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123255/",
+    "published": "2026-12-02",
+    "models_evaluated": [
+      "DeepSeek V4 (Codex execution agent)"
+    ],
+    "task": "Automated ADR report review: serious ADR identification, novel ADR identification, WHO-UMC causality assessment. 1197 reports, head-to-head with clinical pharmacists.",
+    "key_findings": "100% task completion, 0.0055 min/case vs 38.48 min manual. Overall concordance 38.34%. Agent downgraded 15/16 'certain' causality cases to 'probable'. Use only within pharmacist-supervised workflows.",
+    "added": "2026-12-03",
+    "pmid": "43123255"
+  },
+  {
+    "id": "arXiv:2611.39634",
+    "title": "Patient Register Equivalence Study (115,200 calls)",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2611.39634v1",
+    "published": "2026-11-29",
+    "models_evaluated": [
+      "8 models (5 frontier models reported)"
+    ],
+    "task": "400 clinical cases x 6 registers (baseline, polite, low education, anxious, dialectal, health literate) x 8 models x 3 repetitions = 115,200 calls. Co-primary endpoints: diagnostic accuracy and output semantic similarity.",
+    "key_findings": "Accuracy range below 3pp for all frontier models (91.3-99.1%). Register effects within +/-0.05 equivalence margin. Lexical matching shows 6.85pp loss but semantic similarity unchanged. Patient register does not alter clinical AI diagnosis under single submission.",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "PMID:43125591",
+    "title": "POvaStim CDSS Generalizability Across Protocols",
+    "source": "JMIR Med Inform",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125591/",
+    "published": "2026-12-02",
+    "models_evaluated": [
+      "POvaStim (biology-driven CDSS)"
+    ],
+    "task": "Retrospective evaluation of CDSS generalizability across 6 protocol-preparation groups. 12,243 starting-dose cycles. Equivalence margin ±12.5 IU.",
+    "key_findings": "Frozen model MAE 44-57 IU, within equivalence margin vs group-specific models (MAE difference 1.2-5.6 IU). 9-55% of individual recommendations differed by >25 IU. R2 overstated dose-scale accuracy.",
+    "added": "2026-12-03",
+    "pmid": "43125591"
+  },
+  {
+    "id": "pubmed:43125482",
+    "source": "PubMed",
+    "title": "Blinded comparison of generative artificial intelligence and a guideline-derived patient FAQ for patient education in benign paroxysmal positional vertigo.",
+    "authors": [
+      "Hack S",
+      "Saibaba S",
+      "Schubert MC",
+      "Raymond M",
+      "Bennett ML",
+      "Pryor S",
+      "Zalzal HG",
+      "Karni JE",
+      "Moberly AC"
+    ],
+    "journal": "Journal of Vestibular Research",
+    "published": "2026-12-02",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125482/",
+    "tools_evaluated": [
+      "OpenEvidence",
+      "GPT-4o",
+      "Gemini 2.5 Pro",
+      "Claude Sonnet 4.5",
+      "GPT-5",
+      "AAO-HNS FAQ"
+    ],
+    "scale": "14 FAQs, 5 GenAI systems, 5 blinded expert raters",
+    "key_findings": "OpenEvidence scored highest (4.58/6 composite) among 5 GenAI systems and guideline FAQ. Differences sensitive to citation scoring. Longer responses correlated with higher ratings. None met sixth-grade readability.",
+    "type": "head-to-head comparison",
+    "tags": [
+      "OpenEvidence",
+      "GPT-4o",
+      "Gemini",
+      "Claude",
+      "GPT-5",
+      "patient education",
+      "BPPV",
+      "head-to-head",
+      "QAMAI"
+    ]
+  },
+  {
+    "id": "pubmed:43085212",
+    "source": "PubMed",
+    "title": "Assessment of artificial intelligence chatbot responses for gynecologic cancer management.",
+    "authors": [
+      "Barger A",
+      "Negatu D",
+      "Cosgrove C",
+      "Zighelboim I",
+      "Taylor N",
+      "Chen YS",
+      "Graul A",
+      "Huepenbecker SP"
+    ],
+    "journal": "Gynecologic Oncology",
+    "published": "2026-11-25",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43085212/",
+    "tools_evaluated": [
+      "OpenEvidence 2026",
+      "ChatGPT 5.0 Basic",
+      "Microsoft CoPilot GPT 5.1"
+    ],
+    "scale": "20 gynecologic oncology management questions, 3 chatbots",
+    "key_findings": "OpenEvidence most accurate and complete (1.45/2) among 3 chatbots for gynecologic oncology. Highest DISCERN quality score (50.7). ChatGPT had highest patient understandability (PEMAT 82.2%). OpenEvidence had highest reading grade level (17.9 FKGL).",
+    "type": "head-to-head comparison",
+    "tags": [
+      "OpenEvidence",
+      "ChatGPT",
+      "CoPilot",
+      "gynecologic oncology",
+      "head-to-head",
+      "DISCERN",
+      "PEMAT"
+    ]
+  },
+  {
+    "id": "pubmed:43083176",
+    "source": "PubMed",
+    "title": "Agreement across regulatory, digital, and generative artificial intelligence tools in detecting potential drug-drug interactions.",
+    "authors": [
+      "Carollo M",
+      "Cristini I",
+      "Crisafulli S",
+      "Cascone D",
+      "L'Abbate L",
+      "Trifirò G"
+    ],
+    "journal": "Expert Opinion on Drug Metabolism & Toxicology",
+    "published": "2026-11-26",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43083176/",
+    "tools_evaluated": [
+      "AIFA SmPC",
+      "FDA Prescribing Information",
+      "Micromedex",
+      "Drugs.com",
+      "ChatGPT",
+      "OpenEvidence"
+    ],
+    "scale": "100 drug pairs, 6 sources",
+    "key_findings": "100 drug pairs evaluated by 6 sources. DDI detection agreement moderate (AC1 0.57); severity classification poor (AC2 0.13). AI tools may assist but variability limits interchangeability with established resources. ChatGPT most sensitive (49 interactions), Micromedex most conservative (17).",
+    "type": "head-to-head comparison",
+    "tags": [
+      "OpenEvidence",
+      "ChatGPT",
+      "Micromedex",
+      "Drugs.com",
+      "drug-drug interactions",
+      "DDI",
+      "head-to-head",
+      "agreement study"
+    ]
+  },
+  {
+    "id": "arxiv:2611.39723",
+    "source": "arXiv",
+    "title": "BanTMedQA: A Multimodal Benchmark for Open-Ended Bangla Medical Question Answering",
+    "authors": [
+      "Rafid Ahmed",
+      "Md. Faiyaz Abdullah Sayeedi",
+      "Fariha Anjum Shifa",
+      "Mir Sazzat Hossain",
+      "Faria Iffat Reshma"
+    ],
+    "journal": "arXiv preprint",
+    "published": "2026-11-29",
+    "url": "http://arxiv.org/abs/2611.39723v1",
+    "tools_evaluated": [],
+    "scale": "Benchmark dataset",
+    "key_findings": "First multimodal open-ended medical QA benchmark for Bangla. Addresses real-world patient communication patterns in Bangladesh including code-switching.",
+    "type": "benchmark dataset",
+    "tags": [
+      "medical benchmark",
+      "multimodal",
+      "Bangla",
+      "low-resource",
+      "open-ended QA"
+    ]
+  },
+  {
+    "id": "arxiv:2611.39634",
+    "source": "arXiv",
+    "title": "Patient Register Does Not Alter Clinical AI Diagnosis: A 115,200-Call Paired Equivalence Study",
+    "authors": [
+      "Jingsong Xia"
+    ],
+    "journal": "arXiv preprint",
+    "published": "2026-11-29",
+    "url": "http://arxiv.org/abs/2611.39634v1",
+    "tools_evaluated": [
+      "8 LLM models (not named in abstract)"
+    ],
+    "scale": "400 cases, 6 registers, 8 models, 115,200 calls",
+    "key_findings": "115,200-call paired equivalence study across 8 models and 6 communication registers. Patient register does not significantly alter AI diagnostic accuracy when clinical content is locked. Finding generalizes from conversational to one-shot submission paradigm.",
+    "type": "robustness evaluation",
+    "tags": [
+      "clinical AI",
+      "diagnostic accuracy",
+      "patient communication",
+      "equivalence study",
+      "LLM",
+      "register",
+      "robustness"
+    ]
+  },
+  {
+    "id": "arxiv:2611.33012",
+    "source": "arXiv",
+    "title": "Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study",
+    "authors": [
+      "Neda Ghafouri"
+    ],
+    "journal": "arXiv preprint",
+    "published": "2026-11-24",
+    "url": "http://arxiv.org/abs/2611.33012v1",
+    "tools_evaluated": [
+      "6 open-weight LLM judges (via MedAgentBench)"
+    ],
+    "scale": "416 faulty trajectories, 8 error categories, 6 LLM judges",
+    "key_findings": "416 faulty trajectories with 8 error categories tested against 6 LLM judges. Access to clinical evidence significantly improves judge reliability. Judges may flag more actions rather than genuinely recognizing errors. Highlights risks of using LLMs to evaluate clinical AI safety.",
+    "type": "safety evaluation",
+    "tags": [
+      "clinical AI safety",
+      "LLM judges",
+      "fault injection",
+      "MedAgentBench",
+      "EHR",
+      "unsafe actions"
+    ]
+  },
+  {
+    "id": "arxiv:2611.27301",
+    "source": "arXiv",
+    "title": "Observed, Curated, Reused: Observation Bias in Clinical AI Evaluation",
+    "authors": [
+      "Md Shamim Ahmed",
+      "Lukas Galke Poech",
+      "Richard Röttger"
+    ],
+    "journal": "arXiv preprint",
+    "published": "2026-11-20",
+    "url": "http://arxiv.org/abs/2611.27301v1",
+    "tools_evaluated": [],
+    "scale": "6,503 clinical cases, 6 HPO releases (Oct 2021-Jun 2026)",
+    "key_findings": "Observation bias in clinical AI evaluation: unexamined symptoms blur with confirmed negatives. Self-referential loops in benchmarks where patients evaluated against their own published cases. 6,503 cases tracked across 6 HPO releases.",
+    "type": "evaluation methodology",
+    "tags": [
+      "observation bias",
+      "clinical AI evaluation",
+      "HPO",
+      "knowledge graphs",
+      "benchmark validity"
+    ]
   }
 ]

@@ -2,13 +2,78 @@
 // Head-to-head standing derived from evaluation studies.
 var scoreboardData = {
  "generated": "2026-12-03",
- "total": 50,
+ "total": 54,
  "tally": {
   "oe": 5,
-  "mixed": 40,
+  "mixed": 44,
   "competitor": 5
  },
  "rows": [
+  {
+   "title": "Blinded comparison of generative artificial intelligence and a guideline-derived patient FAQ for patient education in benign paroxysmal positional vertigo.",
+   "journal": "Journal of Vestibular Research",
+   "published": "2026-12-02",
+   "tools": [
+    "OpenEvidence",
+    "GPT-4o",
+    "Gemini 2.5 Pro",
+    "Claude Sonnet 4.5",
+    "GPT-5",
+    "AAO-HNS FAQ"
+   ],
+   "position": "mixed",
+   "confidence": "reported",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43125482/",
+   "finding": "OpenEvidence scored highest (4.58/6 composite) among 5 GenAI systems and guideline FAQ. Differences sensitive to citation scoring. Longer responses correlated with higher ratings. None met sixth-grade readability."
+  },
+  {
+   "title": "Blinded comparison of generative artificial intelligence and a guideline-derived patient FAQ for patient education in benign paroxysmal positional vertigo.",
+   "journal": "Journal of Vestibular Research",
+   "published": "2026-12-02",
+   "tools": [
+    "OpenEvidence",
+    "GPT-4o",
+    "Gemini 2.5 Pro",
+    "Claude Sonnet 4.5",
+    "GPT-5",
+    "AAO-HNS FAQ"
+   ],
+   "position": "mixed",
+   "confidence": "reported",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43125482/",
+   "finding": "OpenEvidence scored highest (4.58/6 composite) among 5 GenAI systems and guideline FAQ. Differences sensitive to citation scoring. Longer responses correlated with higher ratings. None met sixth-grade readability."
+  },
+  {
+   "title": "Agreement across regulatory, digital, and generative artificial intelligence tools in detecting potential drug-drug interactions.",
+   "journal": "Expert Opinion on Drug Metabolism & Toxicology",
+   "published": "2026-11-26",
+   "tools": [
+    "AIFA SmPC",
+    "FDA Prescribing Information",
+    "Micromedex",
+    "Drugs.com",
+    "ChatGPT",
+    "OpenEvidence"
+   ],
+   "position": "mixed",
+   "confidence": "reported",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43083176/",
+   "finding": "100 drug pairs evaluated by 6 sources. DDI detection agreement moderate (AC1 0.57); severity classification poor (AC2 0.13). AI tools may assist but variability limits interchangeability with established resources. ChatGPT most sensitive (49 interactions), Mic"
+  },
+  {
+   "title": "Assessment of artificial intelligence chatbot responses for gynecologic cancer management.",
+   "journal": "Gynecologic Oncology",
+   "published": "2026-11-25",
+   "tools": [
+    "OpenEvidence 2026",
+    "ChatGPT 5.0 Basic",
+    "Microsoft CoPilot GPT 5.1"
+   ],
+   "position": "mixed",
+   "confidence": "reported",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085212/",
+   "finding": "OpenEvidence most accurate and complete (1.45/2) among 3 chatbots for gynecologic oncology. Highest DISCERN quality score (50.7). ChatGPT had highest patient understandability (PEMAT 82.2%). OpenEvidence had highest reading grade level (17.9 FKGL)."
+  },
   {
    "title": "Medical Literature-Specific AI: Analyzing performance of OpenEvidence, Heidi Evidence, Consensus, and PubMed.ai in Lacrimal Drainage Disorders",
    "journal": "Ophthalmic Plastic and Reconstructive Surgery",
@@ -481,48 +546,6 @@ var scoreboardData = {
    "confidence": "reported",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43022851/",
    "finding": "Purpose As the adoption of large language models (LLMs) accelerates in healthcare, the evaluation of their accuracy must accelerate in tandem. This study compares six LLMs' ability to generate accurate, thorough, and high-quality scientific technical writing i"
-  },
-  {
-   "title": "OpenEvidence clinical question-answering platform: systematic review of early evaluations.",
-   "journal": "npj Digital Medicine",
-   "published": "2026",
-   "tools": [
-    "OpenEvidence"
-   ],
-   "position": "mixed",
-   "confidence": "confirmed",
-   "url": "https://www.nature.com/articles/s41746-026-03077-4",
-   "finding": "Eleven studies included. OpenEvidence generated clinically relevant, evidence-supported responses with lower fabricated citation rates than general-purpose LLMs. First systematic review of OpenEvidence evaluations."
-  },
-  {
-   "title": "Comparative Analysis of Six Large Language Models' Generative Ability for Scientific Technical Writing in Ophthalmologic Subspecialties.",
-   "journal": "Cureus",
-   "published": "2026",
-   "tools": "",
-   "position": "mixed",
-   "confidence": "reported",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43022851/",
-   "finding": "Purpose As the adoption of large language models (LLMs) accelerates in healthcare, the evaluation of their accuracy must accelerate in tandem. This study compares six LLMs' ability to generate accurate, thorough, and high-quality scientific technical writing i"
-  },
-  {
-   "title": "OpenEvidence Accuracy and Repeatability on MedXpertQA Subspecialty Scenarios",
-   "journal": "medRxiv preprint",
-   "published": "2025-12-04",
-   "tools": "OpenEvidence Quick Consult (31% avg), Deep Consult (39.5% avg)",
-   "position": "mixed",
-   "confidence": "reported",
-   "url": "https://www.medrxiv.org/content/10.1101/2025.11.29.25341091v1",
-   "finding": "OE accuracy: 28-34% across evaluators (avg 31%)"
-  },
-  {
-   "title": "The accuracy and repeatability of OpenEvidence on complex medical subspecialty scenarios: a pilot study",
-   "journal": "medRxiv preprint",
-   "published": "2025-12-04",
-   "tools": "OpenEvidence Quick Consult, OpenEvidence Deep Consult",
-   "position": "mixed",
-   "confidence": "reported",
-   "url": "https://www.medrxiv.org/content/10.1101/2025.11.29.25341091v1",
-   "finding": "Deep Consult max accuracy: 41% on MedXpertQA subspecialty scenarios"
   }
  ]
 };
