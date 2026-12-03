@@ -6145,6 +6145,50 @@
    "week": "2026-W49",
    "date": "2026-12-03",
    "state": {
+    "MedGen Japan": {
+     "us": "no",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "yes",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "NCCN Guidelines Navigator": {
+     "us": "yes",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "Mediwhale Dr. Noon CVD": {
+     "us": "yes",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "BEACON (Celerity)": {
+     "us": "no",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "yes",
+     "mea": "no"
+    },
     "Arkstone Next": {
      "us": "yes",
      "eu": "no",
@@ -7527,6 +7571,127 @@
      "cn": "no",
      "in": "no",
      "jp": "yes",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "Daewoong Pharmaceutical (thynC)": {
+     "us": "no",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "Reflection AI": {
+     "us": "no",
+     "eu": "no",
+     "uk": "yes",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "Legion Health": {
+     "us": "yes",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "BostonGene": {
+     "us": "yes",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "Talus Bio": {
+     "us": "yes",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "House 1.0 (Grata)": {
+     "us": "yes",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "Otter Health": {
+     "us": "yes",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "DocLinq (Chloe AI)": {
+     "us": "yes",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "Evidence Finder": {
+     "us": "no",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "yes",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "Ayu 2.0 (Intelehealth)": {
+     "us": "no",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "yes",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "HIVE AI Platform": {
+     "us": "no",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "yes",
+     "jp": "no",
      "sea": "no",
      "latam": "no",
      "mea": "no"

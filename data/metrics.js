@@ -218,12 +218,12 @@ var siteMetrics = {
     }
   },
   "counts": {
-    "partners": 65,
-    "competitors": 49,
-    "research": 835,
-    "benchmarks": 393,
-    "publications": 148,
-    "timeline": 236,
+    "partners": 69,
+    "competitors": 52,
+    "research": 844,
+    "benchmarks": 401,
+    "publications": 153,
+    "timeline": 235,
     "sources": 67
   }
 };

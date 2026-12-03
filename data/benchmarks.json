@@ -9229,5 +9229,30 @@
       "knowledge graphs",
       "benchmark validity"
     ]
+  },
+  {
+    "id": "arxiv:2611.27390",
+    "source": "arXiv",
+    "title": "Evidence sufficiency assessment enables cost-effective review allocation in on-premise clinical AI agents",
+    "authors": [
+      "Yiwen Qiu",
+      "Che Sun",
+      "Shu Shen",
+      "Wentao Wang"
+    ],
+    "journal": "arXiv preprint",
+    "published": "2026-11-20",
+    "url": "http://arxiv.org/abs/2611.27390v1",
+    "tools_evaluated": [],
+    "scale": "1,605 cases across MIRA-v2, CDM, VivaBench, and in-hospital liver malignancy cohorts",
+    "key_findings": "Training-free three-tier sequential triage protocol. MIRA-v2 single-run top-50% pass rate 98.91% matching five-run consistency, saving ~80% compute. Calibration false-certification rate 0.00%-3.50%.",
+    "type": "clinical AI safety",
+    "tags": [
+      "evidence sufficiency",
+      "clinical AI agents",
+      "triage protocol",
+      "calibration",
+      "safety"
+    ]
   }
 ]
