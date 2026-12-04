@@ -123,8 +123,8 @@ fi
 # --------------------------------------------------------------------------
 # 3. Regenerate the derived front-end data from the healed sources
 # --------------------------------------------------------------------------
-SRC_DATA="data/timeline.js data/competitors.js data/partners.js data/globalMatrix.js data/research.json data/benchmarks.json"
-DERIVED="data/signals.js data/search-index.js data/scoreboard.js data/matrix-changes.js data/matrix-history.json"
+SRC_DATA="data/timeline.js data/competitors.js data/competitors.csv data/partners.js data/globalMatrix.js data/research.json data/benchmarks.json"
+DERIVED="data/signals.js data/search-index.js data/scoreboard.js data/matrix-changes.js data/matrix-history.json data/competitorsLong.js"
 
 if [ -f scripts/build_frontend_data.js ] && command -v node >/dev/null 2>&1; then
   SRC_CHANGED=0
@@ -154,7 +154,7 @@ fi
 # rebuild. That is a host-setup problem, not a data problem, so a missing
 # dependency warns instead of blocking; a rebuild that actually runs and fails
 # is a real error and blocks.
-CHAT_SOURCES="data/abridgePartners.js data/abridgeProducts.js data/abridgeResearch.js data/abridgeSources.js data/abridgeTimeline.js data/benchmarks.js data/benchmarks.json data/competitors.js data/dxTimeline.js data/emergingTrends.js data/future.js data/globalMatrix.js data/globalRegions.js data/globalTimeline.js data/modelStack.js data/oeFeatures.js data/partners.js data/phaFreeTier.js data/phaPlayers.js data/phaResearch.js data/phaSources.js data/phaTimeline.js data/pharma.js data/products.js data/publications.js data/publishers.js data/regulatory.js data/research.json data/sctPublished.js data/sctResults.js data/signals.js data/sources.js data/timeline.js"
+CHAT_SOURCES="data/abridgePartners.js data/abridgeProducts.js data/abridgeResearch.js data/abridgeSources.js data/abridgeTimeline.js data/benchmarks.js data/benchmarks.json data/competitors.js data/competitorsLong.js data/dxTimeline.js data/emergingTrends.js data/future.js data/globalMatrix.js data/globalRegions.js data/globalTimeline.js data/modelStack.js data/oeFeatures.js data/partners.js data/phaFreeTier.js data/phaPlayers.js data/phaResearch.js data/phaSources.js data/phaTimeline.js data/pharma.js data/products.js data/publications.js data/publishers.js data/regulatory.js data/research.json data/sctPublished.js data/sctResults.js data/signals.js data/sources.js data/timeline.js"
 
 if [ -f scripts/build_chat_index.js ] && command -v node >/dev/null 2>&1; then
   CHAT_CHANGED=0

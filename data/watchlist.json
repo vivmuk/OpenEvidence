@@ -1,0 +1,254 @@
+{
+  "updated": "2026-12-04",
+  "purpose": "Named-vendor watchlist. The generic sweep queries ('new clinical AI tool launch 2026', 'clinical decision support AI new startup 2026') contain no company name, so they only ever surface startups. An incumbent shipping a new product is invisible to them: Elsevier's ClinicalKey AI patient-context upgrade reached the site only because a third-party roundup blog happened to mention it, not because anything was watching Elsevier. Every vendor below is searched BY NAME, which is the only way to catch a new entrant or a new product from an incumbent.",
+  "howToUse": "Rotate through vendors[] on each sweep (about 8 per run) so the whole list is covered inside a month. Run each vendor's queries with the Venice Exa search helper, then classify every hit as NEW ENTRANT, INCUMBENT UPDATE or NOISE, and write it to the destination that matches. A vendor that is already tracked still has to be swept: a new product from a known company is a market development, and it lands on a different surface from a new company.",
+  "writeDestinations": {
+    "newEntrant": "data/competitors.js profile card with entrant:true, badge:'NEW ENTRANT', firstSeen:<date>; plus a data/globalTimeline.js entry; plus a data/globalMatrix.js row; plus a data/competitors.csv row.",
+    "incumbentUpdate": "data/globalTimeline.js entry; plus a data/competitors.js news entry; plus a data/modelStack.js entry if the underlying model changed; plus a data/competitors.csv row when the row is new.",
+    "both": "Every hit updates the data/competitors.csv row as well. That CSV is now rendered on the competitors page, so a row added there is a competitor a visitor can actually read."
+  },
+  "newEntrantPatterns": [
+    "first AI clinical decision support tool launched 2026",
+    "new entrant clinical AI market 2026 health systems",
+    "clinical AI startup first hospital deployment 2026",
+    "clinician AI assistant launches 2026",
+    "AI medical search new company 2026 launch",
+    "disruptor UpToDate ClinicalKey 2026 new tool"
+  ],
+  "vendors": [
+    {
+      "name": "Elsevier",
+      "product": "ClinicalKey AI / ClinicalKey Nursing AI",
+      "tier": "incumbent-platform",
+      "why": "Built ClinicalKey AI with OpenEvidence's engine in 2024, ended that partnership in Nov 2026 and went direct. 1,200+ hospital sites worldwide, 1,500+ US sites for Ask AI, ~1,000 journals full-text. Ships new products fast (patient context Nov 2026, Nursing AI Sep 2026, ADA and JAMA content deals).",
+      "queries": [
+        "Elsevier ClinicalKey AI 2026",
+        "Elsevier clinical decision support launch 2026",
+        "Elsevier Health AI announcement 2026",
+        "Elsevier AI partnership clinical 2026"
+      ]
+    },
+    {
+      "name": "Wolters Kluwer",
+      "product": "UpToDate Expert AI / Ovid",
+      "tier": "incumbent-platform",
+      "why": "The incumbent being displaced, but actively repositioning. Acquired AgileMD for up to $100M, and licenses UpToDate Expert AI into Suki Ask and Doximity Ask. Every move it makes to stay relevant via AI is a move against OpenEvidence's evidence layer.",
+      "queries": [
+        "Wolters Kluwer UpToDate Expert AI 2026",
+        "Wolters Kluwer AI clinical acquisition 2026",
+        "Wolters Kluwer Ovid AI launch 2026",
+        "UpToDate API partnership 2026"
+      ]
+    },
+    {
+      "name": "Springer Nature",
+      "product": "Springer Nature AI / Nature / SpringerLink",
+      "tier": "incumbent-platform",
+      "why": "One of the four largest medical-research publishers, and already a content partner of OpenEvidence (Mar 2026). Any Springer Nature AI product that competes for evidence retrieval sits directly against that partnership.",
+      "queries": [
+        "Springer Nature AI clinical decision support 2026",
+        "Springer Nature AI research tool launch 2026",
+        "Nature Medicine AI product 2026"
+      ]
+    },
+    {
+      "name": "Wiley",
+      "product": "Wiley AI / Cochrane",
+      "tier": "incumbent-platform",
+      "why": "Content partner of OpenEvidence (Mar 2026) and of Abridge (Nov 2026, via Cochrane). Wiley selling its own AI retrieval product would put it on both sides of the market.",
+      "queries": [
+        "Wiley AI clinical tool 2026",
+        "Wiley Cochrane AI product launch 2026",
+        "Wiley publishing AI assistant physicians 2026"
+      ]
+    },
+    {
+      "name": "JAMA Network and NEJM",
+      "product": "JAMA Network AI / NEJM AI",
+      "tier": "incumbent-platform",
+      "why": "Content partners of OpenEvidence (NEJM, JAMA Network) and, since Oct 2026, also licensing full text into Elsevier's ClinicalKey AI. A first-party JAMA or NEJM AI product would be a direct move.",
+      "queries": [
+        "JAMA Network AI product 2026",
+        "NEJM AI assistant launch 2026",
+        "JAMA Network AI clinical decision support 2026"
+      ]
+    },
+    {
+      "name": "Thomson Reuters and MD and A",
+      "product": "ProClinical / Micromedex / Decision Maker",
+      "tier": "incumbent-platform",
+      "why": "Large healthcare-information incumbent with a clinical decision layer that has not shown up on the competitor grid at all.",
+      "queries": [
+        "Thomson Reuters healthcare AI clinical 2026",
+        "MD and A AI clinical decision support 2026",
+        "Micromedex AI 2026 launch"
+      ]
+    },
+    {
+      "name": "EBSCO",
+      "product": "DynaMedex / Dyna AI Mode",
+      "tier": "incumbent-platform",
+      "why": "Shipped Dyna AI Mode (Feb 2026), joining the legacy-reference-platform AI retrofit wave. Already appears in the global timeline but has no competitor card.",
+      "queries": [
+        "EBSCO DynaMedex AI 2026",
+        "EBSCO Dyna AI Mode launch 2026",
+        "EBSCO clinical AI library update 2026"
+      ]
+    },
+    {
+      "name": "BMJ and AMBOSS",
+      "product": "BMJ Best Practice / AMBOSS AI",
+      "tier": "incumbent-platform",
+      "why": "Two evidence-reference platforms that ship AI assistants to the same clinicians, both with international footprints.",
+      "queries": [
+        "BMJ Best Practice AI 2026 launch",
+        "AMBOSS AI assistant clinical 2026",
+        "BMJ AI medical evidence tool update 2026"
+      ]
+    },
+    {
+      "name": "Medscape and WebMD",
+      "product": "Medscape AI / MD plus / WebMD",
+      "tier": "incumbent-platform",
+      "why": "Large clinician-facing platform that already has an assistant surface and reach; not currently on the competitor grid.",
+      "queries": [
+        "Medscape AI tool launch 2026",
+        "WebMD MD plus AI clinicians 2026",
+        "Medscape Copilot physicians 2026"
+      ]
+    },
+    {
+      "name": "Merative and McGraw Hill",
+      "product": "Merative AI / AccessMedicine AI",
+      "tier": "incumbent-platform",
+      "why": "Mid-size clinical reference and drug-content incumbents, both of the classic profile of the publisher quietly bolting AI onto an installed base.",
+      "queries": [
+        "Merative AI clinical 2026",
+        "AccessMedicine AI McGraw Hill 2026",
+        "Merative DynaMedex AI update 2026"
+      ]
+    },
+    {
+      "name": "Google",
+      "product": "Gemini for Healthcare / Health Deep Research / MedGemma",
+      "tier": "tech-platform",
+      "why": "Launched Gemini for Healthcare (Nov 2026), an agentic platform for clinical, financial and administrative workflows. Marked in the emerging-trends data as Google's direct entry into the enterprise clinical AI layer.",
+      "queries": [
+        "Google Gemini for healthcare launch 2026",
+        "Google Health AI product 2026",
+        "MedGemma release 2026"
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "product": "Copilot Health / Dragon Copilot",
+      "tier": "tech-platform",
+      "why": "Already a competitor card via Dragon Copilot. Copilot Health is a separate surface aimed at consumer health and sits in the personal-health-agents tracker.",
+      "queries": [
+        "Microsoft Copilot Health 2026",
+        "Microsoft healthcare AI announcement 2026",
+        "Dragon Copilot AI 2026 update"
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "product": "ChatGPT Health / ChatGPT for Clinicians / Health API",
+      "tier": "tech-platform",
+      "why": "ChatGPT for Clinicians is a direct competitor card. ChatGPT Health is US-only and sits in the personal-health-agents tracker. A change to either re-prices the market.",
+      "queries": [
+        "OpenAI ChatGPT for Clinicians update 2026",
+        "ChatGPT Health launch 2026",
+        "OpenAI health API clinical 2026"
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "product": "Claude for Healthcare",
+      "tier": "tech-platform",
+      "why": "Already a model-stack card. Reuters reported Anthropic provides back-end support for OpenEvidence's low- and middle-income-country rollout, so changes here touch OpenEvidence too.",
+      "queries": [
+        "Anthropic Claude for Healthcare 2026",
+        "Anthropic healthcare partnership 2026",
+        "Claude clinical partnership health system 2026"
+      ]
+    },
+    {
+      "name": "Apple",
+      "product": "Apple Health intelligence",
+      "tier": "tech-platform",
+      "why": "A model-stack card and a personal-health-agents player. Consumer-health entry at a scale no clinical vendor can match, so its AI moves are market events even though it is not a CDS product.",
+      "queries": [
+        "Apple Intelligence health 2026 update",
+        "Apple Health AI clinical 2026"
+      ]
+    },
+    {
+      "name": "Epic",
+      "product": "Epic AI / Art / Emmie",
+      "tier": "tech-platform",
+      "why": "Already a model-stack card. EHR-native AI is the most direct structural threat to OpenEvidence's enterprise push because it arrives with the chart.",
+      "queries": [
+        "Epic AI 2026 launch clinical",
+        "Epic Emmie update 2026",
+        "Epic artificial intelligence health system 2026"
+      ]
+    },
+    {
+      "name": "Oracle Health and Salesforce Health",
+      "product": "Oracle Health AI / Agentforce for Health",
+      "tier": "tech-platform",
+      "why": "Large enterprise software vendors selling into the same health-system budgets with clinical agents. Oracle Health was already paired with ClinicalKey AI at San Juan Regional.",
+      "queries": [
+        "Oracle Health AI clinical 2026",
+        "Salesforce Agentforce for Health 2026",
+        "enterprise clinical AI agent platform health systems 2026"
+      ]
+    },
+    {
+      "name": "Cleveland Clinic and Mayo Clinic",
+      "product": "Cleveland Clinic Platform / Aila with Owkin / Mayo Clinic Platform",
+      "tier": "health-system-led",
+      "why": "The class the generic sweeps miss most completely. A health system that builds its own clinical AI and sells or licenses it is a new entrant by definition. Cleveland Clinic Abu Dhabi already launched Aila, called the world's first clinical AI scientist.",
+      "queries": [
+        "health system launches own clinical AI platform 2026",
+        "Cleveland Clinic AI platform 2026",
+        "Mayo Clinic AI platform clinical 2026",
+        "hospital system clinical decision support tool launch 2026"
+      ]
+    },
+    {
+      "name": "US health systems building clinical AI",
+      "product": "In-house CDS and AI tools",
+      "tier": "health-system-led",
+      "why": "Kaiser Permanente, Stanford Health Care, Mass General Brigham, NYU Langone, UCLA Health, UPMC and Ascension all have the scale to build or license their own evidence assistant. A 2026 launch by any of them is a new competitor.",
+      "queries": [
+        "health system launches in-house clinical AI tool 2026",
+        "Kaiser Permanente clinical AI 2026",
+        "Stanford Health Care AI assistant 2026",
+        "hospital network clinical AI launch 2026"
+      ]
+    },
+    {
+      "name": "Value-based care and payer AI",
+      "product": "Privia / agilon / InterWell / Aledade / Alignment",
+      "tier": "payer",
+      "why": "Payer-side clinical AI is a genuinely different buyer with a different budget. A payer AI assistant that answers clinician questions competes for the same attention even though it is not sold as a reference tool.",
+      "queries": [
+        "payer clinical decision support AI 2026",
+        "Privia Health AI 2026",
+        "value-based care AI assistant physicians 2026"
+      ]
+    },
+    {
+      "name": "Consumer and patient-facing health AI",
+      "product": "Kantesti Doctor AI and similar",
+      "tier": "consumer",
+      "why": "Narrow-workflow clinician assistants built on top of one vendor's own data. Small, but each one is a new company selling a record-grounded clinician assistant. Kantesti Doctor AI (Dec 4, 2026) is the first one this watchlist caught.",
+      "queries": [
+        "AI assistant clinicians patient records launch 2026",
+        "clinic dashboard AI assistant launch 2026",
+        "diagnostic platform AI assistant clinicians 2026"
+      ]
+    }
+  ]
+}

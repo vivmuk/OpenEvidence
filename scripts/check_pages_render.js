@@ -30,7 +30,7 @@ const ROOT = path.resolve(__dirname, '..');
 // [page, data file, exported var, render fn name, [container ids to check]]
 const PAGES = [
   ['index.html', 'data/whatsNew.js', 'whatsNewData', 'renderWhatsNew', ['whatsNewContent']],
-  ['competitors.html', 'data/competitors.js', 'competitorsData', null, ['competitorGrid']],
+  ['competitors.html', 'data/competitors.js', 'competitorsData', null, ['competitorGrid', 'competitorLongList']],
   ['publications.html', 'data/publications.js', 'publicationsData', null, ['pubList']],
   ['products.html', 'data/products.js', 'productsData', null, ['productsList']],
   ['benchmarks.html', 'data/benchmarks.js', 'benchmarksData', null, ['benchmarkList']],

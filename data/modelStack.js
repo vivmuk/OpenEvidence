@@ -1986,5 +1986,106 @@ var modelStackData = [
    }
   ],
   "alternatives": []
- }
+ },
+ {
+ "tool": "ClinicalKey AI",
+ "vendor": "Elsevier (RELX)",
+ "category": "Clinical decision support / medical search",
+ "model": "Not disclosed by Elsevier. Elsevier's own support documentation states ClinicalKey AI uses a retrieval-augmented generation system pairing multiple LLMs with search engines; third-party reporting names OpenAI and Anthropic among the model providers, hosted on AWS and Microsoft Azure under zero-retention contracts. No single model is named, and no per-answer model attribution is published.",
+ "modelFamily": "Multi-LLM retrieval-augmented generation over Elsevier's licensed content corpus - multiple LLMs, none named by the vendor",
+ "confidence": "reported",
+ "asOf": "2026-12-04",
+ "userSelectable": false,
+ "notes": "ClinicalKey AI launched in March 2024 in partnership with OpenEvidence, built on OpenEvidence's own engine - OpenEvidence still hosts an announcement titled 'OpenEvidence powers Elsevier's ClinicalKey AI', and FierceHealthcare reported the launch 'in partnership with AI company OpenEvidence'. Elsevier ended that three-year partnership in November 2026 and shipped its own implementation. On 2026-11-16 Elsevier announced ClinicalKey AI can access a patient's entire medical record inside the EHR and evaluate treatment plans against its evidence corpus, with full-text from approximately 1,000 journals; Elsevier states it is used at more than 1,200 hospital sites worldwide. The patient-context capability is limited to US deployments. Elsevier's own support centre, last updated 2026-09-06, describes the architecture as 'a complex RAG (Retrieval Augmented Generation) system that pairs multiple LLMs with search engines' - confirming multiple models while naming none. Elsevier's CTO of Health Markets, Rhett Alden, said in December 2024 that the product is not 'a trained large language model with our data'. A third-party vendor profile states Elsevier names OpenAI and Anthropic among its model providers, hosted on AWS and Microsoft Azure under zero retention contracts. Content position: JAMA Network full-text and visuals (2026-10-07), American Diabetes Association guidelines and Diabetes Care (2026-12-03), ClinicalKey Nursing AI launched globally (2026-09-29), 'Ask AI' reaching more than 1,500 US hospital sites (2026-08-27). Commercially this is the clinical-grade AI workspace of RELX's Decision Support business, which RELX described on 2026-11-03 as performing strongly; Elsevier's STM segment was 28% of RELX revenue in H1 2026. For OpenEvidence the structural point is geographic: OpenEvidence withdrew from the EU and UK on 2026-04-28 over EU AI Act uncertainty, and ClinicalKey AI did not.",
+ "conflict": "Elsevier never names a model, so 'OpenAI and Anthropic' is third-party reporting rather than a vendor statement, and the 'multiple LLMs' description is consistent with a rotating provider set rather than a fixed pair. Two further ambiguities: Elsevier's 2024-12 remark that ClinicalKey AI is not a fine-tuned LLM describes the retrieval architecture, not the foundation model, so it does not contradict the reported provider claim; and the widely repeated claim that ClinicalKey AI was built on OpenEvidence's engine describes the 2024 launch - after the November 2026 partnership ended, which model serves the current product is not disclosed. Third-party 'ClinicalKey AI vs OpenEvidence' comparison pages are not authoritative and are not used here.",
+ "stack": [
+  {
+   "l": "Architecture",
+   "v": "RAG - retrieval then multi-LLM synthesis"
+  },
+  {
+   "l": "Models",
+   "v": "Multiple LLMs, none named by vendor"
+  },
+  {
+   "l": "Reported providers",
+   "v": "OpenAI + Anthropic (third-party report)"
+  },
+  {
+   "l": "Hosting",
+   "v": "AWS + Microsoft Azure, zero-retention contracts"
+  },
+  {
+   "l": "Content corpus",
+   "v": "~1,000 journals full-text + books, guidelines"
+  },
+  {
+   "l": "Point of care",
+   "v": "EHR + API enabled (patient context, US only)"
+  },
+  {
+   "l": "Originally built on",
+   "v": "OpenEvidence engine (2024 launch)"
+  }
+ ],
+ "citations": [
+  {
+   "title": "Which large language models (LLMs) does ClinicalKey use? | ClinicalKey AI Support Center",
+   "url": "https://www.elsevier.support/clinicalkeyai/answer/which-large-language-models-does-clinicalkey-use",
+   "date": "2026-09-06",
+   "kind": "vendor",
+   "quote": "ClinicalKey AI uses a complex RAG (Retrieval Augmented Generation) system that pairs multiple LLMs with search engines that first retrieve content and documents relevant to the user's question."
+  },
+  {
+   "title": "Elsevier's ClinicalKey AI combines world-leading content and patient-specific information to set a new standard in clinical decision support",
+   "url": "https://www.prnewswire.com/news-releases/elseviers-clinicalkey-ai-combines-world-leading-content-and-patient-specific-information-to-set-a-new-standard-in-clinical-decision-support-302940255.html",
+   "date": "2026-11-16",
+   "kind": "vendor",
+   "quote": "Used in more than 1,200 hospital sites across the world"
+  },
+  {
+   "title": "Elsevier's ClinicalKey AI combines world-leading content and patient-specific information to set a new standard in clinical decision support",
+   "url": "https://www.prnewswire.com/news-releases/elseviers-clinicalkey-ai-combines-world-leading-content-and-patient-specific-information-to-set-a-new-standard-in-clinical-decision-support-302940255.html",
+   "date": "2026-11-16",
+   "kind": "vendor",
+   "quote": "ClinicalKey AI offers integration of point-of-care AI, market-leading content and the patient's medical record across different EHR platforms"
+  },
+  {
+   "title": "Elsevier Brings Patient Record Context Into ClinicalKey AI",
+   "url": "https://www.unite.ai/elsevier-brings-patient-record-context-into-clinicalkey-ai/",
+   "date": "2026-11-16",
+   "kind": "press",
+   "quote": "The patient-context feature is currently limited to United States deployments."
+  },
+  {
+   "title": "ClinicalKey AI: capabilities and pricing | AI Health Index",
+   "url": "https://aihealthindex.io/vendors/clinicalkey-ai",
+   "date": "undated (accessed 2026-12-04)",
+   "kind": "third-party",
+   "quote": "Elsevier names OpenAI and Anthropic among its model providers, hosted on AWS and Microsoft Azure under zero retention contracts."
+  },
+  {
+   "title": "Elsevier Health unveils conversational clinical decision support",
+   "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/elsevier-health-unveils-ai-driven-clinical-decision-support-too",
+   "date": "2024-03-01",
+   "kind": "press",
+   "quote": "Elsevier Health has launched an generative AI-driven version of its flagship clinical decision support tool, ClinicalKey, in partnership with AI company OpenEvidence."
+  },
+  {
+   "title": "Elsevier and the American Diabetes Association team up to deliver latest guidelines for ClinicalKey AI",
+   "url": "https://www.prnewswire.com/news-releases/elsevier-and-the-american-diabetes-association-team-up-to-deliver-latest-guidelines-for-clinicalkey-ai-302953884.html",
+   "date": "2026-12-03",
+   "kind": "vendor",
+   "quote": "The content agreement brings information from prestigious journals such as Diabetes Care, standards of care, handbooks and algorithms"
+  },
+  {
+   "title": "Elsevier and JAMA Network sign strategic content agreement for ClinicalKey AI",
+   "url": "https://www.prnewswire.com/news-releases/elsevier-and-jama-network-sign-strategic-content-agreement-for-clinicalkey-ai-302899585.html",
+   "date": "2026-10-07",
+   "kind": "vendor",
+   "quote": "Full-text content and visuals from the JAMA Network will inform answers delivered through ClinicalKey AI"
+  }
+ ],
+ "alternatives": []
+}
 ];

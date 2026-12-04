@@ -376,6 +376,64 @@ function banner(name, note) {
          `// ${note}\n`;
 }
 
+/** Minimal CSV parser that tolerates unquoted commas in the last column. */
+function parseCsv(text) {
+  const rows = [];
+  for (const line of text.split(/\r?\n/)) {
+    if (!line.trim()) continue;
+    const cells = [];
+    let cur = '';
+    let quoted = false;
+    for (let i = 0; i < line.length; i++) {
+      const ch = line[i];
+      if (ch === '"') {
+        if (quoted && line[i + 1] === '"') { cur += '"'; i++; }
+        else quoted = !quoted;
+      } else if (ch === ',' && !quoted) {
+        cells.push(cur); cur = '';
+      } else {
+        cur += ch;
+      }
+    }
+    cells.push(cur);
+    rows.push(cells);
+  }
+  return rows;
+}
+
+// -------------------------------------------------------- competitor long list
+// data/competitors.csv is where the weekly tracker appends a newly-discovered
+// competitor. It had 52 rows that NO page rendered: the competitors page read
+// data/competitors.js instead, so the page advertised "52 competitors tracked"
+// while showing 13 cards. A new entrant landed in a file nobody looked at.
+//
+// Project the CSV into a front-end data file so the wider watch is visible
+// and the count on the page is backed by something a visitor can actually
+// read.
+const COMPETITOR_CSV_COLUMNS = [
+  'company', 'founded', 'hq', 'type', 'focus', 'keyProduct', 'launchDate',
+  'revenue', 'valuation', 'physicians', 'healthSystems', 'funding',
+  'investors', 'comparison', 'url',
+];
+
+function buildCompetitorLong() {
+  const csvPath = path.join(DATA, 'competitors.csv');
+  if (!fs.existsSync(csvPath)) return [];
+  const rows = parseCsv(fs.readFileSync(csvPath, 'utf8'));
+  const out = [];
+  for (const cells of rows.slice(1)) {
+    if (!cells.length || !cells[0] || !cells[0].trim()) continue;
+    const row = {};
+    COMPETITOR_CSV_COLUMNS.forEach((key, i) => { row[key] = (cells[i] || '').trim(); });
+    if (!row.company) continue;
+    // The site bans em-dashes in prose, and the copy-tell healer only runs
+    // before this rebuild, so strip them here rather than let them ship.
+    for (const key of Object.keys(row)) row[key] = String(row[key]).replace(/\u2014/g, '-');
+    out.push(row);
+  }
+  return out;
+}
+
 function main() {
   const timeline = loadJsVar('timeline.js', 'timelineData');
   const competitors = loadJsVar('competitors.js', 'competitorsData');
@@ -391,6 +449,7 @@ function main() {
   const index = buildIndex({ timeline, competitors, partners, research, benchmarks });
   const scoreboard = buildScoreboard(benchmarks, research);
   const matrixChanges = buildMatrixChanges(loadJsVar('globalMatrix.js', 'globalMatrixData'));
+  const competitorLong = buildCompetitorLong();
 
   fs.writeFileSync(path.join(DATA, 'signals.js'),
     banner('signals.js', 'Materiality-ranked events. score 1-100; confidence: confirmed|reported|inferred.') +
@@ -408,7 +467,12 @@ function main() {
     banner('matrix-changes.js', 'Availability movements vs the previous weekly snapshot.') +
     `var matrixChangesData = ${JSON.stringify(matrixChanges, null, 1)};\n`);
 
+  fs.writeFileSync(path.join(DATA, 'competitorsLong.js'),
+    banner('competitorsLong.js', 'Broader tracked competitor landscape, projected from data/competitors.csv.') +
+    `var competitorsLongData = ${JSON.stringify(competitorLong, null, 1)};\n`);
+
   console.log(`signals:    ${signals.length} (top score ${signals[0] ? signals[0].score : 0})`);
+  console.log(`competitors: ${competitorLong.length} rows in the broader tracked landscape`);
   console.log(`index:      ${index.length} entries`);
   console.log(`scoreboard: ${scoreboard.rows.length} shown of ${scoreboard.total} comparative studies`, JSON.stringify(scoreboard.tally));
   console.log(`matrix:     ${matrixChanges.changeCount} changes vs ${matrixChanges.baselineWeek || '(no baseline yet)'}`);

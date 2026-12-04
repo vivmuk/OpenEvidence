@@ -36,7 +36,7 @@
   </div>
   <div class="sidebar-footer">
     <button class="theme-toggle" aria-pressed="false" onclick="toggleTheme()">☀ Light Mode</button>
-    <div class="updated-info">Updated: Aug 16, 2026</div>
+    <div class="updated-info">Updated: Dec 4, 2026</div>
   </div>
 </div>
 <div class="main-content">
@@ -54,6 +54,14 @@
     <div class="competitor-grid" id="competitorGrid"></div>
   </div>
 </section>
+
+<section id="broaderLandscape">
+  <div class="container">
+    <h2>Broader Tracked Landscape</h2>
+    <p class="section-sub" id="broaderSub">Loading the wider tracked landscape.</p>
+    <div class="competitor-long-list" id="competitorLongList"></div>
+  </div>
+</section>
 </div>
 <script src="data/scoreboard.js"></script>
 <script src="data/metrics.js"></script>
@@ -61,6 +69,7 @@
 <script src="chat.js" defer></script>
 <script src="data/whatsNew.js"></script>
 <script src="data/competitors.js"></script>
+<script src="data/competitorsLong.js"></script>
 <script>
 
 window.addEventListener('load', function() {
@@ -71,7 +80,17 @@ window.addEventListener('load', function() {
     // url}. Rendering assumed profiles only, so c.stats.map threw on the first
     // news entry and the WHOLE grid rendered empty. Render each shape, and
     // never let one bad entry blank the page again.
-    document.getElementById('competitorGrid').innerHTML = competitorsData.map(function(c) {
+    // A company that has just ENTERED the market is a different kind of fact
+    // from an incumbent shipping an update, and it was the signal that used
+    // to be missing: the generic sweeps never surfaced a new entrant, so
+    // entrants now carry an explicit `entrant` flag and sort to the top.
+    var ordered = competitorsData.slice().sort(function(a, b) {
+      var ae = (a && a.entrant) ? 1 : 0;
+      var be = (b && b.entrant) ? 1 : 0;
+      if (ae !== be) return be - ae;
+      return 0;
+    });
+    document.getElementById('competitorGrid').innerHTML = ordered.map(function(c) {
       if (!c) return '';
       if (c.stats && c.stats.length) {
         return `
@@ -81,6 +100,7 @@ window.addEventListener('load', function() {
         <div class="type">${c.type || ''}</div>
         <div class="stats">${c.stats.map(s => `<div class="stat"><span style="color:var(--oe-text-muted)">${s.l}:</span> <span class="v">${s.v}</span></div>`).join('')}</div>
         <div class="desc">${c.desc || ''}</div>
+        ${c.firstSeen ? `<div class="type first-seen">First seen: ${c.firstSeen}</div>` : ''}
         <div class="source"><a href="${c.url || '#'}" target="_blank" rel="noopener">Source →</a></div>
       </div>`;
       }
@@ -95,6 +115,30 @@ window.addEventListener('load', function() {
       </div>`;
     }).join('');
   } catch(e) { console.error("[OE] competitors render failed:", e.message); }
+
+  // The broader tracked landscape: every company in data/competitors.csv,
+  // including the ones the weekly tracker appends and the curated grid above
+  // does not have a card for. Until this existed, that list rendered nowhere.
+  try {
+    var longRows = (typeof competitorsLongData !== 'undefined' && competitorsLongData) ? competitorsLongData : [];
+    function esc(s) {
+      return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+    document.getElementById('broaderSub').innerHTML = longRows.length +
+      ' companies in the wider watch list, including new entrants and regional players that do not have a curated card above.';
+    document.getElementById('competitorLongList').innerHTML = longRows.map(function(r) {
+      var meta = [r.hq, r.type, r.launchDate ? 'launched ' + r.launchDate : ''].filter(Boolean).join(' | ');
+      return `
+      <div class="competitor-long-row">
+        <div class="cl-name">${esc(r.company)}</div>
+        ${meta ? `<div class="cl-meta">${esc(meta)}</div>` : ''}
+        ${r.focus ? `<div class="cl-focus">${esc(r.focus)}</div>` : ''}
+        ${r.comparison ? `<div class="cl-compare">${esc(r.comparison)}</div>` : ''}
+        ${r.url ? `<div class="cl-src"><a href="${esc(r.url)}" target="_blank" rel="noopener">Source →</a></div>` : ''}
+      </div>`;
+    }).join('');
+  } catch(e) { console.error("[OE] broader landscape render failed:", e.message); }
 });
 
 </script>

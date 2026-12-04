@@ -452,6 +452,21 @@ section .section-sub { font-size: 14px; color: var(--oe-text-muted); margin-bott
 .competitor-card .desc { font-size: 14px; color: var(--oe-text-dim); margin-bottom: 8px; }
 .competitor-card .source { font-size: 12px; }
 .competitor-card .source a { color: var(--oe-orange); text-decoration: none; }
+/* BROADER TRACKED LANDSCAPE - the long competitor list projected from
+   data/competitors.csv. That file is where the weekly tracker appends a
+   newly-discovered competitor; before this existed it rendered nowhere. */
+.competitor-long-list { display: grid; gap: 12px; margin-top: 8px; }
+.competitor-long-row {
+  background: var(--oe-dark-card); border: 1px solid var(--oe-dark-border);
+  border-radius: var(--oe-radius); padding: 14px 16px;
+}
+.competitor-long-row .cl-name { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+.competitor-long-row .cl-meta { font-size: 11px; color: var(--oe-text-muted); margin-bottom: 6px; }
+.competitor-long-row .cl-focus { font-size: 13px; color: var(--oe-text-dim); margin-bottom: 4px; }
+.competitor-long-row .cl-compare { font-size: 13px; color: var(--oe-text-dim); margin-bottom: 6px; }
+.competitor-long-row .cl-src a { font-size: 12px; color: var(--oe-orange); text-decoration: none; }
+.competitor-card .type.first-seen { color: var(--oe-text-muted); font-size: 11px; margin-bottom: 8px; }
+
 .competitor-card .badge {
   display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 4px;
   background: rgba(228,100,61,0.15); color: var(--oe-orange); margin-bottom: 8px;

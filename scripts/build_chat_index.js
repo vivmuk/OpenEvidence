@@ -42,6 +42,7 @@ const PRIOR = {
 const PAGE_OF = {
   'timeline.js': '/timeline',
   'competitors.js': '/competitors',
+  'competitorsLong.js': '/competitors',
   'emergingTrends.js': '/global',
   'globalTimeline.js': '/global',
   'globalMatrix.js': '/global',
@@ -75,7 +76,7 @@ const PAGE_OF = {
 
 // Human label for the kind of record.
 const KIND_OF = {
-  'timeline.js': 'Timeline', 'competitors.js': 'Competitor', 'emergingTrends.js': 'Trend',
+  'timeline.js': 'Timeline', 'competitors.js': 'Competitor', 'competitorsLong.js': 'Competitor', 'emergingTrends.js': 'Trend',
   'globalTimeline.js': 'Global timeline', 'globalMatrix.js': 'Availability matrix',
   'globalRegions.js': 'Region', 'regulatory.js': 'Regulation', 'publications.js': 'Publication',
   'signals.js': 'Signal', 'sources.js': 'Source', 'products.js': 'Product',
