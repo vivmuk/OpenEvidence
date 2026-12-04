@@ -164,4 +164,5 @@ var phaSourcesData = [
   {name:"Springer / Discover Medicine - Framework for evaluating LLM health info for safe patient action (Nov 28, 2026)", url:"https://link.springer.com/article/10.1007/s44337-026-00760-z"},
   {name:"arXiv - CareHarness: Biopsychosocial Clinical Reasoning Harness for Longitudinal Healthcare Agents (Dec 2, 2026)", url:"https://arxiv.org/abs/2612.03330"},
   {name:"AllAIWear - AI fitness coaches compared: WHOOP, Google, Oura, Apple, Garmin, Samsung (Dec 1, 2026)", url:"https://allaiwear.com/guides/ai-fitness-coaches-compared/"},
+  {name:"Future Health Journal - First, do no harm: Patient-facing AI should be judged on safety (Nov 12, 2026)", url:"https://doi.org/10.1016/j.fhj.2026.100575"},
 ];
