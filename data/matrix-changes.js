@@ -6,8 +6,9 @@ var matrixChangesData = {
  "baselineWeek": "2026-W48",
  "baselineDate": "2026-11-26",
  "statusChangeCount": 0,
- "newPlatformCount": 15,
+ "newPlatformCount": 16,
  "newPlatforms": [
+  "Kantesti Doctor AI",
   "MedGen Japan",
   "NCCN Guidelines Navigator",
   "Mediwhale Dr. Noon CVD",
@@ -24,8 +25,71 @@ var matrixChangesData = {
   "Ayu 2.0 (Intelehealth)",
   "HIVE AI Platform"
  ],
- "changeCount": 135,
+ "changeCount": 144,
  "changes": [
+  {
+   "platform": "Kantesti Doctor AI",
+   "region": "us",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Kantesti Doctor AI",
+   "region": "eu",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Kantesti Doctor AI",
+   "region": "uk",
+   "from": null,
+   "to": "yes",
+   "kind": "added"
+  },
+  {
+   "platform": "Kantesti Doctor AI",
+   "region": "cn",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Kantesti Doctor AI",
+   "region": "in",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Kantesti Doctor AI",
+   "region": "jp",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Kantesti Doctor AI",
+   "region": "sea",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Kantesti Doctor AI",
+   "region": "latam",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Kantesti Doctor AI",
+   "region": "mea",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
   {
    "platform": "MedGen Japan",
    "region": "us",
