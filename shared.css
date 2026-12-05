@@ -671,6 +671,44 @@ section { animation: fadeIn 0.6s ease-out both; }
 .competitor-card:nth-child(3) { animation-delay: 0.15s; }
 .competitor-card:nth-child(4) { animation-delay: 0.2s; }
 .competitor-card:nth-child(n+5) { animation-delay: 0.25s; }
+/* OPEN EVIDENCE PUBLICATION TAGS
+   The Publications page is a PubMed sweep, so it mixes three kinds of paper:
+   those whose SUBJECT is OpenEvidence, those that benchmarked it against other
+   tools, and general clinical-AI papers the sweep picked up. Two tags separate
+   them. The vivid one is deliberately loud: spotting the OpenEvidence studies
+   in a 150-card list is the whole point of the tag. */
+.oe-highlight-tag {
+  display: inline-block; margin-left: 8px; padding: 3px 10px; border-radius: 999px;
+  font-size: 10px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;
+  color: #fff; vertical-align: middle; white-space: nowrap;
+  background-image: linear-gradient(100deg, #E4643D 0%, #FF3D81 26%, #B14BE0 52%, #2E8BFF 76%, #16C2A3 100%);
+  background-size: 240% 100%;
+  box-shadow: 0 1px 0 rgba(255,255,255,0.35) inset, 0 2px 10px rgba(228,100,61,0.35);
+  text-shadow: 0 1px 2px rgba(0,0,0,0.35);
+  animation: oeTagSweep 12s ease-in-out infinite alternate;
+}
+@keyframes oeTagSweep { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
+.oe-eval-tag {
+  display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 999px;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
+  color: #16C2A3; background: rgba(22,194,163,0.13);
+  border: 1px solid rgba(22,194,163,0.42); vertical-align: middle; white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) { .oe-highlight-tag { animation: none; } }
+
+.pub-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 20px; }
+.pub-filter {
+  font-family: var(--oe-font); font-size: 12px; font-weight: 600; cursor: pointer;
+  padding: 6px 12px; border-radius: 999px;
+  background: var(--oe-dark-card); color: var(--oe-text-dim);
+  border: 1px solid var(--oe-dark-border); transition: all 0.2s;
+}
+.pub-filter:hover { border-color: var(--oe-orange); color: var(--oe-text); }
+.pub-filter.is-active { background: var(--oe-orange); border-color: var(--oe-orange); color: #fff; }
+.pub-filter .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+.pub-filter .dot-highlight { background: linear-gradient(100deg, #E4643D, #FF3D81, #B14BE0, #2E8BFF, #16C2A3); }
+.pub-filter .dot-evaluated { background: #16C2A3; }
+
 .feature-card { animation: fadeUp 0.4s ease-out both; transition: transform 0.3s; }
 .feature-card:hover { transform: translateY(-2px); }
 .chart-container { animation: fadeIn 0.8s ease-out both; animation-delay: 0.2s; }

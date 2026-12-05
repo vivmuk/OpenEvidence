@@ -31,7 +31,7 @@ const ROOT = path.resolve(__dirname, '..');
 const PAGES = [
   ['index.html', 'data/whatsNew.js', 'whatsNewData', 'renderWhatsNew', ['whatsNewContent']],
   ['competitors.html', 'data/competitors.js', 'competitorsData', null, ['competitorGrid', 'competitorLongList']],
-  ['publications.html', 'data/publications.js', 'publicationsData', null, ['pubList']],
+  ['publications.html', 'data/publications.js', 'publicationsData', null, ['pubList'], ['oe-highlight-tag', 'oe-eval-tag']],
   ['products.html', 'data/products.js', 'productsData', null, ['productsList']],
   ['benchmarks.html', 'data/benchmarks.js', 'benchmarksData', null, ['benchmarkList']],
   ['partnerships.html', 'data/partners.js', 'partnersData', null, ['partnerGrid', 'partnerTimelineTrack']],
@@ -41,7 +41,7 @@ const PAGES = [
 
 let failures = 0;
 
-for (const [page, dataFile, varName, fnName, containerIds] of PAGES) {
+for (const [page, dataFile, varName, fnName, containerIds, mustContain] of PAGES) {
   const pagePath = path.join(ROOT, page);
   const dataPath = path.join(ROOT, dataFile);
   if (!fs.existsSync(pagePath) || !fs.existsSync(dataPath)) {
@@ -181,6 +181,22 @@ for (const [page, dataFile, varName, fnName, containerIds] of PAGES) {
     console.log(`ok   ${page.padEnd(20)} #${cid.padEnd(20)} ${String(entries).padStart(4)} entries -> ${String(cards).padStart(3)} cards`);
   }
   if (!pageOk) continue;
+
+  // Optional: strings that MUST appear in the rendered output. A tag that
+  // silently stops rendering is invisible on a 150-card page, so the guard
+  // asserts it rather than trusting the CSS.
+  if (mustContain) {
+    const renderedAll = containerIds.map((cid) => rendered[cid] || '').join('\n');
+    for (const needle of mustContain) {
+      const n = (renderedAll.match(new RegExp(needle, 'g')) || []).length;
+      if (n === 0) {
+        console.log(`FAIL ${page}: expected "${needle}" in the rendered output - it is not rendering.`);
+        failures++;
+      } else {
+        console.log(`ok   ${page.padEnd(20)} contains "${needle}" x${n}`);
+      }
+    }
+  }
 }
 
 if (failures) {
