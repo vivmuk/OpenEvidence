@@ -79,5 +79,6 @@ var abridgeSourcesData = [
   {name:"Abridge - MemorialCare Visit Dx case study (Dec 2, 2026)",url:"https://www.abridge.com/blog/visit-dx-at-memorialcare"},
   {name:"case-studies.ai - Adventist Health ambient AI scribe deployment (Nov 29, 2026)",url:"https://case-studies.ai/case-studies/document-intelligence/DI-085-ambient-clinical-documentation-adventist-health/"},
   {name:"PhysEmp - Ambient scribes in court legal analysis (Dec 2, 2026)",url:"https://www.physemp.com/blog/ambient-scribes-in-court-who-asked-the-patient/"},
+  {name:"MedCity News - Health systems facing legal challenges in AI training (Nov 30, 2026)",url:"https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/"},
   {name:"MedCity News - Ambience Healthcare care orchestration (Dec 3, 2026)",url:"https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/"}
 ];

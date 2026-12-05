@@ -658,6 +658,24 @@
   ],
   "timeline": [
     {
+      "date": "2026-12-04",
+      "cat": "Company",
+      "title": "The Inference: Dayton Children's Lawsuit Meets Abridge at 120 Million Encounters",
+      "desc": "The Inference reports the Dayton Children's class action (filed Nov 20) alongside a new milestone: Abridge says it will support more than 120 million patient encounters this year across 300+ health systems, carrying a $6.69B private valuation. The article notes the suit's deletion remedy — ordering destruction of recordings, transcripts, and all derived data — is the clause every hospital buyer will now negotiate. It also cites Menlo Ventures data showing ambient scribing grew only 1.6x year-over-year while clinical copilots grew 5.5x, framing the legal risk as hitting the slowest-growing segment of healthcare AI.",
+      "src": "The Inference",
+      "url": "https://theinference.org/article/mother-sues-dayton-children-s-over-abridge-recordings-as-the-ai-scribe-scales-to-120-million-encounters",
+      "new": true
+    },
+    {
+      "date": "2026-11-30",
+      "cat": "Company",
+      "title": "MedCity News: Health Systems Face Legal Challenges in Training AI Models",
+      "desc": "MedCity News surveys the wave of class-action lawsuits against health systems using ambient AI scribes, including Allegheny Health Network/Highmark and Dayton Children's Hospital, both involving Abridge recordings. The article frames patient consent and privacy as the central legal battleground: recorded conversations shared with outside vendors like Abridge for model training raise wiretapping and HIPAA-adjacent claims. The piece signals that legal risk is now a category-level issue for ambient AI deployments, not a single-vendor problem.",
+      "src": "MedCity News",
+      "url": "https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/",
+      "new": true
+    },
+    {
       "date": "2026-12-03",
       "cat": "Competitor",
       "title": "MedCity News: Ambience Healthcare Bets on Care Orchestration Over Scribing",
@@ -678,7 +696,7 @@
     {
       "date": "2026-12-02",
       "cat": "Company",
-      "title": "PhysEmp Legal Analysis: Ambient Scribes in Court — Who Asked the Patient?",
+      "title": "PhysEmp Legal Analysis: Ambient Scribes in Court - Who Asked the Patient?",
       "desc": "A legal analysis on PhysEmp synthesizes six sources from the week ending Dec 1, 2026, examining the class-action lawsuits against Dayton Children's Hospital and Allegheny Health Network over Abridge AI recordings. The piece argues every ambient AI scribe rollout depends on one sentence clinicians must say before the visit starts, and that courts will test whether health systems obtained informed consent for recording, transmission, and AI training. The analysis frames patient consent as the defining legal risk for the ambient AI category.",
       "src": "PhysEmp",
       "url": "https://www.physemp.com/blog/ambient-scribes-in-court-who-asked-the-patient/",
@@ -1661,9 +1679,13 @@
       "url": "https://www.physemp.com/blog/ambient-scribes-in-court-who-asked-the-patient/"
     },
     {
+      "name": "MedCity News - Health systems facing legal challenges in AI training (Nov 30, 2026)",
+      "url": "https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/"
+    },
+    {
       "name": "MedCity News - Ambience Healthcare care orchestration (Dec 3, 2026)",
       "url": "https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/"
     }
   ],
-  "updated": "2026-12-03"
+  "updated": "2026-12-05"
 }
