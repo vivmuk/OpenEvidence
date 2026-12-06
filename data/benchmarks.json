@@ -9456,5 +9456,55 @@
     "status": "published",
     "new": true,
     "pmid": "43133822"
+  },
+  {
+    "pmid": "43144189",
+    "title": "SD-MAS: RAG-based CDSS for Seborrheic Dermatitis",
+    "journal": "Clin Cosmet Investig Dermatol",
+    "pubdate": "2026-12-01",
+    "type": "RAG CDSS evaluation",
+    "key_findings": "100 synthetic questions, 5 configurations, accuracy 4.45/5, guideline adherence 4.35, hallucination resistance 4.25, utility 4.40. RAG-to-agent contrast +0.45. Routing recall 0.70.",
+    "added": "2026-12-06",
+    "id": "bench-pmid-43144189"
+  },
+  {
+    "pmid": "43142108",
+    "title": "GMM method for LLM output variation analysis on MedQA/MedMCQA",
+    "journal": "JAMIA Open",
+    "pubdate": "2026-12-04",
+    "type": "LLM benchmark methodology",
+    "key_findings": "Unsupervised GMM-based method for classification, MCQ, abstention. 3 LLMs, 3 medical datasets (MedNLI, MedQA, MedMCQA). Outperformed existing methods on classification and abstention.",
+    "added": "2026-12-06",
+    "id": "bench-pmid-43142108"
+  },
+  {
+    "pmid": "43142279",
+    "title": "LLM-based CDSS in primary care: failure mode taxonomy",
+    "journal": "Singapore Medical Journal",
+    "pubdate": "2026-12-03",
+    "type": "LLM CDSS evaluation",
+    "key_findings": "6 physicians, 247 interactions, 145 patients. Failure modes: omissions, hallucinations, reasoning errors, medication disagreements. Scaling 14B->32B reduced omissions 13->1, mix-ups 6->1. Acceptance 86-91%.",
+    "added": "2026-12-06",
+    "id": "bench-pmid-43142279"
+  },
+  {
+    "pmid": "43138532",
+    "title": "DPYD pharmacogenomic EHR alert implementation",
+    "journal": "JCO Oncol Pract",
+    "pubdate": "2026-12-04",
+    "type": "CDSS implementation study",
+    "key_findings": "760 patients, testing rate 11.6% vs 4.9% baseline (p=.026). 95.5% providers found alert useful. 84.2% reported increased testing discussions. Common barrier: deferred/not discussed (60.4%).",
+    "added": "2026-12-06",
+    "id": "bench-pmid-43138532"
+  },
+  {
+    "pmid": "43139944",
+    "title": "ML performance and bias in pediatric TBI: systematic review",
+    "journal": "Childs Nerv Syst",
+    "pubdate": "2026-12-04",
+    "type": "ML systematic review",
+    "key_findings": "45 studies, 311 evaluations. Median AUC 0.710-0.940. 88.9% internal validation only, 4.4% temporal, 4.4% calibration. All studies high risk of bias. Field pre-translational.",
+    "added": "2026-12-06",
+    "id": "bench-pmid-43139944"
   }
 ]
