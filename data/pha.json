@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -22,6 +22,24 @@
     "safety": "independent coverage reported safety gaps in a meaningful share of generated summaries"
   },
   "timeline": [
+    {
+      "date": "2026-12-04",
+      "cat": "Product",
+      "title": "Apple Health Redesign Details: Three-Tab Structure, 'Health Age' Metric, and For You Suggestions",
+      "desc": "iDropNews details the redesigned Apple Health app's three-tab structure: Insights (day-to-day AI summaries of heart, sleep, readiness, fitness, vitals, and cycle tracking, plus a For You section with personalized suggestions like nudging sleep routine changes), Longevity (months-to-years trends including a Health Age metric), and Browse (individual data categories). Educational videos from Apple clinical experts and at-home movement evaluations are also included. The redesign relies on Apple Intelligence, requiring AI-compatible iPhones (15 Pro and later). Adds concrete detail to the Nov 3 newsroom announcement. Vendor claim: product feature overview.",
+      "src": "iDropNews",
+      "url": "https://www.idropnews.com/news/apples-redesigned-health-app-with-health-age-and-longevity-tab/272064/",
+      "new": true
+    },
+    {
+      "date": "2026-12-03",
+      "cat": "Regulatory",
+      "title": "Traditional Informed Consent Forms Don't Cover AI/ML Use of Patient Data, Legal Analysis Warns",
+      "desc": "Crowell & Moring analysis finds that traditional informed consent forms and biobank permissions, many drafted before AI/ML tools were common, do not expressly authorize uses of patient data, biospecimens, and genomic material in AI-driven research and development. The Common Rule's broad-consent framework does not provide a categorical safe harbor for commercial AI/ML model training. Whether existing broad consent covers a proposed AI/ML use turns on an IRB scope determination and applicable state laws. Directly relevant to personal health agents that ingest consumer health data for model improvement, especially after OpenAI resumed training on health chat conversations.",
+      "src": "Crowell & Moring LLP",
+      "url": "https://www.crowell.com/en/insights/client-alerts/artificial-intelligence-in-life-sciences-informed-consent-in-the-age-of-ai",
+      "new": true
+    },
     {
       "date": "2026-12-02",
       "cat": "Research",
@@ -3124,6 +3142,14 @@
     {
       "name": "Future Health Journal - First, do no harm: Patient-facing AI should be judged on safety (Nov 12, 2026)",
       "url": "https://doi.org/10.1016/j.fhj.2026.100575"
+    },
+    {
+      "name": "iDropNews - Apple Health redesign: Health Age, Longevity tab, For You (Dec 4, 2026)",
+      "url": "https://www.idropnews.com/news/apples-redesigned-health-app-with-health-age-and-longevity-tab/272064/"
+    },
+    {
+      "name": "Crowell & Moring - AI informed consent in life sciences (Dec 3, 2026)",
+      "url": "https://www.crowell.com/en/insights/client-alerts/artificial-intelligence-in-life-sciences-informed-consent-in-the-age-of-ai"
     }
   ],
   "freeTierDefaults": [

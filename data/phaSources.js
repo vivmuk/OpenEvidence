@@ -165,4 +165,6 @@ var phaSourcesData = [
   {name:"arXiv - CareHarness: Biopsychosocial Clinical Reasoning Harness for Longitudinal Healthcare Agents (Dec 2, 2026)", url:"https://arxiv.org/abs/2612.03330"},
   {name:"AllAIWear - AI fitness coaches compared: WHOOP, Google, Oura, Apple, Garmin, Samsung (Dec 1, 2026)", url:"https://allaiwear.com/guides/ai-fitness-coaches-compared/"},
   {name:"Future Health Journal - First, do no harm: Patient-facing AI should be judged on safety (Nov 12, 2026)", url:"https://doi.org/10.1016/j.fhj.2026.100575"},
+  {name:"iDropNews - Apple Health redesign: Health Age, Longevity tab, For You (Dec 4, 2026)", url:"https://www.idropnews.com/news/apples-redesigned-health-app-with-health-age-and-longevity-tab/272064/"},
+  {name:"Crowell & Moring - AI informed consent in life sciences (Dec 3, 2026)", url:"https://www.crowell.com/en/insights/client-alerts/artificial-intelligence-in-life-sciences-informed-consent-in-the-age-of-ai"},
 ];
