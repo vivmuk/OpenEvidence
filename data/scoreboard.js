@@ -36,7 +36,9 @@ var scoreboardData = {
     "Gemini 2.5 Pro",
     "Claude Sonnet 4.5",
     "GPT-5",
-    "AAO-HNS FAQ"
+    "AAO-HNS FAQ",
+    "generative AI",
+    "guideline-derived FAQ"
    ],
    "position": "mixed",
    "confidence": "reported",
@@ -53,7 +55,10 @@ var scoreboardData = {
     "Micromedex",
     "Drugs.com",
     "ChatGPT",
-    "OpenEvidence"
+    "OpenEvidence",
+    "regulatory tools",
+    "digital tools",
+    "generative AI tools"
    ],
    "position": "mixed",
    "confidence": "reported",
@@ -67,7 +72,8 @@ var scoreboardData = {
    "tools": [
     "OpenEvidence 2026",
     "ChatGPT 5.0 Basic",
-    "Microsoft CoPilot GPT 5.1"
+    "Microsoft CoPilot GPT 5.1",
+    "AI chatbots"
    ],
    "position": "mixed",
    "confidence": "reported",

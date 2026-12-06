@@ -218,9 +218,9 @@ var siteMetrics = {
     }
   },
   "counts": {
-    "partners": 69,
+    "partners": 70,
     "competitors": 52,
-    "research": 880,
+    "research": 884,
     "benchmarks": 415,
     "publications": 153,
     "timeline": 239,

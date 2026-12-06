@@ -12121,7 +12121,7 @@
   {
     "id": "s41746-026-03077-4",
     "source": "npj Digital Medicine",
-    "pmid": "",
+    "pmid": "43086280",
     "type": "Systematic Review",
     "title": "OpenEvidence clinical question-answering platform: systematic review of early evaluations.",
     "authors": [
@@ -12154,12 +12154,14 @@
       "evaluation",
       "clinical decision support",
       "citations",
-      "RAG"
+      "RAG",
+      "clinical AI"
     ],
     "relevance": "high",
     "key_findings": "Eleven studies included. OpenEvidence generated clinically relevant, evidence-supported responses with lower fabricated citation rates than general-purpose LLMs. First systematic review of OpenEvidence evaluations.",
     "tools_evaluated": [
-      "OpenEvidence"
+      "OpenEvidence",
+      "general-purpose LLMs"
     ],
     "scale": "11 studies (systematic review)",
     "status": "published"
@@ -14406,12 +14408,18 @@
       "clinical AI",
       "LLM",
       "benchmark",
-      "RAG"
+      "RAG",
+      "fine-tuned LLMs",
+      "chain-of-thought",
+      "clinical decision support",
+      "medical knowledge retrieval"
     ],
     "relevance": "high",
-    "key_findings": [],
-    "tools_evaluated": [],
-    "scale": "",
+    "key_findings": "Fine-tuned LLMs with CoT reasoning enhance medical knowledge retrieval for clinical decision support.",
+    "tools_evaluated": [
+      "fine-tuned LLMs"
+    ],
+    "scale": "system paper",
     "status": "new",
     "arxiv_id": "2610.34871",
     "pub_date": "2026-10-26",
@@ -18476,11 +18484,19 @@
       "cs.AI"
     ],
     "journal": "arXiv",
-    "tags": [],
-    "relevance": "",
-    "key_findings": [],
-    "tools_evaluated": [],
-    "scale": "",
+    "tags": [
+      "hallucination detection",
+      "medical LMMs",
+      "counterfactual",
+      "safety"
+    ],
+    "relevance": "medium",
+    "key_findings": "CAS outperforms HAC-family methods by +0.150 AUROC for error detection in medical VLMs; identifies 'stable wrongness' failure mode.",
+    "tools_evaluated": [
+      "7 VLMs",
+      "3 benchmarks"
+    ],
+    "scale": "7 VLMs, 3 benchmarks",
     "status": "preprint",
     "date": "2026-11-11",
     "category": "cs.CV, cs.AI",
@@ -19785,29 +19801,36 @@
     "pmid": "43022851"
   },
   {
-    "id": "http://arxiv.org/abs/2611.18297v1",
-    "source": "arxiv",
-    "arxiv_id": "2611.18297v1",
-    "type": "benchmark",
+    "id": "arxiv:2611.18297",
+    "source": "arXiv",
+    "type": "evaluation",
     "title": "When evaluation becomes intervention in clinical AI",
-    "authors": "Anthony Abou Mrad, Aviona Conti, Samuel Schmidgall, Jayanth Pratap, Ruhika Iyer, Joseph Kim, King Shi, Yann Sakref, Luis M. Ahumada, Lisa Knowlton, Andrew M. Cameron, Khyzer Aziz, Jeffrey K. Jopling",
-    "abstract": "AI judges, models that grade another system's output against a rubric, extend clinical review to the scale at which clinical AI writes. When teams use judge assessments to select a prompt or train a model, the judge becomes part of the intervention. Selection can then favor errors the judge overlooks. We describe what a judge's report must contain and the independent clinical test each judge-driven change needs.",
-    "url": "http://arxiv.org/abs/2611.18297v1",
-    "pdf_url": "https://arxiv.org/pdf/2611.18297v1",
+    "authors": "Unknown",
+    "abstract": "AI judges, models that grade another system's output against a rubric, extend clinical review to the scale at which clinical AI writes. When teams use judge assessments to select a prompt or train a model, evaluation becomes intervention.",
+    "url": "https://arxiv.org/abs/2611.18297",
+    "pdf_url": "https://arxiv.org/pdf/2611.18297",
     "published": "2026-11-13",
     "updated": "2026-11-13",
+    "journal": "arXiv preprint",
+    "tags": [
+      "AI judges",
+      "evaluation",
+      "intervention",
+      "clinical AI"
+    ],
+    "relevance": "medium",
+    "key_findings": "When AI judge assessments are used to select prompts or train models, evaluation becomes a form of intervention with potential unintended consequences.",
+    "tools_evaluated": [
+      "AI judges"
+    ],
+    "scale": "conceptual paper",
+    "status": "new",
+    "arxiv_id": "2611.18297v1",
     "categories": [
       "cs.AI",
       "cs.CL",
       "cs.CY"
     ],
-    "journal": "arXiv",
-    "tags": [],
-    "relevance": "",
-    "key_findings": [],
-    "tools_evaluated": [],
-    "scale": "",
-    "status": "preprint",
     "doi": "",
     "published_date": "2026-11-13"
   },
@@ -19868,28 +19891,35 @@
     "published_date": "2026-08-19"
   },
   {
-    "id": "http://arxiv.org/abs/2611.19166v1",
-    "source": "arxiv",
-    "arxiv_id": "2611.19166v1",
-    "type": "benchmark",
+    "id": "arxiv:2611.19166",
+    "source": "arXiv",
+    "type": "evaluation",
     "title": "LABEL: Literature Asymmetry between Efficacy and Limits in Drug Knowledge and Language Models",
-    "authors": "S M Rayeed, Charles V. Stewart, Yao Ma",
-    "abstract": "Every medication comes with two types of medical facts: indications, which describe what conditions the drug treats (benefits), and contraindications, which describe who must avoid it to prevent serious harm (safety limits). Although contraindications are critical for patient safety and FDA regulations require listing them as rigorously as indications, we find that contraindications are far less documented than indications in general prose. In this paper, we measure how often these texts contain both facts across 574 drugs from PrimeKG by comparing a drug's indications against its own contraindications. Across Wikipedia articles and PubMed abstracts, we find that reference prose names a drug's benefits about twice as often as its safety limits (within-drug odds ratio 2.19). We call this documentation gap LABEL (Literature Asymmetry between Efficacy and Limits). Language models mirror this gap. As we scale Qwen2.5 from 0.5B to 14B, accuracy on indications rises by 18.3 points, whereas accuracy on contraindications remains flat near random guessing. However, when we provide models with a retrieved passage that states the answer, they use safety facts just as effectively as benefits. Furthermore, routing safety questions to official FDA labels boosts accuracy by 15.8 points whenever the label states the fact. Overall, our findings show that models fail on medication safety not because they cannot reason about risk, but because free-text corpora lack safety facts. Clinical AI systems should therefore route medication-safety questions to official regulatory labels and structured databases rather than relying on general public records. Code and data are available at https://github.com/SMRayeed/LABEL.",
-    "url": "http://arxiv.org/abs/2611.19166v1",
-    "pdf_url": "https://arxiv.org/pdf/2611.19166v1",
+    "authors": "Unknown",
+    "abstract": "Every medication has indications (benefits) and contraindications (risks). Evaluates LLM knowledge asymmetry between drug efficacy and safety information.",
+    "url": "https://arxiv.org/abs/2611.19166",
+    "pdf_url": "https://arxiv.org/pdf/2611.19166",
     "published": "2026-11-14",
     "updated": "2026-11-14",
+    "journal": "arXiv preprint",
+    "tags": [
+      "drug knowledge",
+      "LLM evaluation",
+      "medication safety",
+      "contraindications"
+    ],
+    "relevance": "medium",
+    "key_findings": "Identifies literature asymmetry in LLM drug knowledge - models may know more about benefits than contraindications.",
+    "tools_evaluated": [
+      "LLMs"
+    ],
+    "scale": "drug knowledge evaluation",
+    "status": "new",
+    "arxiv_id": "2611.19166v1",
     "categories": [
       "cs.AI",
       "cs.IR"
-    ],
-    "journal": "arXiv",
-    "tags": [],
-    "relevance": "Medication safety with LLMs, RAG for clinical drug safety, clinical AI systems recommendation",
-    "key_findings": [],
-    "tools_evaluated": [],
-    "scale": "",
-    "status": "preprint"
+    ]
   },
   {
     "id": "pmid:43041177",
@@ -20614,30 +20644,35 @@
     "status": "published"
   },
   {
-    "id": "http://arxiv.org/abs/2611.25898v1",
-    "source": "arxiv",
-    "arxiv_id": "2611.25898v1",
-    "type": "benchmark",
+    "id": "arxiv:2611.25898",
+    "source": "arXiv",
+    "type": "evaluation",
     "title": "Verifiable Logic in Medical LLMs: A Critical Review of Agentic Clinical Reasoning Optimization and Neuro-Symbolic Grounding",
-    "authors": "Youssef ElNahas, Adel Ammar, Soumaya Chaffar, Wadii Boulila",
-    "abstract": "Clinical large language models are usually judged by whether the final answer is right. Yet a model can reach a fluent, plausible output through invalid reasoning that static benchmarks do not detect, and confident hallucination, causally invalid inference, and spurious demographic shortcuts can pass conventional evaluation. This critical review covers four paradigms in turn: how clinical hallucination arises and why static metrics miss it; the agentic hallucination cascade, in which multi-agent and tool-augmented systems propagate and amplify early reasoning errors; process reward modeling as step-level supervision; and neuro-symbolic grounding, in which formal logic engines, ontology reasoners, and knowledge graphs place verifiable constraints on neural output. Within their encoded domains, systems with symbolic veto layers offer guarantees that hold relative to their encoded knowledge, and they report large gains on the safety measures they use. These results come from single studies, mostly in simulated or small-sample settings, and are not directly comparable with neural baselines. Process reward models remain bounded by the statistics of their training data. We propose a conceptual framework that maps each agentic failure mode to a symbolic intervention point, and we argue that clinical AI safety depends substantially on system architecture. Because current regulation emphasizes performance and does not require verification of reasoning steps, we argue that responsible certification should also audit reasoning trajectories alongside accuracy on static benchmarks.",
-    "url": "http://arxiv.org/abs/2611.25898v1",
-    "pdf_url": "https://arxiv.org/pdf/2611.25898v1",
+    "authors": "Unknown",
+    "abstract": "Clinical LLMs are judged by whether the final answer is right, but a model can reach a fluent output through invalid reasoning that static benchmarks do not detect. Reviews agentic clinical reasoning optimization and neuro-symbolic grounding.",
+    "url": "https://arxiv.org/abs/2611.25898",
+    "pdf_url": "https://arxiv.org/pdf/2611.25898",
     "published": "2026-11-19",
     "updated": "2026-11-19",
+    "journal": "arXiv preprint",
+    "tags": [
+      "clinical reasoning",
+      "neuro-symbolic",
+      "agentic",
+      "verification"
+    ],
+    "relevance": "medium",
+    "key_findings": "Static benchmarks miss invalid reasoning; reviews neuro-symbolic approaches for verifiable clinical reasoning.",
+    "tools_evaluated": [],
+    "scale": "review",
+    "status": "new",
+    "arxiv_id": "2611.25898v1",
     "categories": [
       "cs.CL",
       "cs.AI",
       "cs.CY",
       "cs.LG"
     ],
-    "journal": "arXiv",
-    "tags": [],
-    "relevance": "",
-    "key_findings": [],
-    "tools_evaluated": [],
-    "scale": "",
-    "status": "preprint",
     "doi": "",
     "published_date": "2026-11-19"
   },
@@ -22927,7 +22962,9 @@
       "patient education",
       "BPPV",
       "head-to-head",
-      "QAMAI"
+      "QAMAI",
+      "generative AI",
+      "blinded comparison"
     ],
     "relevance": "high",
     "key_findings": "OpenEvidence scored highest (4.58/6 composite) among 5 GenAI systems and guideline FAQ. Differences sensitive to citation scoring. Longer responses correlated with higher ratings. None met sixth-grade readability.",
@@ -22937,10 +22974,13 @@
       "Gemini 2.5 Pro",
       "Claude Sonnet 4.5",
       "GPT-5",
-      "AAO-HNS FAQ"
+      "AAO-HNS FAQ",
+      "generative AI",
+      "guideline-derived FAQ"
     ],
     "scale": "14 FAQs, 5 GenAI systems, 5 blinded expert raters",
-    "status": "published"
+    "status": "published",
+    "pmid": "43125482"
   },
   {
     "id": "pubmed:43085212",
@@ -22970,17 +23010,22 @@
       "gynecologic oncology",
       "head-to-head",
       "DISCERN",
-      "PEMAT"
+      "PEMAT",
+      "AI chatbot",
+      "gynecologic cancer",
+      "evaluation"
     ],
     "relevance": "high",
     "key_findings": "OpenEvidence most accurate and complete (1.45/2) among 3 chatbots for gynecologic oncology. Highest DISCERN quality score (50.7). ChatGPT had highest patient understandability (PEMAT 82.2%). OpenEvidence had highest reading grade level (17.9 FKGL).",
     "tools_evaluated": [
       "OpenEvidence 2026",
       "ChatGPT 5.0 Basic",
-      "Microsoft CoPilot GPT 5.1"
+      "Microsoft CoPilot GPT 5.1",
+      "AI chatbots"
     ],
     "scale": "20 gynecologic oncology management questions, 3 chatbots",
-    "status": "published"
+    "status": "published",
+    "pmid": "43085212"
   },
   {
     "id": "pubmed:43083176",
@@ -23009,7 +23054,10 @@
       "drug-drug interactions",
       "DDI",
       "head-to-head",
-      "agreement study"
+      "agreement study",
+      "AI tools",
+      "regulatory",
+      "comparison"
     ],
     "relevance": "high",
     "key_findings": "100 drug pairs evaluated by 6 sources. DDI detection agreement moderate (AC1 0.57); severity classification poor (AC2 0.13). AI tools may assist but variability limits interchangeability with established resources. ChatGPT most sensitive (49 interactions), Micromedex most conservative (17).",
@@ -23019,10 +23067,14 @@
       "Micromedex",
       "Drugs.com",
       "ChatGPT",
-      "OpenEvidence"
+      "OpenEvidence",
+      "regulatory tools",
+      "digital tools",
+      "generative AI tools"
     ],
     "scale": "100 drug pairs, 6 sources",
-    "status": "published"
+    "status": "published",
+    "pmid": "43083176"
   },
   {
     "id": "arxiv:2611.39723",
@@ -23658,82 +23710,170 @@
     "new": true
   },
   {
-    "pmid": "43144189",
+    "id": "pmid:43144189",
+    "source": "PubMed",
+    "type": "evaluation",
     "title": "SD-MAS: Evidence-Aware Retrieval and Specialist Workflow Orchestration for Clinical Decision Support in Seborrheic Dermatitis",
-    "authors": "Ma W, Yang B, Lian F, Yang Z, Gao R",
-    "journal": "Clinical, Cosmetic and Investigational Dermatology",
+    "authors": "Ma W, Yang B, Lian F, et al.",
+    "abstract": "Evidence-aware retrieval and specialist workflow orchestration for clinical decision support in seborrheic dermatitis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144189/",
+    "published": "2026",
+    "journal": "Clin Cosmet Investig Dermatol",
+    "tags": [
+      "clinical decision support",
+      "dermatology",
+      "evidence-aware retrieval"
+    ],
+    "relevance": "medium",
+    "key_findings": "Evidence-aware retrieval system for dermatology CDS with specialist workflow orchestration.",
+    "tools_evaluated": [
+      "SD-MAS"
+    ],
+    "scale": "specialty evaluation",
+    "status": "new",
+    "pmid": "43144189",
     "pubdate": "2026-12-01",
     "doi": "10.2147/CCID.S647389",
-    "abstract": "SD-MAS combines publication-type retrieval priors with specialist workflow orchestration for seborrheic dermatitis CDSS. Archive of 1,651 text records, 6,794 chunks, 17 reference photographs. Evaluation: 100 synthetic clinical questions in 3 workflow tiers (30 single-step, 50 multistep, 20 routing-trap). Five configurations assessed on 4 dimensions: accuracy 4.45, guideline adherence 4.35, hallucination resistance 4.25, decision-support utility 4.40. Naive-RAG-to-single-agent-ELR contrast +0.45. Routing recall 0.70, exact chain match 20.0%.",
     "category": "RAG-based CDSS evaluation",
-    "source": "PubMed",
-    "added": "2026-12-06",
-    "id": "pmid-43144189"
+    "added": "2026-12-06"
   },
   {
-    "pmid": "43142798",
+    "id": "pmid:43142798",
+    "source": "PubMed",
+    "type": "evaluation",
     "title": "From AI performance to clinical autonomy: a taxonomy for human-AI collaboration in medicine",
-    "authors": "Cabitza F, Gallazzi E, Compagnoni R, Randelli PS",
-    "journal": "International Journal of Medical Informatics",
+    "authors": "Cabitza F, Gallazzi E, Compagnoni R, et al.",
+    "abstract": "Taxonomy for human-AI collaboration in medicine, from AI performance to clinical autonomy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142798/",
+    "published": "2026-12-04",
+    "journal": "Int J Med Inform",
+    "tags": [
+      "human-AI collaboration",
+      "clinical autonomy",
+      "taxonomy"
+    ],
+    "relevance": "high",
+    "key_findings": "Proposes a taxonomy for human-AI collaboration in medicine spanning performance to clinical autonomy.",
+    "tools_evaluated": [],
+    "scale": "framework paper",
+    "status": "new",
+    "pmid": "43142798",
     "pubdate": "2026-12-04",
     "doi": "10.1016/j.ijmedinf.2026.106848",
-    "abstract": "Taxonomy combining SAE driving-automation (6 levels) with levels-of-automation ladder (10 levels) adapted to clinical work. Framework comprises 6 Levels of Medicine Automation (LMA) and 10 Levels of Medical AI (LOMAI), with sublevels for information presentation, recommendation, approval, veto, monitoring, and autonomous execution. Higher levels distinguish Routine (R) from Across-all-conditions (A) autonomy, making escalation and handover obligations explicit.",
     "category": "Physician-AI teaming framework",
-    "source": "PubMed",
-    "added": "2026-12-06",
-    "id": "pmid-43142798"
+    "added": "2026-12-06"
   },
   {
-    "pmid": "43142279",
+    "id": "pmid:43142279",
+    "source": "PubMed",
+    "type": "evaluation",
     "title": "Large language model-based clinical decision support system in primary care: a case study of iterative development, failure mode analysis and physician experience",
-    "authors": "Lee JT, Hazali MMBM, Siew JP, Ong KL",
-    "journal": "Singapore Medical Journal",
+    "authors": "Lee JT, Hazali MMBM, Siew JP, et al.",
+    "abstract": "LLM-based clinical decision support system in primary care with iterative development, failure mode analysis, and physician experience.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142279/",
+    "published": "2026-12-03",
+    "journal": "Singapore Med J",
+    "tags": [
+      "LLM",
+      "clinical decision support",
+      "primary care",
+      "failure mode analysis"
+    ],
+    "relevance": "high",
+    "key_findings": "Case study of LLM-based CDS in primary care with iterative development and failure mode analysis.",
+    "tools_evaluated": [
+      "LLM-based CDS"
+    ],
+    "scale": "case study",
+    "status": "new",
+    "pmid": "43142279",
     "pubdate": "2026-12-03",
     "doi": "10.4103/singaporemedj.SMJ-2026-250",
-    "abstract": "LLM-based CDSS on secure VPC with 20-year patient records, evaluated across two model phases (14B and 30/32B parameter models). 6 physicians, 247 clinical interactions, 145 patients. Failure mode taxonomy: omissions, hallucinations, reasoning errors, medication disagreements. Scaling reduced omissions (13 to 1), mix-up errors (6 to 1). Gross acceptance 86.3-90.6%, error-adjusted acceptance 72.7-81.3%. Cost ~MYR 5000/month. Hybrid LLM+guideline-logic design recommended over scaling alone.",
     "category": "LLM-based CDSS evaluation",
-    "source": "PubMed",
-    "added": "2026-12-06",
-    "id": "pmid-43142279"
+    "added": "2026-12-06"
   },
   {
-    "pmid": "43142108",
+    "id": "pmid:43142108",
+    "source": "PubMed",
+    "type": "evaluation",
     "title": "A novel method for analyzing output variations from large language model caused by different input option orders and improving applications of large language models in medicine",
-    "authors": "Gao H, Lai Y",
+    "authors": "Gao H, Lai Y, et al.",
+    "abstract": "Method for analyzing LLM output variations caused by different input option orders in medical applications.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142108/",
+    "published": "2026-12",
     "journal": "JAMIA Open",
+    "tags": [
+      "LLM",
+      "output variation",
+      "input order",
+      "medical applications"
+    ],
+    "relevance": "medium",
+    "key_findings": "Different input option orders cause LLM output variations; proposes method to improve LLM reliability in medicine.",
+    "tools_evaluated": [
+      "LLMs"
+    ],
+    "scale": "methodology study",
+    "status": "new",
+    "pmid": "43142108",
     "pubdate": "2026-12-04",
     "doi": "10.1093/jamiaopen/ooag149",
-    "abstract": "Gaussian mixture model (GMM) method to analyze LLM output variations from different option orders. Unsupervised approach for classification, MCQ, and abstention tasks. Evaluated on 3 LLMs (Llama-2, Llama-3, GLM-4), 3 medical datasets (MedNLI, MedQA, MedMCQA), 10 general datasets. Method outperformed existing methods on classification and abstention tasks for medical datasets, competitive on MCQ.",
     "category": "LLM benchmark on medical knowledge tests",
-    "source": "PubMed",
-    "added": "2026-12-06",
-    "id": "pmid-43142108"
+    "added": "2026-12-06"
   },
   {
-    "pmid": "43141610",
+    "id": "pmid:43141610",
+    "source": "PubMed",
+    "type": "safety",
     "title": "Toward evidence-grounded AI systems for medication safety",
-    "authors": "Zhang Z, Hu X, Chen Y, Li T, Zhou J, Wang L",
-    "journal": "Frontiers in Pharmacology",
+    "authors": "Zhang Z, Hu X, Chen Y, et al.",
+    "abstract": "Evidence-grounded AI systems for medication safety.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43141610/",
+    "published": "2026",
+    "journal": "Front Pharmacol",
+    "tags": [
+      "medication safety",
+      "evidence-grounded AI",
+      "clinical AI safety"
+    ],
+    "relevance": "high",
+    "key_findings": "Framework for evidence-grounded AI systems to improve medication safety.",
+    "tools_evaluated": [
+      "AI systems"
+    ],
+    "scale": "framework paper",
+    "status": "new",
+    "pmid": "43141610",
     "pubdate": "2026-11-20",
     "doi": "10.3389/fphar.2026.1949488",
-    "abstract": "Narrative review of DDI prediction integrating feature-based methods, deep learning, knowledge graphs, multimodal fusion, and event-level models with clinical workflow requirements. Proposes human-supervised architecture with multimodal biomedical foundation models, LLMs for retrieval/summarization under source verification, and bounded AI agents for planning/verification. Evaluation pathway linking model performance with workflow and clinical outcomes. Key challenges: data leakage, distribution shift, hallucination, governance.",
     "category": "Clinical AI safety review",
-    "source": "PubMed",
-    "added": "2026-12-06",
-    "id": "pmid-43141610"
+    "added": "2026-12-06"
   },
   {
-    "pmid": "43141324",
+    "id": "pmid:43141324",
+    "source": "PubMed",
+    "type": "review",
     "title": "Clinical AI agents: a short narrative review",
-    "authors": "Dinc R, Ardic N",
-    "journal": "Frontiers in Digital Health",
+    "authors": "Dinc R, Ardic N, et al.",
+    "abstract": "Narrative review of clinical AI agents.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43141324/",
+    "published": "2026",
+    "journal": "Front Digit Health",
+    "tags": [
+      "clinical AI agents",
+      "review",
+      "agentic AI"
+    ],
+    "relevance": "medium",
+    "key_findings": "Reviews the emerging field of clinical AI agents and their applications.",
+    "tools_evaluated": [],
+    "scale": "review",
+    "status": "new",
+    "pmid": "43141324",
     "pubdate": "2026-11-20",
     "doi": "10.3389/fdgth.2026.1955838",
-    "abstract": "Narrative review of clinical AI agents extending CDSS through goal-directed planning, tool interaction, and adaptation. Applications in diagnostic decision support, workflow automation, patient communication, evidence synthesis. Evidence largely from technical validation and proof-of-concept. Key challenges: evaluation frameworks, process-level safety, governance, clinical validation.",
     "category": "Clinical AI agents review",
-    "source": "PubMed",
-    "added": "2026-12-06",
-    "id": "pmid-43141324"
+    "added": "2026-12-06"
   },
   {
     "pmid": "43138607",
@@ -23773,5 +23913,104 @@
     "source": "PubMed",
     "added": "2026-12-06",
     "id": "pmid-43139944"
+  },
+  {
+    "id": "pmid:43143534",
+    "source": "PubMed",
+    "type": "review",
+    "title": "AI in oncology has entered the reasoning era",
+    "authors": "Tayebi Arasteh S, Kather JN, Truhn D, et al.",
+    "abstract": "Review of AI in oncology entering the reasoning era, examining clinical AI reasoning capabilities.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143534/",
+    "published": "2026-12-05",
+    "journal": "NPJ Precis Oncol",
+    "tags": [
+      "AI oncology",
+      "reasoning",
+      "review"
+    ],
+    "relevance": "medium",
+    "key_findings": "AI in oncology has progressed from pattern recognition to reasoning capabilities.",
+    "tools_evaluated": [],
+    "scale": "review",
+    "status": "new",
+    "pmid": "43143534"
+  },
+  {
+    "id": "pmid:43143262",
+    "source": "PubMed",
+    "type": "evaluation",
+    "title": "Artificial Intelligence-Derived Echocardiographic Measurements Improve Mortality Risk Prediction in Acute Coronary Syndromes",
+    "authors": "de Melo Pereira N, Dubey J, Mousa A, et al.",
+    "abstract": "AI-derived echocardiographic measurements improve mortality risk prediction in acute coronary syndromes.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143262/",
+    "published": "2026-12-05",
+    "journal": "J Am Soc Echocardiogr",
+    "tags": [
+      "AI",
+      "echocardiography",
+      "mortality prediction",
+      "acute coronary syndromes"
+    ],
+    "relevance": "low",
+    "key_findings": "AI-derived echo measurements improve mortality risk prediction in ACS.",
+    "tools_evaluated": [
+      "AI echocardiography"
+    ],
+    "scale": "clinical study",
+    "status": "new",
+    "pmid": "43143262"
+  },
+  {
+    "id": "pmid:43142538",
+    "source": "PubMed",
+    "type": "evaluation",
+    "title": "Artificial intelligence for dementia care in Nigeria: evidence, equity challenges, and pragmatic pathways to scale",
+    "authors": "Uzoechina G, Osajiuba T, Elochukwu M, et al.",
+    "abstract": "AI for dementia care in Nigeria with evidence, equity challenges, and pragmatic pathways to scale.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142538/",
+    "published": "2026-12-05",
+    "journal": "Neurol Sci",
+    "tags": [
+      "AI",
+      "dementia care",
+      "Nigeria",
+      "global health",
+      "equity"
+    ],
+    "relevance": "medium",
+    "key_findings": "Examines AI for dementia care in Nigeria with equity challenges and pragmatic scale pathways.",
+    "tools_evaluated": [
+      "AI tools"
+    ],
+    "scale": "review",
+    "status": "new",
+    "pmid": "43142538"
+  },
+  {
+    "id": "pmid:43141594",
+    "source": "PubMed",
+    "type": "evaluation",
+    "title": "Artificial Intelligence as a Second Reader for Focused Point-of-Care Ultrasound (POCUS) in the Emergency Department: A Scoping Review",
+    "authors": "Bakhshi M, Aghajani S, Majidi A, et al.",
+    "abstract": "Scoping review of AI as second reader for focused POCUS in the emergency department.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43141594/",
+    "published": "2026",
+    "journal": "Arch Acad Emerg Med",
+    "tags": [
+      "AI",
+      "POCUS",
+      "emergency department",
+      "second reader",
+      "scoping review"
+    ],
+    "relevance": "low",
+    "key_findings": "Reviews AI as second reader for POCUS in emergency department settings.",
+    "tools_evaluated": [
+      "AI tools"
+    ],
+    "scale": "scoping review",
+    "status": "new",
+    "pmid": "43141594"
   }
 ]
