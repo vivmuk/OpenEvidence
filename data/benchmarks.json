@@ -9506,5 +9506,25 @@
     "key_findings": "45 studies, 311 evaluations. Median AUC 0.710-0.940. 88.9% internal validation only, 4.4% temporal, 4.4% calibration. All studies high risk of bias. Field pre-translational.",
     "added": "2026-12-06",
     "id": "bench-pmid-43139944"
+  },
+  {
+    "pmid": "43145328",
+    "title": "LLM responses to public questions on perianal abscess and anal fistula: CHART-informed comparative study",
+    "journal": "BMC Gastroenterol",
+    "pubdate": "2026-08-24",
+    "type": "LLM safety and citation benchmark",
+    "key_findings": "6 LLMs, 120 questions, 720 responses. 9.4% potentially unsafe. Citation audit: 25.3% authentic, 47.2% inaccurate, 19.8% fabricated. No model uniformly superior. Limitations in escalation guidance, special-population counseling, citation reliability.",
+    "added": "2026-12-07",
+    "id": "bench-pmid-43145328"
+  },
+  {
+    "pmid": "43144570",
+    "title": "Clinical Adequacy of AI-Generated Guidance for Hypertension: LLM Responses vs Population Information Demand",
+    "journal": "J Eval Clin Pract",
+    "pubdate": "2026-12",
+    "type": "LLM clinical adequacy benchmark",
+    "key_findings": "4 LLMs (GPT-5, Claude, Gemini, DeepSeek), 75 hypertension queries, 300 responses. Mean adequacy 1.32/3. Safety high (2.94), completeness low. Largest gaps in pharmacotherapy and BP monitoring. Demand-performance mismatch for medication safety.",
+    "added": "2026-12-07",
+    "id": "bench-pmid-43144570"
   }
 ]
