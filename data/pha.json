@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -100,8 +100,7 @@
       "title": "MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution",
       "desc": "arXiv preprint from Northwestern University and University of Washington presenting MedicalRSI, a framework for medical agents that use experience to improve over time through recursive self-improvement. Addresses the problem that deployed medical LLM agents stay fixed once deployed and do not learn from errors, causing the same mistakes to recur. Extends self-improvement to medical agents where safety constraints make update evaluation critical. Preprint, not peer-reviewed.",
       "src": "arXiv",
-      "url": "https://arxiv.org/abs/2611.26806v1",
-      "new": true
+      "url": "https://arxiv.org/abs/2611.26806v1"
     },
     {
       "date": "2026-11-22",
@@ -109,8 +108,7 @@
       "title": "WARD: Seeing Is Not Acting - Diagnoses the Evidence-to-State-to-Action Gap in Longitudinal Clinical Agents",
       "desc": "arXiv preprint introducing WARD, a benchmark for evaluating how clinical agents translate accumulating evidence into patient-state judgments and timely, safe actions. Comprises 4,560 clinical tasks across seven clinical output domains, organized into 240 checkpoints from 40 longitudinal clinical trajectories spanning 95 hospitalizations. Found that evidence recognition consistently outpaces downstream state and action decisions, with linked-evidence nonresponse reaching 74.47-90.90%. In the Interactive Track, only 11.46% of executed actions advance a reference transition. Reveals a persistent evidence-to-state-to-action gap in longitudinal clinical AI agents and highlights the need for process-level evaluation. Preprint, not peer-reviewed.",
       "src": "arXiv",
-      "url": "https://arxiv.org/abs/2611.29243v1",
-      "new": true
+      "url": "https://arxiv.org/abs/2611.29243v1"
     },
     {
       "date": "2026-11-16",
@@ -344,6 +342,30 @@
       "desc": "arXiv preprint presenting a framework for designing AI agents that support longitudinal health tasks such as symptom management, behavior change and patient support. The framework draws on established conventions for follow-up, coherent reasoning and sustained alignment with individuals' goals to address the gap between current implementations and longitudinal care needs. Preprint, not peer-reviewed.",
       "src": "arXiv",
       "url": "https://doi.org/10.48550/arxiv.2604.12019"
+    },
+    {
+      "date": "2026-05-06",
+      "cat": "Regulatory",
+      "title": "Class Actions Target AI Training on Genetic Data Acquired Through Corporate Acquisitions",
+      "desc": "Crowell & Moring analysis reports several class actions filed against Tempus AI for repurposing genetic and clinical data — collected for diagnostic or treatment purposes — for AI model training and commercialization following corporate acquisitions. Utah and South Dakota enacted new genetic privacy statutes as state genetic privacy regulation expands rapidly. Highlights litigation risk for consumer health AI that trains on acquired health or genetic data, relevant after OpenAI resumed training on health chat conversations.",
+      "src": "Crowell & Moring LLP",
+      "url": "https://www.crowell.com/en/insights/client-alerts/genetic-data-and-artificial-intelligence-training-following-acquisitions-emerging-litigation-risk-and-a-rapidly-expanding-state-regulatory-landscape"
+    },
+    {
+      "date": "2026-03-26",
+      "cat": "Product",
+      "title": "Triangle Health Launches with $4M Funding, Combining Complete Medical History, AI Research Team, and Real Doctor",
+      "desc": "Triangle Health launched with $4M in funding, offering a personal health assistant that combines a user's complete medical history, an AI research team, and a real doctor in one place. Designed for people navigating complex, overlapping health conditions and for family members supporting care from a distance. Represents the hybrid AI-plus-clinician model for personal health agents, where the agent augments rather than replaces the care team. Vendor claim: personal health assistant, not a medical device.",
+      "src": "Triangle Health / LinkedIn",
+      "url": "https://www.linkedin.com/posts/trianglehealth_today-were-officially-launching-triangle-activity-7442963584260866048-c_8f"
+    },
+    {
+      "date": "2026-03-10",
+      "cat": "Research",
+      "title": "From Days to Minutes: Autonomous AI Agent Achieves Reliable Clinical Triage in Remote Patient Monitoring",
+      "desc": "arXiv preprint from AnsibleHealth Inc. and Stanford School of Medicine presenting an autonomous AI agent for clinical triage in remote patient monitoring. The system reduces triage time from days to minutes, demonstrating reliable clinical triage in remote monitoring settings. Addresses the gap between continuous data collection and timely clinical interpretation in remote patient monitoring programs. Preprint, not peer-reviewed.",
+      "src": "arXiv",
+      "url": "https://arxiv.org/abs/2603.09052"
     },
     {
       "date": "2026-10-02",
@@ -1128,6 +1150,14 @@
       "desc": "Hims & Hers launched Labs AI, an AI care agent embedded in the Hims & Hers platform that makes lab results clearer, more useful, and easier to engage with. Labs AI was introduced alongside Labs by Hims & Hers biomarker testing. Represents the telehealth-platform model for personal health agents: the agent is embedded in the commercial health platform and extends the service from prescribing to data interpretation. Vendor claim: AI care agent for lab results, not a medical device.",
       "src": "Hims & Hers",
       "url": "https://news.hims.com/newsroom/meet-labs-ai-the-first-ai-care-agent-from-hims-hers"
+    },
+    {
+      "date": "2026-10-11",
+      "cat": "Research",
+      "title": "MedHarnessBench: A Unified Benchmark for Healthcare Agent Evaluation",
+      "desc": "arXiv preprint from HKU and HKUST(GZ) presenting MedHarnessBench, a unified benchmark for healthcare agent evaluation. Healthcare agents must transform longitudinal clinical evidence into reliable actions through heterogeneous tools and stateful workflows, conditions under which model-centric systems may lose context, misuse tools, fail to verify consequential transitions, or cross authorization boundaries. Existing medical-agent benchmarks primarily emphasize terminal task outcomes, making it difficult to detect process-level failures. The benchmark addresses the evaluation gap between task completion and process safety in healthcare agents. Preprint, not peer-reviewed.",
+      "src": "arXiv",
+      "url": "https://arxiv.org/abs/2610.15714"
     }
   ],
   "players": [
@@ -2480,6 +2510,24 @@
       "finding": "A 2-phase prospective simulation study evaluating structured red teaming for PatientGPT (K Health), an EHR-integrated patient-facing clinical AI platform at a single academic health system. Phase 1 enrolled 48 healthcare professionals across 6 randomized clinical scenarios (3 medium-risk, 3 high-risk); high-risk failure rate was 30.2% vs 5.6% for medium-risk. After targeted remediation guided by aggregated phase 1 findings, phase 2 enrolled 27 additional participants across 8 targeted high-risk scenarios; high-risk failure rate dropped to 8.5%, a 72% relative reduction (absolute difference 21.7pp, 95% CI 11.1-32.2). Interrater reliability was moderate to strong (ICC=0.66 in phase 1, 0.49 in phase 2). Residual failures clustered around triage calibration errors and scope violations. The 5-domain safety rubric and scenario taxonomy are offered as a replicable methodology for health system predeployment and ongoing AI safety assessment.",
       "caveat": "Single health system, single platform (PatientGPT/K Health). Phase 2 used targeted high-risk scenarios that may not reflect the full range of real patient interactions. No control group; improvement could partly reflect scenario selection. The platform's base model was not disclosed to researchers, limiting reproducibility. External validation across platforms and settings is needed.",
       "url": "https://ai.jmir.org/2026/1/e101912"
+    },
+    {
+      "title": "MedHarnessBench: A Unified Benchmark for Healthcare Agent Evaluation",
+      "type": "arXiv preprint · benchmark evaluation",
+      "date": "Oct 11, 2026",
+      "venue": "arXiv (cs.AI) - University of Hong Kong, HKUST(Guangzhou)",
+      "finding": "Presents MedHarnessBench, a unified benchmark for healthcare agent evaluation that assesses process-level safety beyond terminal task outcomes. Healthcare agents must transform longitudinal clinical evidence into reliable actions through heterogeneous tools and stateful workflows, conditions under which model-centric systems may lose context, misuse tools, fail to verify consequential transitions, or cross authorization boundaries. Existing medical-agent benchmarks primarily emphasize terminal task outcomes, making it difficult to detect process-level failures.",
+      "caveat": "Preprint, not peer-reviewed. The benchmark has not been validated in a clinical deployment. Generalisability across different agent architectures and clinical settings is not established.",
+      "url": "https://arxiv.org/abs/2610.15714"
+    },
+    {
+      "title": "From Days to Minutes: An Autonomous AI Agent Achieves Reliable Clinical Triage in Remote Patient Monitoring",
+      "type": "arXiv preprint · clinical evaluation",
+      "date": "Mar 10, 2026",
+      "venue": "arXiv (cs.AI) - AnsibleHealth Inc., Stanford School of Medicine",
+      "finding": "Presents an autonomous AI agent for clinical triage in remote patient monitoring that reduces triage time from days to minutes. The system demonstrates reliable clinical triage in remote monitoring settings, addressing the gap between continuous data collection and timely clinical interpretation.",
+      "caveat": "Preprint, not peer-reviewed. The evaluation setting and patient population details are not fully described in the abstract. Real-world deployment performance may differ.",
+      "url": "https://arxiv.org/abs/2603.09052"
     }
   ],
   "sources": [
@@ -3150,6 +3198,22 @@
     {
       "name": "Crowell & Moring - AI informed consent in life sciences (Dec 3, 2026)",
       "url": "https://www.crowell.com/en/insights/client-alerts/artificial-intelligence-in-life-sciences-informed-consent-in-the-age-of-ai"
+    },
+    {
+      "name": "arXiv - MedHarnessBench: Unified Benchmark for Healthcare Agent Evaluation (Oct 11, 2026)",
+      "url": "https://arxiv.org/abs/2610.15714"
+    },
+    {
+      "name": "Crowell & Moring - Genetic data and AI training litigation risk (May 6, 2026)",
+      "url": "https://www.crowell.com/en/insights/client-alerts/genetic-data-and-artificial-intelligence-training-following-acquisitions-emerging-litigation-risk-and-a-rapidly-expanding-state-regulatory-landscape"
+    },
+    {
+      "name": "Triangle Health / LinkedIn - $4M launch personal health assistant (Mar 26, 2026)",
+      "url": "https://www.linkedin.com/posts/trianglehealth_today-were-officially-launching-triangle-activity-7442963584260866048-c_8f"
+    },
+    {
+      "name": "arXiv - From Days to Minutes: Autonomous AI Agent for clinical triage in remote patient monitoring (Mar 10, 2026)",
+      "url": "https://arxiv.org/abs/2603.09052"
     }
   ],
   "freeTierDefaults": [

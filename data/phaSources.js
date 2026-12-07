@@ -167,4 +167,8 @@ var phaSourcesData = [
   {name:"Future Health Journal - First, do no harm: Patient-facing AI should be judged on safety (Nov 12, 2026)", url:"https://doi.org/10.1016/j.fhj.2026.100575"},
   {name:"iDropNews - Apple Health redesign: Health Age, Longevity tab, For You (Dec 4, 2026)", url:"https://www.idropnews.com/news/apples-redesigned-health-app-with-health-age-and-longevity-tab/272064/"},
   {name:"Crowell & Moring - AI informed consent in life sciences (Dec 3, 2026)", url:"https://www.crowell.com/en/insights/client-alerts/artificial-intelligence-in-life-sciences-informed-consent-in-the-age-of-ai"},
+  {name:"arXiv - MedHarnessBench: Unified Benchmark for Healthcare Agent Evaluation (Oct 11, 2026)", url:"https://arxiv.org/abs/2610.15714"},
+  {name:"Crowell & Moring - Genetic data and AI training litigation risk (May 6, 2026)", url:"https://www.crowell.com/en/insights/client-alerts/genetic-data-and-artificial-intelligence-training-following-acquisitions-emerging-litigation-risk-and-a-rapidly-expanding-state-regulatory-landscape"},
+  {name:"Triangle Health / LinkedIn - $4M launch personal health assistant (Mar 26, 2026)", url:"https://www.linkedin.com/posts/trianglehealth_today-were-officially-launching-triangle-activity-7442963584260866048-c_8f"},
+  {name:"arXiv - From Days to Minutes: Autonomous AI Agent for clinical triage in remote patient monitoring (Mar 10, 2026)", url:"https://arxiv.org/abs/2603.09052"},
 ];
