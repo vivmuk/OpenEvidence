@@ -81,5 +81,6 @@ var abridgeSourcesData = [
   {name:"PhysEmp - Ambient scribes in court legal analysis (Dec 2, 2026)",url:"https://www.physemp.com/blog/ambient-scribes-in-court-who-asked-the-patient/"},
   {name:"MedCity News - Health systems facing legal challenges in AI training (Nov 30, 2026)",url:"https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/"},
   {name:"MedCity News - Ambience Healthcare care orchestration (Dec 3, 2026)",url:"https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/"},
-  {name:"Clinical AI Weekly - Scribe recording lawsuits and the consent question (Dec 3, 2026)",url:"https://www.clinicalaiweekly.com/blog/scribe-recording-suits-consent"}
+  {name:"Clinical AI Weekly - Scribe recording lawsuits and the consent question (Dec 3, 2026)",url:"https://www.clinicalaiweekly.com/blog/scribe-recording-suits-consent"},
+  {name:"BusinessWire - Abridge brings dictation and Assistant together on desktop (Dec 8, 2026)",url:"https://www.businesswire.com/news/home/20261208674325/en/Abridge-Brings-Dictation-and-the-Abridge-Assistant-Together-on-the-Desktop"}
 ];

@@ -69,6 +69,13 @@
   ],
   "products": [
     {
+      "name": "Desktop Dictation + Assistant",
+      "status": "live",
+      "date": "Dec 8, 2026",
+      "desc": "Desktop experience combining dictation and the Abridge Assistant in one workflow. Clinicians dictate directly into EHR fields using handheld mics (PowerMic, SpeechMike), wireless smartphone mics, or built-in mics, with voice commands and reusable templates. The Abridge Assistant is embedded in the same application for clinical questions with cited evidence. Supports local and Citrix virtual desktop environments. Available by waitlist. Co-designed with WVU Medicine and Duke Health clinicians.",
+      "url": "https://www.abridge.com/platform/desktop"
+    },
+    {
       "name": "Ambient Documentation",
       "status": "live",
       "date": "Core product",
@@ -657,6 +664,15 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-08",
+      "cat": "Product",
+      "title": "Abridge Brings Dictation and the Abridge Assistant Together on the Desktop",
+      "desc": "Abridge announced a new desktop experience combining traditional dictation with the Abridge Assistant. Clinicians dictate directly into EHR fields using handheld mics (PowerMic, SpeechMike), voice commands, and reusable templates, then ask clinical questions with cited evidence in the same workflow. Supports Citrix virtual desktops. WVU Medicine CMIO Dr. David Rich and Duke Health CHIO Dr. Eric Poon endorsed consolidating standalone tools onto one platform. Abridge updated its scale to 140 million encounters across 300+ health systems in the coming year, up from 120 million reported four days earlier.",
+      "src": "BusinessWire",
+      "url": "https://www.businesswire.com/news/home/20261208674325/en/Abridge-Brings-Dictation-and-the-Abridge-Assistant-Together-on-the-Desktop",
+      "new": true
+    },
     {
       "date": "2026-12-04",
       "cat": "Company",
@@ -1692,7 +1708,11 @@
     {
       "name": "Clinical AI Weekly - Scribe recording lawsuits and the consent question (Dec 3, 2026)",
       "url": "https://www.clinicalaiweekly.com/blog/scribe-recording-suits-consent"
+    },
+    {
+      "name": "BusinessWire - Abridge brings dictation and Assistant together on desktop (Dec 8, 2026)",
+      "url": "https://www.businesswire.com/news/home/20261208674325/en/Abridge-Brings-Dictation-and-the-Abridge-Assistant-Together-on-the-Desktop"
     }
   ],
-  "updated": "2026-12-06"
+  "updated": "2026-12-08"
 }
