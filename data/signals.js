@@ -70,20 +70,6 @@ var signalsData = [
   "comparative": false
  },
  {
-  "date": "2026-11-24",
-  "cat": "Partnership",
-  "title": "Elsevier ends 3-year partnership with OpenEvidence",
-  "desc": "Multiple posts on X (Nov 23) discuss Elsevier ending its 3-year partnership with OpenEvidence. Coincides with Elsevier's moves around ClinicalKey AI, acquisition of Wellsheet for EHR integration/chart summarization, and efforts to compete on clinician mindshare and enterprise adoption. Analysts cont",
-  "src": "X/Twitter",
-  "url": "https://x.com/joshuapliu/status/2124874454467571772",
-  "score": 87,
-  "confidence": "reported",
-  "competitors": [
-   "Elsevier"
-  ],
-  "comparative": false
- },
- {
   "date": "2026-11-16",
   "cat": "Partnership",
   "title": "Apple and OpenEvidence launch health AI study app",
@@ -146,6 +132,20 @@ var signalsData = [
    "UpToDate"
   ],
   "comparative": true
+ },
+ {
+  "date": "2026-11-24",
+  "cat": "Partnership",
+  "title": "Elsevier ends 3-year partnership with OpenEvidence",
+  "desc": "Multiple posts on X (Nov 23) discuss Elsevier ending its 3-year partnership with OpenEvidence. Coincides with Elsevier's moves around ClinicalKey AI, acquisition of Wellsheet for EHR integration/chart summarization, and efforts to compete on clinician mindshare and enterprise adoption. Analysts cont",
+  "src": "X/Twitter",
+  "url": "https://x.com/joshuapliu/status/2124874454467571772",
+  "score": 83,
+  "confidence": "reported",
+  "competitors": [
+   "Elsevier"
+  ],
+  "comparative": false
  },
  {
   "date": "2026-11-09",
