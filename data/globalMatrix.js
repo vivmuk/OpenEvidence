@@ -1,5 +1,6 @@
 var globalMatrixData = [
 {platform:"Kantesti Doctor AI",us:"no",eu:"no",uk:"yes",cn:"no",in:"no",jp:"no",sea:"no",latam:"no",mea:"no"},
+{platform:"Yandex Medical AI",us:"no",eu:"no",uk:"no",cn:"no",in:"no",jp:"no",sea:"no",latam:"no",mea:"no"},
 {platform:"MedGen Japan",us:"no",eu:"no",uk:"no",cn:"no",in:"no",jp:"yes",sea:"no",latam:"no",mea:"no"},
 {platform:"NCCN Guidelines Navigator",us:"yes",eu:"no",uk:"no",cn:"no",in:"no",jp:"no",sea:"no",latam:"no",mea:"no"},
 {platform:"Mediwhale Dr. Noon CVD",us:"yes",eu:"no",uk:"no",cn:"no",in:"no",jp:"no",sea:"no",latam:"no",mea:"no"},

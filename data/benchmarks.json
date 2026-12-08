@@ -9528,6 +9528,7 @@
     "id": "bench-pmid-43144570"
   },
   {
+    "id": "bench-pmid-43150975",
     "pmid": "43150975",
     "title": "GPT-5.2 vs Orthopedic Surgeons (Distal Radius Fractures)",
     "journal": "J Hand Surg Glob Online",
@@ -9536,6 +9537,7 @@
     "summary": "GPT-5.2 vs 2 surgeons, 139 DRF cases, surgeons AC1 0.629/0.647 vs AI 0.355, AI test-retest at chance"
   },
   {
+    "id": "bench-pmid-43149679",
     "pmid": "43149679",
     "title": "OncoRAG (Graph-based RAG Oncology Phenotyping)",
     "journal": "NPJ Digit Med",
@@ -9544,6 +9546,7 @@
     "summary": "14B local LLM + knowledge graph, F1 0.80/0.79/0.84 across 3 cohorts, outperforms 70B by 0.09-0.10 F1"
   },
   {
+    "id": "bench-pmid-43149598",
     "pmid": "43149598",
     "title": "LLM Clinical Database Construction (Kidney Cancer)",
     "journal": "NPJ Digit Med",
@@ -9552,6 +9555,7 @@
     "summary": "8366 patients, 130,509 notes, 97.5% agreement, kappa >0.90, LLM favored in 10/14 disagreements"
   },
   {
+    "id": "bench-pmid-43149544",
     "pmid": "43149544",
     "title": "AI-CDSS Post-Stroke Dysphagia (Trajectory Card)",
     "journal": "Brain Behav",
@@ -9560,6 +9564,7 @@
     "summary": "130 patients, FOIS improvement 75.38% vs 50.77%, OR 3.37, less aspiration pneumonia"
   },
   {
+    "id": "bench-pmid-43149395",
     "pmid": "43149395",
     "title": "LLM vs Pharmacist (Medication Prompts)",
     "journal": "Res Social Adm Pharm",
@@ -9568,6 +9573,7 @@
     "summary": "3 LLMs vs 5 pharmacists, mean 2.73 vs 2.78/3.0, 76.7% vs 84.0% top score"
   },
   {
+    "id": "bench-pmid-43148542",
     "pmid": "43148542",
     "title": "LLM Allergy Queries (One-Year Longitudinal)",
     "journal": "Georgian Med News",
@@ -9576,6 +9582,7 @@
     "summary": "12 queries, 3 LLMs, 5 experts, 13-18% YoY improvement, Claude highest decision-making"
   },
   {
+    "id": "bench-pmid-43148413",
     "pmid": "43148413",
     "title": "LLM Diagnostic Accuracy (Iterative vs Chart Capture)",
     "journal": "Int J Med Inform",
@@ -9584,6 +9591,7 @@
     "summary": "12 LLMs, 34 CPCs, iterative 100% vs chart capture 88%, newer Claude worse (50%)"
   },
   {
+    "id": "bench-pmid-43148114",
     "pmid": "43148114",
     "title": "RAG-LLM Cancer Treatment (Multicancer)",
     "journal": "JCO Clin Cancer Inform",
@@ -9592,6 +9600,7 @@
     "summary": "Guideline-based RAG for cancer treatment recommendations, multicancer case-based evaluation"
   },
   {
+    "id": "bench-pmid-43146648",
     "pmid": "43146648",
     "title": "LLM CDSS Recurrent Pregnancy Loss",
     "journal": "Gynecol Obstet Invest",
