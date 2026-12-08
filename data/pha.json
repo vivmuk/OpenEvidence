@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -347,7 +347,7 @@
       "date": "2026-05-06",
       "cat": "Regulatory",
       "title": "Class Actions Target AI Training on Genetic Data Acquired Through Corporate Acquisitions",
-      "desc": "Crowell & Moring analysis reports several class actions filed against Tempus AI for repurposing genetic and clinical data — collected for diagnostic or treatment purposes — for AI model training and commercialization following corporate acquisitions. Utah and South Dakota enacted new genetic privacy statutes as state genetic privacy regulation expands rapidly. Highlights litigation risk for consumer health AI that trains on acquired health or genetic data, relevant after OpenAI resumed training on health chat conversations.",
+      "desc": "Crowell & Moring analysis reports several class actions filed against Tempus AI for repurposing genetic and clinical data - collected for diagnostic or treatment purposes - for AI model training and commercialization following corporate acquisitions. Utah and South Dakota enacted new genetic privacy statutes as state genetic privacy regulation expands rapidly. Highlights litigation risk for consumer health AI that trains on acquired health or genetic data, relevant after OpenAI resumed training on health chat conversations.",
       "src": "Crowell & Moring LLP",
       "url": "https://www.crowell.com/en/insights/client-alerts/genetic-data-and-artificial-intelligence-training-following-acquisitions-emerging-litigation-risk-and-a-rapidly-expanding-state-regulatory-landscape"
     },
@@ -366,6 +366,14 @@
       "desc": "arXiv preprint from AnsibleHealth Inc. and Stanford School of Medicine presenting an autonomous AI agent for clinical triage in remote patient monitoring. The system reduces triage time from days to minutes, demonstrating reliable clinical triage in remote monitoring settings. Addresses the gap between continuous data collection and timely clinical interpretation in remote patient monitoring programs. Preprint, not peer-reviewed.",
       "src": "arXiv",
       "url": "https://arxiv.org/abs/2603.09052"
+    },
+    {
+      "date": "2026-03-26",
+      "cat": "Research",
+      "title": "Rethinking Health Agents: From Siloed AI to Collaborative Decision Mediators",
+      "desc": "arXiv preprint from Columbia University and Google Research arguing that LLM-based health agents operate in siloed configurations supporting individual users rather than the multi-stakeholder relationships central to healthcare. Proposes a collaborative decision mediator design where the agent mediates between patients, clinicians, and caregivers rather than serving a single user. Argues that siloed use can fragment understanding and exclude key stakeholders from shared decisions. Preprint, not peer-reviewed.",
+      "src": "arXiv",
+      "url": "https://arxiv.org/abs/2603.24986"
     },
     {
       "date": "2026-10-02",
@@ -494,6 +502,14 @@
       "desc": "WHOOP announced on-demand video consultations with licensed clinicians alongside new AI coaching features including 'My Memory,' a personal-context hub that lets the AI coach remember a user's real-life context, and proactive check-ins that adjust training or sleep recommendations based on life events. The move pits WHOOP directly against Oura's AI health assistant and represents wearable makers shifting from biometric tracking to integrated health services combining AI coaching with human clinical care.",
       "src": "AI Data News",
       "url": "https://www.aidatanews.com/whoop-will-now-let-its-ai-coach-remember-your-life-story-and-put-a-real-doctor-on-video-call/"
+    },
+    {
+      "date": "2026-08-06",
+      "cat": "Product",
+      "title": "Sharecare Launches AskMD Nationwide: Free AI Health Navigation Grounded in Medical History",
+      "desc": "Sharecare launched AskMD nationwide, an AI-powered health navigation experience that turns any health question into a clear next step. AskMD is grounded in each individual's medical history, health plan, and location, and is free on the App Store, Google Play, the web, and the Medicare App Library. People can ask a question in plain language and get trustworthy guidance personalized to their situation, closing the gap between overwhelming health information and knowing what to do next. Represents the free, insurance-aware navigation design pattern for consumer health AI. Vendor claim: health navigation, not a medical device.",
+      "src": "Sharecare",
+      "url": "https://about.sharecare.com/press-releases/sharecare-launches-askmd-nationwide-to-turn-any-health-question-into-a-personalized-plan/"
     },
     {
       "date": "2026-10-31",
@@ -1839,6 +1855,31 @@
       ],
       "desc": "Lifelong's Alo is a family AI health assistant built into Lifelong, the family health app for iPhone. Alo knows each person in the family, answers from their own records and their own numbers, and proactively flags changes instead of waiting to be asked. Users can talk to Alo in the app or from Messages. Represents the family-centric design pattern for personal health agents, extending the agent concept from individual health to household-level health management. Vendor claim: family health assistant, not a medical device.",
       "url": "https://trylifelong.com/blog/introducing-alo"
+    },
+    {
+      "name": "Sharecare - AskMD",
+      "type": "Consumer health navigation · free nationwide",
+      "badge": "FREE NAVIGATION",
+      "stats": [
+        {
+          "l": "Launched",
+          "v": "Aug 6, 2026"
+        },
+        {
+          "l": "Platforms",
+          "v": "iOS, Android, Web, Medicare"
+        },
+        {
+          "l": "Pricing",
+          "v": "Free"
+        },
+        {
+          "l": "Data",
+          "v": "Medical history, health plan, location"
+        }
+      ],
+      "desc": "Sharecare's AskMD is a free AI-powered health navigation experience that turns any health question into a clear next step, grounded in each individual's medical history, health plan, and location. Available nationwide on the App Store, Google Play, the web, and the Medicare App Library. Represents the free, insurance-aware navigation design pattern for consumer health AI: lowering friction by meeting people where they are with context-aware guidance. Vendor claim: health navigation, not a medical device.",
+      "url": "https://about.sharecare.com/press-releases/sharecare-launches-askmd-nationwide-to-turn-any-health-question-into-a-personalized-plan/"
     }
   ],
   "research": [
@@ -2528,6 +2569,15 @@
       "finding": "Presents an autonomous AI agent for clinical triage in remote patient monitoring that reduces triage time from days to minutes. The system demonstrates reliable clinical triage in remote monitoring settings, addressing the gap between continuous data collection and timely clinical interpretation.",
       "caveat": "Preprint, not peer-reviewed. The evaluation setting and patient population details are not fully described in the abstract. Real-world deployment performance may differ.",
       "url": "https://arxiv.org/abs/2603.09052"
+    },
+    {
+      "title": "Rethinking Health Agents: From Siloed AI to Collaborative Decision Mediators",
+      "type": "arXiv preprint · design framework",
+      "date": "Mar 26, 2026",
+      "venue": "arXiv (cs.HC, cs.AI) - Columbia University and Google Research",
+      "finding": "Argues that LLM-based health agents operate in siloed configurations supporting individual users rather than the multi-stakeholder relationships central to healthcare. Proposes a collaborative decision mediator design where the agent mediates between patients, clinicians, and caregivers rather than serving a single user. Siloed use can fragment understanding and exclude key stakeholders from shared decisions. The framework reimagines the agent as a mediator across the care ecosystem.",
+      "caveat": "Preprint, not peer-reviewed. The framework is conceptual and has not been validated in a clinical deployment. The collaborative mediator model raises implementation questions about multi-party consent and data sharing.",
+      "url": "https://arxiv.org/abs/2603.24986"
     }
   ],
   "sources": [
@@ -3214,6 +3264,14 @@
     {
       "name": "arXiv - From Days to Minutes: Autonomous AI Agent for clinical triage in remote patient monitoring (Mar 10, 2026)",
       "url": "https://arxiv.org/abs/2603.09052"
+    },
+    {
+      "name": "Sharecare - AskMD nationwide launch (Aug 6, 2026)",
+      "url": "https://about.sharecare.com/press-releases/sharecare-launches-askmd-nationwide-to-turn-any-health-question-into-a-personalized-plan/"
+    },
+    {
+      "name": "arXiv - Rethinking Health Agents: Collaborative Decision Mediators (Mar 26, 2026)",
+      "url": "https://arxiv.org/abs/2603.24986"
     }
   ],
   "freeTierDefaults": [

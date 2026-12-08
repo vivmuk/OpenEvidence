@@ -335,4 +335,9 @@ var phaResearchData = [
    caveat:"Preprint, not peer-reviewed. The evaluation setting and patient population details are not fully described in the abstract. Real-world deployment performance may differ.",
    url:"https://arxiv.org/abs/2603.09052"},
 
+  {title:"Rethinking Health Agents: From Siloed AI to Collaborative Decision Mediators", type:"arXiv preprint · design framework", date:"Mar 26, 2026", venue:"arXiv (cs.HC, cs.AI) - Columbia University and Google Research",
+   finding:"Argues that LLM-based health agents operate in siloed configurations supporting individual users rather than the multi-stakeholder relationships central to healthcare. Proposes a collaborative decision mediator design where the agent mediates between patients, clinicians, and caregivers rather than serving a single user. Siloed use can fragment understanding and exclude key stakeholders from shared decisions. The framework reimagines the agent as a mediator across the care ecosystem.",
+   caveat:"Preprint, not peer-reviewed. The framework is conceptual and has not been validated in a clinical deployment. The collaborative mediator model raises implementation questions about multi-party consent and data sharing.",
+   url:"https://arxiv.org/abs/2603.24986"},
+
 ];

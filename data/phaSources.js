@@ -171,4 +171,6 @@ var phaSourcesData = [
   {name:"Crowell & Moring - Genetic data and AI training litigation risk (May 6, 2026)", url:"https://www.crowell.com/en/insights/client-alerts/genetic-data-and-artificial-intelligence-training-following-acquisitions-emerging-litigation-risk-and-a-rapidly-expanding-state-regulatory-landscape"},
   {name:"Triangle Health / LinkedIn - $4M launch personal health assistant (Mar 26, 2026)", url:"https://www.linkedin.com/posts/trianglehealth_today-were-officially-launching-triangle-activity-7442963584260866048-c_8f"},
   {name:"arXiv - From Days to Minutes: Autonomous AI Agent for clinical triage in remote patient monitoring (Mar 10, 2026)", url:"https://arxiv.org/abs/2603.09052"},
+  {name:"Sharecare - AskMD nationwide launch (Aug 6, 2026)", url:"https://about.sharecare.com/press-releases/sharecare-launches-askmd-nationwide-to-turn-any-health-question-into-a-personalized-plan/"},
+  {name:"arXiv - Rethinking Health Agents: Collaborative Decision Mediators (Mar 26, 2026)", url:"https://arxiv.org/abs/2603.24986"},
 ];

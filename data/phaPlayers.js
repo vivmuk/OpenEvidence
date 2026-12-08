@@ -128,5 +128,9 @@ var phaPlayersData = [
   {name:"Lifelong - Alo", type:"Family · AI health assistant", badge:"NEW ENTRANT",
    stats:[{l:"Launched",v:"Oct 2, 2026"},{l:"Channel",v:"iPhone app + Messages"},{l:"Scope",v:"Family health"},{l:"Model",v:"Proprietary"}],
    desc:"Lifelong's Alo is a family AI health assistant built into Lifelong, the family health app for iPhone. Alo knows each person in the family, answers from their own records and their own numbers, and proactively flags changes instead of waiting to be asked. Users can talk to Alo in the app or from Messages. Represents the family-centric design pattern for personal health agents, extending the agent concept from individual health to household-level health management. Vendor claim: family health assistant, not a medical device.",
-   url:"https://trylifelong.com/blog/introducing-alo"}
+   url:"https://trylifelong.com/blog/introducing-alo"},
+  {name:"Sharecare - AskMD", type:"Consumer health navigation · free nationwide", badge:"FREE NAVIGATION",
+   stats:[{l:"Launched",v:"Aug 6, 2026"},{l:"Platforms",v:"iOS, Android, Web, Medicare"},{l:"Pricing",v:"Free"},{l:"Data",v:"Medical history, health plan, location"}],
+   desc:"Sharecare's AskMD is a free AI-powered health navigation experience that turns any health question into a clear next step, grounded in each individual's medical history, health plan, and location. Available nationwide on the App Store, Google Play, the web, and the Medicare App Library. Represents the free, insurance-aware navigation design pattern for consumer health AI: lowering friction by meeting people where they are with context-aware guidance. Vendor claim: health navigation, not a medical device.",
+   url:"https://about.sharecare.com/press-releases/sharecare-launches-askmd-nationwide-to-turn-any-health-question-into-a-personalized-plan/"},
 ];
