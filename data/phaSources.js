@@ -172,5 +172,7 @@ var phaSourcesData = [
   {name:"Triangle Health / LinkedIn - $4M launch personal health assistant (Mar 26, 2026)", url:"https://www.linkedin.com/posts/trianglehealth_today-were-officially-launching-triangle-activity-7442963584260866048-c_8f"},
   {name:"arXiv - From Days to Minutes: Autonomous AI Agent for clinical triage in remote patient monitoring (Mar 10, 2026)", url:"https://arxiv.org/abs/2603.09052"},
   {name:"Sharecare - AskMD nationwide launch (Aug 6, 2026)", url:"https://about.sharecare.com/press-releases/sharecare-launches-askmd-nationwide-to-turn-any-health-question-into-a-personalized-plan/"},
-  {name:"arXiv - Rethinking Health Agents: Collaborative Decision Mediators (Mar 26, 2026)", url:"https://arxiv.org/abs/2603.24986"},
+  {name:"arXiv - Rethinking Health Agents: Collaborative Decision Mediators (Mar 26, 2026)", url:"https://arxiv.org/abs/2603.24986"},  {name:"Google Developers Blog - Longitudinal simulations for evaluating AI health agents (Dec 7, 2026)", url:"https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/"},
+  {name:"The Tribune / ANI - HUNO Health Personal Health OS launch at IAFMCON 2026 (Dec 5, 2026)", url:"https://www.tribuneindia.com/news/business/from-health-data-to-wisdom-dr-arjun-dang-launches-huno-health-at-iafmcon-2026-in-bengaluru/"},
+
 ];

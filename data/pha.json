@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -22,6 +22,24 @@
     "safety": "independent coverage reported safety gaps in a meaningful share of generated summaries"
   },
   "timeline": [
+    {
+      "date": "2026-12-07",
+      "cat": "Research",
+      "title": "Google Releases Longitudinal Simulation Framework for Evaluating AI Health Agents",
+      "desc": "Google Developers Blog published a longitudinal simulation framework for evaluating personal AI health agents across extended user journeys spanning weeks of simulated interactions. The framework tests whether a coach makes the right call when users deviate from plans, skip workouts, or report changing symptoms, addressing the evaluation gap between single-turn benchmarks and the longitudinal behavior that determines whether a health coach actually helps. From Google's Health Coach team. Research methodology, not a product.",
+      "src": "Google Developers Blog",
+      "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+      "new": true
+    },
+    {
+      "date": "2026-12-05",
+      "cat": "Product",
+      "title": "HUNO Health Launches Personal Health Operating System at IAFMCON 2026 in Bengaluru",
+      "desc": "Dr. Arjun Dang, CEO of Dr. Dangs Lab, unveiled HUNO Health, a Personal Health Operating System that aggregates hundreds of health data points from wearables, scans, prescriptions, biomarkers, and air quality readings into a unified health picture. Launched at IAFMCON 2026, the Indian Association of Functional Medicine conclave in Bengaluru. Represents the international expansion of personal health agents into India's consumer health market, addressing the gap between data abundance and actionable health wisdom. Vendor claim: personal health operating system, not a medical device.",
+      "src": "The Tribune (ANI)",
+      "url": "https://www.tribuneindia.com/news/business/from-health-data-to-wisdom-dr-arjun-dang-launches-huno-health-at-iafmcon-2026-in-bengaluru/",
+      "new": true
+    },
     {
       "date": "2026-12-04",
       "cat": "Product",
@@ -91,8 +109,7 @@
       "title": "Real-World ED Triage Study Compares LLM and Clinician Performance Across 305 Encounters",
       "desc": "A retrospective cohort study published in JMIR analyzed 305 walk-in ED encounters at a German tertiary-care hospital, comparing clinician and LLM performance on triage accuracy, specialty assignment, diagnostic recommendations, and admission prediction. Provides rare real-world comparative evidence between human and AI triage in an emergency department setting, addressing the gap between vignette-based validation and actual clinical deployment.",
       "src": "JMIR / PMC",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13795786/",
-      "new": true
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13795786/"
     },
     {
       "date": "2026-11-19",
@@ -124,8 +141,7 @@
       "title": "Triage Accuracy of Jev and Open-Weight System One Decision Models for Early Emergency Recognition in Symptom Assessment",
       "desc": "arXiv preprint evaluating triage accuracy of Jev and open-weight System One decision models for early emergency recognition in symptom-assessment applications. Addresses the challenge that LLMs answer in variable free text, making them hard to evaluate for use in medical devices. Decision models assign probabilities to predefined triage categories, enabling standardized evaluation. Represents the push toward structured decision-model evaluation for consumer-facing triage tools. Preprint, not peer-reviewed.",
       "src": "arXiv",
-      "url": "https://arxiv.org/abs/2611.31012",
-      "new": true
+      "url": "https://arxiv.org/abs/2611.31012"
     },
     {
       "date": "2026-11-14",
@@ -1884,6 +1900,15 @@
   ],
   "research": [
     {
+      "title": "Longitudinal Simulations for Evaluating AI Health Agents",
+      "type": "Industry research · evaluation framework",
+      "date": "Dec 7, 2026",
+      "venue": "Google Developers Blog - Google Health Coach team",
+      "finding": "Introduces a longitudinal simulation framework for evaluating personal AI health agents across extended user journeys spanning weeks of simulated interactions. The framework tests whether an agent makes the right call when users deviate from plans, skip workouts, or report changing symptoms, addressing the evaluation gap between single-turn benchmarks and the longitudinal behavior that determines whether a health coach actually helps. Uses simulated user personas with realistic behavior patterns to test agent responses over time.",
+      "caveat": "Industry blog post, not a peer-reviewed paper. The simulation framework's fidelity to real user behavior is not independently validated. Published by Google employees (potential conflict of interest for Google Health Coach evaluation).",
+      "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/"
+    },
+    {
       "title": "CareHarness: A Biopsychosocial Clinical Reasoning Harness for Longitudinal Healthcare Agents",
       "type": "arXiv preprint · agent architecture",
       "date": "Dec 2, 2026",
@@ -3272,6 +3297,14 @@
     {
       "name": "arXiv - Rethinking Health Agents: Collaborative Decision Mediators (Mar 26, 2026)",
       "url": "https://arxiv.org/abs/2603.24986"
+    },
+    {
+      "name": "Google Developers Blog - Longitudinal simulations for evaluating AI health agents (Dec 7, 2026)",
+      "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/"
+    },
+    {
+      "name": "The Tribune / ANI - HUNO Health Personal Health OS launch at IAFMCON 2026 (Dec 5, 2026)",
+      "url": "https://www.tribuneindia.com/news/business/from-health-data-to-wisdom-dr-arjun-dang-launches-huno-health-at-iafmcon-2026-in-bengaluru/"
     }
   ],
   "freeTierDefaults": [
