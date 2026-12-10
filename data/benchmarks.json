@@ -9619,7 +9619,8 @@
       "participants": 123,
       "design": "RCT",
       "outcome": "blood glucose, self-management, knowledge scores"
-    }
+    },
+    "id": "PMID:43155893"
   },
   {
     "pmid": "43155530",
@@ -9634,6 +9635,59 @@
       "raters": 2,
       "rubric_max": 100,
       "icc": 0.935
-    }
+    },
+    "id": "PMID:43155530"
+  },
+  {
+    "id": "PMID:43161440",
+    "title": "RaDaR: Reasoning LLM for rare-disease diagnosis - randomized physician-assistance trial",
+    "pmid": "43161440",
+    "journal": "Nature Medicine",
+    "pubdate": "2026-12-09",
+    "type": "LLM Diagnostic Accuracy RCT",
+    "key_findings": "RaDaR (32B params) improved physician rare-disease diagnostic accuracy by 21.4pp vs internet search (P<0.0001). Ranked final dx in top 5 before clinical suspicion in 61.1% of cases, 1.9 months earlier. Outperformed 671B DeepSeek-R1.",
+    "models_evaluated": [
+      "RaDaR (32B)",
+      "DeepSeek-R1 (671B)"
+    ],
+    "date_added": "2026-12-10"
+  },
+  {
+    "id": "PMID:43158314",
+    "title": "LLM Performance in Neonatal Parenteral Nutrition Examinations and Prescribing",
+    "pmid": "43158314",
+    "journal": "JAMA Network Open",
+    "pubdate": "2026-12-01",
+    "type": "LLM Prescribing Benchmark",
+    "key_findings": "4 LLMs: MC accuracy 78.6-82.7%, open-ended clinical correctness peaked at 61.7%. RAG did not improve. Supervised model outperformed LLMs (r=0.88 vs 0.69). GPT-5.4 deferred to adversarial suggestions. Exam performance did not translate to safe prescribing.",
+    "models_evaluated": [
+      "Claude Opus 4.7",
+      "Kimi K2.6",
+      "Gemini 2.5 Pro",
+      "GPT-5.4"
+    ],
+    "date_added": "2026-12-10"
+  },
+  {
+    "id": "PMID:43159713",
+    "title": "Empirical Oversight Verification (EOV) for Clinical AI",
+    "pmid": "43159713",
+    "journal": "Journal of Medical Internet Research",
+    "pubdate": "2026-12-09",
+    "type": "Clinical AI Safety Framework",
+    "key_findings": "Proposes EOV with 6 functions (detect, interpret, challenge, interrupt, recover, learn). Capability testing, operational assessment, comparative effect evidence. Binary credit for bounded oversight claims. Loss of verification triggers reassessment as increased autonomy.",
+    "models_evaluated": [],
+    "date_added": "2026-12-10"
+  },
+  {
+    "id": "PMID:43157886",
+    "title": "Differential Reasoning Learning (DRL) for Clinical Agents",
+    "pmid": "43157886",
+    "journal": "KDD 2026",
+    "pubdate": "2026-08-08",
+    "type": "Clinical AI Agent Evaluation",
+    "key_findings": "DRL framework extracts reasoning graphs as DAGs, performs graph edit distance discrepancy analysis. RAG retrieval of reasoning instructions at inference. Improves accuracy and reasoning fidelity on medical QA and Return Visit Admissions prediction.",
+    "models_evaluated": [],
+    "date_added": "2026-12-10"
   }
 ]

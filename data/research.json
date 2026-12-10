@@ -24437,7 +24437,8 @@
       "SHAP",
       "ICU"
     ],
-    "type": "clinical_prediction_model"
+    "type": "clinical_prediction_model",
+    "id": "PMID:43156495"
   },
   {
     "pmid": "43155893",
@@ -24457,7 +24458,8 @@
       "clinical AI tool",
       "nursing"
     ],
-    "type": "rag_clinical_ai_evaluation"
+    "type": "rag_clinical_ai_evaluation",
+    "id": "PMID:43155893"
   },
   {
     "pmid": "43155756",
@@ -24477,7 +24479,8 @@
       "MIMIC-IV",
       "TRIPOD+AI"
     ],
-    "type": "clinical_decision_support"
+    "type": "clinical_decision_support",
+    "id": "PMID:43155756"
   },
   {
     "pmid": "43155530",
@@ -24499,7 +24502,8 @@
       "Beers Criteria",
       "STOPP/START"
     ],
-    "type": "llm_benchmark"
+    "type": "llm_benchmark",
+    "id": "PMID:43155530"
   },
   {
     "pmid": "43155263",
@@ -24520,6 +24524,145 @@
       "PRISMA",
       "validation"
     ],
-    "type": "clinical_ai_systematic_review"
+    "type": "clinical_ai_systematic_review",
+    "id": "PMID:43155263"
+  },
+  {
+    "id": "PMID:43161725",
+    "title": "Piloting adapted WHO digital interventions for health system strengthening in primary care mental health in Nigeria: a mixed-methods RE-AIM evaluation",
+    "authors": "Adewuya AO, Shettima F, Dahiru A, Oladipo OE, Abimbola S, Abdulmalik J, Fasawe A",
+    "journal": "BMC Primary Care",
+    "pubdate": "2026-09-21",
+    "doi": "10.1186/s12875-026-03562-5",
+    "category": "CDSS Implementation",
+    "summary": "WHO digital interventions piloted in 5 Nigerian primary care centers. e-mhGAP-IG clinical decision support tool fidelity declined from 75% to 58% over 3 months. Administrative tools showed high reach (psychotropic stockout days -69.5%, appointment adherence +22pp). Clinical tools were cumbersome and workflow-disruptive. Urban-peri-urban equity gradient in helpline uptake.",
+    "qc_tags": [
+      "CDSS",
+      "implementation",
+      "LMIC",
+      "primary care"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-10",
+    "pmid": "43161725"
+  },
+  {
+    "id": "PMID:43161656",
+    "title": "Factors influencing healthcare providers' adoption of artificial intelligence-based clinical decision-support systems: a systematic review using the CFIR framework",
+    "authors": "Liu Y, Liu C, Zheng J, Zhang M, Wang X, Xie X, Wang D, Cheng S, Li S, Xu C",
+    "journal": "Human Resources for Health",
+    "pubdate": "2026-09-18",
+    "doi": "10.1186/s12960-026-01102-x",
+    "category": "CDSS Adoption",
+    "summary": "Systematic review of 20 studies on HCP adoption of AI-CDSS using CFIR framework. 11 studies assessed actual deployments, 8 simulated. Determinants across 5 CFIR domains. Comprehensive approach engaging HCPs in design with targeted training promotes acceptance. Process and Outer Setting determinants understudied.",
+    "qc_tags": [
+      "AI-CDSS",
+      "adoption",
+      "systematic review",
+      "CFIR"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-10",
+    "pmid": "43161656"
+  },
+  {
+    "id": "PMID:43161440",
+    "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
+    "authors": "Chen H, Zhou S, Zhao Z, Hu S, Jin X, Ji H, He L, Li S, Qin Y, Tan X, Shi R, Tham YC, Zhu J, Li Y, Jin Y, Cao L, Li D, Wu H, Gu H, Li G, Groza T, Li C, Zeng D, Yu W, Baynam G, Jamuar SS, Shen M, Zhang S, Sheng B, Yu S, Wong TY",
+    "journal": "Nature Medicine",
+    "pubdate": "2026-12-09",
+    "doi": "10.1038/s41591-026-04765-0",
+    "category": "LLM Clinical Diagnosis",
+    "summary": "RaDaR: open-source reasoning LLM (32B params) for rare-disease diagnosis. Trained on 49,170 public + 104,666 synthetic cases. Outperformed 671B DeepSeek-R1 on public benchmarks. Retrospective: ranked final dx in top 5 before clinical suspicion in 61.1% of cases, mean 1.9 months earlier. Randomized trial: RaDaR improved physician rare-disease diagnostic accuracy by 21.4pp vs internet search (P<0.0001).",
+    "qc_tags": [
+      "LLM",
+      "rare disease",
+      "RCT",
+      "diagnosis",
+      "reasoning model"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-10",
+    "pmid": "43161440"
+  },
+  {
+    "id": "PMID:43159713",
+    "title": "Testing Human Oversight of Clinical AI Through Empirical Oversight Verification",
+    "authors": "Liu J, Liu S",
+    "journal": "Journal of Medical Internet Research",
+    "pubdate": "2026-12-09",
+    "doi": "10.2196/108868",
+    "category": "Clinical AI Safety",
+    "summary": "Proposes Empirical Oversight Verification (EOV) for clinical AI. Six connected functions: detect, interpret, challenge, interrupt, recover, learn. Time-limited control envelope specifying population, workload, staffing, interface, model version. Capability testing, operational assessment, comparative effect evidence. Binary credit for bounded oversight claims. Loss of verification triggers reassessment as increased effective autonomy.",
+    "qc_tags": [
+      "clinical AI safety",
+      "oversight",
+      "governance",
+      "evaluation framework"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-10",
+    "pmid": "43159713"
+  },
+  {
+    "id": "PMID:43158314",
+    "title": "Large Language Model Performance in Neonatal Parenteral Nutrition Examinations and Prescribing",
+    "authors": "Phongpreecha T, Vikram C, Khor R, Parsons A, Reiss J, Sankar MN, Ly M, Ng T, Mozer M, Orcutt A, Pedro T, Sierras S, Usman M, Yang E, Butler J, Warren J, Beam KS, Stevenson DK, Chock V, Kerner JA, Gaskari S, Aghaeepour N",
+    "journal": "JAMA Network Open",
+    "pubdate": "2026-12-01",
+    "doi": "10.1001/jamanetworkopen.2026.48251",
+    "category": "LLM Prescribing Benchmark",
+    "summary": "4 frontier LLMs (Claude Opus 4.7, Kimi K2.6, Gemini 2.5 Pro, GPT-5.4) on neonatal TPN prescribing. 1000 neonates, MC accuracy 78.6-82.7% but open-ended clinical correctness peaked at 61.7%. RAG did not improve scores. Supervised model outperformed LLMs (r=0.88 vs 0.69). GPT-5.4 deferred to adversarial suggestions, revising correct prescriptions. Exam performance did not translate to safe prescribing.",
+    "qc_tags": [
+      "LLM",
+      "prescribing",
+      "benchmark",
+      "safety",
+      "neonatal",
+      "JAMA"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-10",
+    "pmid": "43158314"
+  },
+  {
+    "id": "PMID:43157886",
+    "title": "Closing Reasoning Gaps in Clinical Agents with Differential Reasoning Learning",
+    "authors": "Liu J, Jiang Y, Krishnan R, Padman R, Zhang Y, Bian J",
+    "journal": "KDD 2026",
+    "pubdate": "2026-08-08",
+    "doi": "10.1145/3770855.3818958",
+    "category": "Clinical AI Agents",
+    "summary": "Differential Reasoning Learning (DRL) framework for clinical agents. Extracts reasoning graphs as DAGs, performs graph edit distance discrepancy analysis vs reference rationales. LLM-as-a-judge aligns nodes and diagnoses discrepancies. Differential Reasoning Knowledge Base with RAG retrieval at inference. Evaluated on medical QA benchmarks and Return Visit Admissions prediction. Improves accuracy and reasoning fidelity over baselines.",
+    "qc_tags": [
+      "clinical AI agents",
+      "reasoning",
+      "RAG",
+      "DRL",
+      "evaluation"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-10",
+    "pmid": "43157886"
+  },
+  {
+    "id": "PMID:43157722",
+    "title": "RECOVER: Designing a Large Language Model-based Remote Patient Monitoring System for Postoperative Gastrointestinal Cancer Care",
+    "authors": "Yang Z, Lu Y, Bagdasarian J, Swain VD, Agarwal R, Campbell C, Al-Refaie W, El-Bayoumi J, Gao G, Wang D, Yao B, Shara N",
+    "journal": "Proceedings of the ACM on Human-Computer Interaction",
+    "pubdate": "2026-04-01",
+    "doi": "10.1145/3788068",
+    "category": "LLM Clinical System",
+    "summary": "RECOVER: LLM-powered remote patient monitoring system for postoperative GI cancer care. 7 participatory design sessions with 5 clinical staff, 5 cancer patients interviewed. 6 design strategies for integrating clinical guidelines into LLM-based RPM. LLM-powered conversational agent for patients + interactive dashboard for clinical staff. Pilot with 4 clinical staff and 5 patients. Design implications for responsible AI in RPM.",
+    "qc_tags": [
+      "LLM",
+      "remote patient monitoring",
+      "cancer",
+      "design study",
+      "CSCW"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-10",
+    "pmid": "43157722"
   }
 ]
