@@ -174,5 +174,6 @@ var phaSourcesData = [
   {name:"Sharecare - AskMD nationwide launch (Aug 6, 2026)", url:"https://about.sharecare.com/press-releases/sharecare-launches-askmd-nationwide-to-turn-any-health-question-into-a-personalized-plan/"},
   {name:"arXiv - Rethinking Health Agents: Collaborative Decision Mediators (Mar 26, 2026)", url:"https://arxiv.org/abs/2603.24986"},  {name:"Google Developers Blog - Longitudinal simulations for evaluating AI health agents (Dec 7, 2026)", url:"https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/"},
   {name:"The Tribune / ANI - HUNO Health Personal Health OS launch at IAFMCON 2026 (Dec 5, 2026)", url:"https://www.tribuneindia.com/news/business/from-health-data-to-wisdom-dr-arjun-dang-launches-huno-health-at-iafmcon-2026-in-bengaluru/"},
+  {name:"Digital Trends - ChatGPT Health adds Labcorp and Quest Diagnostics integration (Dec 10, 2026)", url:"https://www.digitaltrends.com/computing/chatgpt-health-wants-to-read-your-lab-results-now-and-it-can-do-more-than-explain-them/"},
 
 ];

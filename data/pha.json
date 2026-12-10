@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -22,6 +22,15 @@
     "safety": "independent coverage reported safety gaps in a meaningful share of generated summaries"
   },
   "timeline": [
+    {
+      "date": "2026-12-10",
+      "cat": "Product",
+      "title": "ChatGPT Health Adds Labcorp and Quest Diagnostics Integration Plus Appointment Search",
+      "desc": "Digital Trends reports that ChatGPT Health now links to Labcorp and Quest Diagnostics accounts to explain lab results and show how they change between visits. OpenAI says ChatGPT can also help users find doctor and lab appointments. The feature rolled out on December 9 and is available to Free, Go, Plus, and Pro users in the US. Extends Health in ChatGPT from passive data aggregation and interpretation to active lab integration with the two largest US clinical lab chains, plus appointment scheduling. Vendor claim: health data interpretation, not a medical device.",
+      "src": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/chatgpt-health-wants-to-read-your-lab-results-now-and-it-can-do-more-than-explain-them/",
+      "new": true
+    },
     {
       "date": "2026-12-07",
       "cat": "Research",
@@ -1225,9 +1234,13 @@
         {
           "l": "Nov 19 update",
           "v": "Training on health chats resumed"
+        },
+        {
+          "l": "Dec 9 update",
+          "v": "Labcorp + Quest Diagnostics integration"
         }
       ],
-      "desc": "Health in ChatGPT lets eligible US users connect medical records and Apple Health data so the assistant can interpret information in context and track changes over time. OpenAI reports more than 300 million people turn to ChatGPT with health-related questions weekly. The same period saw OpenAI connect ChatGPT to Epic records on the clinician side, putting one vendor on both sides of the physician - patient boundary. The governance gap is explicit: once data leaves a provider, HIPAA no longer protects it. On November 19, 2026, OpenAI updated its Health Privacy Notice to allow ChatGPT conversations referencing connected health data to be used for model training, reversing its July no-training pledge. Users can opt out in Settings.",
+      "desc": "Health in ChatGPT lets eligible US users connect medical records and Apple Health data so the assistant can interpret information in context and track changes over time. OpenAI reports more than 300 million people turn to ChatGPT with health-related questions weekly. The same period saw OpenAI connect ChatGPT to Epic records on the clinician side, putting one vendor on both sides of the physician - patient boundary. The governance gap is explicit: once data leaves a provider, HIPAA no longer protects it. On November 19, 2026, OpenAI updated its Health Privacy Notice to allow ChatGPT conversations referencing connected health data to be used for model training, reversing its July no-training pledge. On December 9, 2026, ChatGPT Health added Labcorp and Quest Diagnostics account linking for lab result interpretation and change tracking, plus doctor and lab appointment search. Users can opt out of model training in Settings.",
       "url": "https://openai.com/index/health-in-chatgpt/"
     },
     {
@@ -3305,6 +3318,10 @@
     {
       "name": "The Tribune / ANI - HUNO Health Personal Health OS launch at IAFMCON 2026 (Dec 5, 2026)",
       "url": "https://www.tribuneindia.com/news/business/from-health-data-to-wisdom-dr-arjun-dang-launches-huno-health-at-iafmcon-2026-in-bengaluru/"
+    },
+    {
+      "name": "Digital Trends - ChatGPT Health adds Labcorp and Quest Diagnostics integration (Dec 10, 2026)",
+      "url": "https://www.digitaltrends.com/computing/chatgpt-health-wants-to-read-your-lab-results-now-and-it-can-do-more-than-explain-them/"
     }
   ],
   "freeTierDefaults": [
