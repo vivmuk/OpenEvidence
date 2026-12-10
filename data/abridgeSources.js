@@ -82,5 +82,9 @@ var abridgeSourcesData = [
   {name:"MedCity News - Health systems facing legal challenges in AI training (Nov 30, 2026)",url:"https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/"},
   {name:"MedCity News - Ambience Healthcare care orchestration (Dec 3, 2026)",url:"https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/"},
   {name:"Clinical AI Weekly - Scribe recording lawsuits and the consent question (Dec 3, 2026)",url:"https://www.clinicalaiweekly.com/blog/scribe-recording-suits-consent"},
-  {name:"BusinessWire - Abridge brings dictation and Assistant together on desktop (Dec 8, 2026)",url:"https://www.businesswire.com/news/home/20261208674325/en/Abridge-Brings-Dictation-and-the-Abridge-Assistant-Together-on-the-Desktop"}
+  {name:"BusinessWire - Abridge brings dictation and Assistant together on desktop (Dec 8, 2026)",url:"https://www.businesswire.com/news/home/20261208674325/en/Abridge-Brings-Dictation-and-the-Abridge-Assistant-Together-on-the-Desktop"},
+  {name:"Abridge - Kristina Troutman / Deaconess Health rural practice case study (Dec 10, 2026)",url:"https://www.abridge.com/blog/reshaping-clinical-practice-kristina-troutman"},
+  {name:"Digital Health Wire - Roger Heads Home, Abridge Desktop, and Medallion Skips the Wait (Dec 10, 2026)",url:"https://digitalhealthwire.com/newsletter/roger-heads-home-abridge-desktop-and-medallion-skips-the-wait/"},
+  {name:"HIT Consultant - Abridge Launches Desktop Experience (Dec 8, 2026)",url:"https://hitconsultant.net/2026/12/08/abridge-launches-desktop-experience-dictation-abridge-assistant-clinical-workflows/"},
+  {name:"Abridge - November 2026 Release blog post (Nov 24, 2026)",url:"https://www.abridge.com/blog/now-in-practice-november-2026"}
 ];

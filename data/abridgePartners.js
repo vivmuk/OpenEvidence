@@ -63,5 +63,5 @@ var abridgePartnersData = [
   {name:"NACHC (National Association of Community Health Centers)",type:"Health system · 108,000 clinicians, 52M patients, Assistant at no cost",date:"Nov 13, 2026",url:"https://www.abridge.com/press-release/abridge-national-association-community-health-centers",new:false},
   {name:"Wiley / Cochrane",type:"Content · Cochrane Database of Systematic Reviews, Cochrane Clinical Answers",date:"Nov 16, 2026",url:"https://www.abridge.com/press-release/abridge-wiley-cochrane-partnership",new:false},
   {name:"MemorialCare",type:"Health system · 4 hospitals, 200+ sites, LA/Orange County, Visit Dx",date:"Dec 2, 2026",url:"https://www.abridge.com/blog/visit-dx-at-memorialcare",new:true},
-  {name:"Adventist Health",type:"Health system · skipped pilot, clinician self-nomination model",date:"Nov 29, 2026",url:"https://case-studies.ai/case-studies/document-intelligence/DI-085-ambient-clinical-documentation-adventist-health/",new:true}
+  {name:"Adventist Health",type:"Health system · skipped pilot, clinician self-nomination model",date:"Nov 29, 2026",url:"https://case-studies.ai/case-studies/document-intelligence/DI-085-ambient-clinical-documentation-adventist-health/",new:false}
 ];

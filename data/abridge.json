@@ -586,7 +586,7 @@
       "type": "Health system · skipped pilot, clinician self-nomination model",
       "date": "Nov 29, 2026",
       "url": "https://case-studies.ai/case-studies/document-intelligence/DI-085-ambient-clinical-documentation-adventist-health/",
-      "new": true
+      "new": false
     }
   ],
   "research": [
@@ -665,6 +665,15 @@
   ],
   "timeline": [
     {
+      "date": "2026-12-10",
+      "cat": "Partnership",
+      "title": "Abridge Case Study: Kristina Troutman of Deaconess Health on Rural Practice and the Abridge Assistant",
+      "desc": "Abridge published a case study with Kristina Troutman, a nurse practitioner at a rural Deaconess Health clinic in southern Indiana where the nearest hospital is 35 minutes away. Troutman reports using the Abridge Assistant in about 95% of visits, relying on it for contextual clinical reasoning, decision support, and second opinions when no collaborating physician is physically available. The case study highlights how Abridge Assistant extends specialist-level clinical intelligence to rural and understaffed practices.",
+      "src": "Abridge",
+      "url": "https://www.abridge.com/blog/reshaping-clinical-practice-kristina-troutman",
+      "new": true
+    },
+    {
       "date": "2026-12-08",
       "cat": "Product",
       "title": "Abridge Brings Dictation and the Abridge Assistant Together on the Desktop",
@@ -742,8 +751,8 @@
       "title": "Abridge November 2026 Release: Impact Dashboard, Endocrinology Notes, Enhanced Pre-Visit Summaries, Inpatient Summaries in Haiku",
       "desc": "Abridge's November release adds an Impact Dashboard in the Enterprise Portal giving health system teams self-serve visibility into adoption, engagement, and utilization trends by active clinicians, note volume, care setting, and specialty. A new endocrinology note type captures medication doses, insulin pump settings, CGM metrics, and relevant labs as stated in the visit. Pre-visit summaries now persist alongside the note, include procedure/radiology/pathology results, and pre-round/pre-admission summaries are available in Epic Haiku. The Abridge Assistant's prior-note window is reduced from 10 years to 18 months to lower EHR compute costs and latency. Admin improvements include user labels/tags for adoption reporting and updated weekly export fields for Visit Diagnosis and CDI Query Engine activity. Abridge Hub is retired in favor of a new Support Center.",
       "src": "Abridge",
-      "url": "https://www.abridge.com/release-notes",
-      "new": true
+      "url": "https://www.abridge.com/blog/now-in-practice-november-2026",
+      "new": false
     },
     {
       "date": "2026-11-20",
@@ -1712,7 +1721,23 @@
     {
       "name": "BusinessWire - Abridge brings dictation and Assistant together on desktop (Dec 8, 2026)",
       "url": "https://www.businesswire.com/news/home/20261208674325/en/Abridge-Brings-Dictation-and-the-Abridge-Assistant-Together-on-the-Desktop"
+    },
+    {
+      "name": "Abridge - Kristina Troutman / Deaconess Health rural practice case study (Dec 10, 2026)",
+      "url": "https://www.abridge.com/blog/reshaping-clinical-practice-kristina-troutman"
+    },
+    {
+      "name": "Digital Health Wire - Roger Heads Home, Abridge Desktop, and Medallion Skips the Wait (Dec 10, 2026)",
+      "url": "https://digitalhealthwire.com/newsletter/roger-heads-home-abridge-desktop-and-medallion-skips-the-wait/"
+    },
+    {
+      "name": "HIT Consultant - Abridge Launches Desktop Experience (Dec 8, 2026)",
+      "url": "https://hitconsultant.net/2026/12/08/abridge-launches-desktop-experience-dictation-abridge-assistant-clinical-workflows/"
+    },
+    {
+      "name": "Abridge - November 2026 Release blog post (Nov 24, 2026)",
+      "url": "https://www.abridge.com/blog/now-in-practice-november-2026"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-10"
 }
