@@ -223,7 +223,7 @@ var siteMetrics = {
     "research": 915,
     "benchmarks": 432,
     "publications": 153,
-    "timeline": 242,
+    "timeline": 243,
     "sources": 67
   }
 };

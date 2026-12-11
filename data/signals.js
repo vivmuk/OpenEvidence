@@ -336,6 +336,18 @@ var signalsData = [
   "comparative": false
  },
  {
+  "date": "2026-12-10",
+  "cat": "Partnership",
+  "title": "OpenEvidence and Gastro Health Partner to Improve Digestive and Liver Care Nationwide",
+  "desc": "OpenEvidence and Gastro Health, one of the nation's largest gastroenterology practices, announced a partnership bringing OpenEvidence's enterprise deployment and EHR integration to all of Gastro Health's providers across 150 locations nationwide (approximately 650 clinicians). Gastro Health provider",
+  "src": "OpenEvidence",
+  "url": "https://www.openevidence.com/announcements/openevidence-and-gastro-health-partner-to-improve-digestive-and-liver-care-nationwide",
+  "score": 81,
+  "confidence": "confirmed",
+  "competitors": [],
+  "comparative": false
+ },
+ {
   "date": "2026-12-01",
   "cat": "Partnership",
   "title": "American College of Surgeons and OpenEvidence Launch Landmark Collaboration to Advance Surgical Care Through Personalized Medical Education",
@@ -726,18 +738,6 @@ var signalsData = [
   "desc": "Wiley and OpenEvidence partner to deliver trusted research to physicians at point of care.",
   "src": "OpenEvidence",
   "url": "https://www.openevidence.com/announcements/wiley-and-openevidence-partner-to-deliver-trusted-research-to-physicians-at-the-point-of-care",
-  "score": 77,
-  "confidence": "confirmed",
-  "competitors": [],
-  "comparative": false
- },
- {
-  "date": "2026-02-11",
-  "cat": "Partnership",
-  "title": "Sutter Health Deployment",
-  "desc": "OpenEvidence embedded into Epic EHR workflows for Sutter Health physicians across California.",
-  "src": "OpenEvidence",
-  "url": "https://www.openevidence.com/announcements/sutter-health-collaborates-with-openevidence-to-bring-evidence-based-ai-powered-insights-into-physician-workflows",
   "score": 77,
   "confidence": "confirmed",
   "competitors": [],
