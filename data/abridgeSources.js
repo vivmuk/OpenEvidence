@@ -86,5 +86,6 @@ var abridgeSourcesData = [
   {name:"Abridge - Kristina Troutman / Deaconess Health rural practice case study (Dec 10, 2026)",url:"https://www.abridge.com/blog/reshaping-clinical-practice-kristina-troutman"},
   {name:"Digital Health Wire - Roger Heads Home, Abridge Desktop, and Medallion Skips the Wait (Dec 10, 2026)",url:"https://digitalhealthwire.com/newsletter/roger-heads-home-abridge-desktop-and-medallion-skips-the-wait/"},
   {name:"HIT Consultant - Abridge Launches Desktop Experience (Dec 8, 2026)",url:"https://hitconsultant.net/2026/12/08/abridge-launches-desktop-experience-dictation-abridge-assistant-clinical-workflows/"},
-  {name:"Abridge - November 2026 Release blog post (Nov 24, 2026)",url:"https://www.abridge.com/blog/now-in-practice-november-2026"}
+  {name:"Abridge - November 2026 Release blog post (Nov 24, 2026)",url:"https://www.abridge.com/blog/now-in-practice-november-2026"},
+  {name:"Endpoints News - AI scribes lost their edge, trying on new identities (Dec 10, 2026)",url:"https://endpoints.news/ai-scribes-lost-their-edge-now-theyre-trying-on-new-identities/"}
 ];
