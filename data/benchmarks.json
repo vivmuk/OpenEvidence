@@ -9689,5 +9689,48 @@
     "key_findings": "DRL framework extracts reasoning graphs as DAGs, performs graph edit distance discrepancy analysis. RAG retrieval of reasoning instructions at inference. Improves accuracy and reasoning fidelity on medical QA and Return Visit Admissions prediction.",
     "models_evaluated": [],
     "date_added": "2026-12-10"
+  },
+  {
+    "id": "PMID:43168634",
+    "title": "Four AI Chatbot Interfaces for Dementia Queries Quality Benchmark",
+    "pmid": "43168634",
+    "journal": "Frontiers in Neurology",
+    "pubdate": "2026-11-26",
+    "type": "AI Chatbot Quality Comparison",
+    "key_findings": "4 chatbots (ChatGPT 5.5, Gemini 3.5 Flash-Lite, Perplexity, Copilot) evaluated on 16 dementia queries. Perplexity highest DISCERN, Copilot highest EQIP. Both higher JAMA than ChatGPT 5.5 and Gemini. No response met sixth-grade readability standard. Quality, transparency, and readability varied significantly.",
+    "models_evaluated": [
+      "ChatGPT 5.5",
+      "Gemini 3.5 Flash-Lite",
+      "Perplexity",
+      "Copilot"
+    ],
+    "date_added": "2026-12-11"
+  },
+  {
+    "id": "PMID:43165806",
+    "title": "Clinician LLM Use Survey at Mayo Clinic - Comparative Perceptions",
+    "pmid": "43165806",
+    "journal": "JMIR Formative Research",
+    "pubdate": "2026-12-10",
+    "type": "LLM Adoption Survey with Comparative Evaluation",
+    "key_findings": "254 clinicians surveyed (11.6% response). OpenEvidence most used clinical tool (82.4%). 58.4% rated LLMs better than UpToDate, 63.8% better than PubMed. 46.4% daily users, 88.3% weekly. 55.3% always verify outputs. 53% confident in data security.",
+    "models_evaluated": [
+      "OpenEvidence",
+      "ChatGPT",
+      "UpToDate",
+      "PubMed"
+    ],
+    "date_added": "2026-12-11"
+  },
+  {
+    "id": "PMID:43165141",
+    "title": "AI Patient and AI Consultant Simulation for Clinical Reasoning Education",
+    "pmid": "43165141",
+    "journal": "JMIR Medical Education",
+    "pubdate": "2026-12-10",
+    "type": "AI Simulation Educational Intervention Evaluation",
+    "key_findings": "Mixed methods study of AI patient and AI consultant simulation for novice history taking and clinical reasoning. Structured educational intervention using AI simulations for medical trainees.",
+    "models_evaluated": [],
+    "date_added": "2026-12-11"
   }
 ]

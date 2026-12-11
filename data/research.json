@@ -24664,5 +24664,278 @@
     "source": "PubMed",
     "date_added": "2026-12-10",
     "pmid": "43157722"
+  },
+  {
+    "id": "PMID:43168634",
+    "title": "Quality, source transparency, and estimated readability of responses from four AI chatbot interfaces to Google-Trends-derived dementia queries: a paired cross-sectional study",
+    "authors": "Huang G, Cai J, Chen P, Tong L, Liu D, Wu B, Tian L, Ren Y, Wu Y",
+    "journal": "Frontiers in Neurology",
+    "pubdate": "2026-11-26",
+    "doi": "10.3389/fneur.2026.1958457",
+    "category": "LLM Benchmark",
+    "summary": "Compared 4 AI chatbots (ChatGPT 5.5, Gemini 3.5 Flash-Lite, Perplexity, Copilot) on 16 dementia queries from Google Trends. 64 responses evaluated with DISCERN, EQIP, GQS, JAMA criteria and 6 readability indices. Significant differences in quality (DISCERN p=0.002), transparency (EQIP p<0.001), and source credibility (JAMA p<0.001). Perplexity highest DISCERN, Copilot highest EQIP. No response met sixth-grade readability standard. AI-generated dementia information requires clinical review and plain-language revision.",
+    "qc_tags": [
+      "AI chatbot",
+      "dementia",
+      "quality benchmark",
+      "readability",
+      "DISCERN",
+      "EQIP",
+      "JAMA",
+      "patient education"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-11",
+    "pmid": "43168634"
+  },
+  {
+    "id": "PMID:43167694",
+    "title": "Staying in the Green Corridor: epistemic authority as a design-time property of medical AI systems",
+    "authors": "Taffs L, Frey N, Heinrich K, Higgins D, Mutke M, Livne M, Madai VI",
+    "journal": "BMC Medical Ethics",
+    "pubdate": "2026-12-10",
+    "doi": "10.1186/s12910-026-01681-3",
+    "category": "Clinical AI Safety",
+    "summary": "Framework for epistemic authority in medical AI CDSS design. Three example relationships between AI CDSS and clinician-users with distinct levels of perceived epistemic authority. 'Green Corridor' mental model for design-phase analysis. Algorithmic aversion and automation bias as systematic deployment failure modes. Practical framework for AI ethicists, developers, and hospital administrators to ensure safe AI tool operation.",
+    "qc_tags": [
+      "epistemic authority",
+      "AI CDSS",
+      "design framework",
+      "automation bias",
+      "algorithmic aversion",
+      "clinical AI safety"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-11",
+    "pmid": "43167694"
+  },
+  {
+    "id": "PMID:43167233",
+    "title": "Nurse-Led Artificial Intelligence for Psychotropic Stewardship in Residential Aged Care: A Discussion Paper",
+    "authors": "Adam B, Alex J, Salamonson Y, Ferguson C",
+    "journal": "Journal of Clinical Nursing",
+    "pubdate": "2026-12-10",
+    "doi": "10.1111/jocn.70690",
+    "category": "Clinical AI Decision Support",
+    "summary": "Discussion paper on ethically governed AI for nurses in residential aged care to reduce avoidable psychotropic use for BPSD. Closed-loop framework applying DICE reasoning at escalation: nurses identify risk, system suggests tailored non-pharmacological response, outcomes feed stewardship audit. Rogers' Diffusion of Innovations frames implementation. Candidate indicators for prospective testing rather than validated measures.",
+    "qc_tags": [
+      "AI stewardship",
+      "psychotropic",
+      "aged care",
+      "nursing",
+      "dementia",
+      "DICE",
+      "governance"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-11",
+    "pmid": "43167233"
+  },
+  {
+    "id": "PMID:43166334",
+    "title": "Adult patients' experiences of trust, uncertainty, and relational care in intensive care units using machine learning-based decision support: A qualitative study",
+    "authors": "Ramadan OME, Alruwaili MM, Ali Elsayed GE, Alotaibi A, Samy R",
+    "journal": "Australian Critical Care",
+    "pubdate": "2026-12-10",
+    "doi": "10.1016/j.aucc.2026.101726",
+    "category": "Clinical AI Evaluation",
+    "summary": "Qualitative IPA study of 12 ICU patients in units using ML-based decision support. Three themes: Trusting the Unseen, Living in the Gap, The Human Thread. Patients could not distinguish ML-derived from conventional monitoring. Trust routed through nurses' explanations. Opacity constrained understanding and participation. Nursing presence preserved personhood. Implementation should include patient-facing communication and relational care safeguards.",
+    "qc_tags": [
+      "ML decision support",
+      "ICU",
+      "patient experience",
+      "trust",
+      "qualitative",
+      "relational care"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-11",
+    "pmid": "43166334"
+  },
+  {
+    "id": "PMID:43165957",
+    "title": "Propagation pathways and patient safety implications of generative artificial intelligence hallucinations in nursing practice: A scoping review",
+    "authors": "Lang Y, Yuan H, Xue H, Fu Y, Na M, Wen Y, Zhang X",
+    "journal": "International Journal of Nursing Studies",
+    "pubdate": "2026-11-16",
+    "doi": "10.1016/j.ijnurstu.2026.105762",
+    "category": "Clinical AI Safety",
+    "summary": "Scoping review (21 studies, 2023-2026) of GenAI hallucinations in nursing-relevant workflows. SIEPS 2.0 framework identified hallucination pathways across clinical decision support, triage, assessment, documentation, patient communication, and research. Three work process categories: cognitive, integrated physical-cognitive, social-behavioral. Outcomes include patient safety risks, verification workload, documentation risks, workflow disruption. Requires AI literacy, structured verification, and organizational safeguards.",
+    "qc_tags": [
+      "GenAI hallucinations",
+      "nursing",
+      "patient safety",
+      "scoping review",
+      "SIEPS 2.0",
+      "clinical decision support"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-11",
+    "pmid": "43165957"
+  },
+  {
+    "id": "PMID:43165806",
+    "title": "Use of Large Language Models by Clinicians in the Department of Medicine at a Large Academic Medical Center: Cross-Sectional Survey",
+    "authors": "Borgonovo F, Ebbert JO, Pourghazi F, Thompson CA, Hurt RT, Kashiwagi DT, Berbari EF",
+    "journal": "JMIR Formative Research",
+    "pubdate": "2026-12-10",
+    "doi": "10.2196/101838",
+    "category": "LLM Clinical Adoption",
+    "summary": "Cross-sectional survey of 254 clinicians (11.6% response) at Mayo Clinic Department of Medicine. 97.6% aware of LLMs, 92.3% ever used in clinical practice, 46.4% daily users. OpenEvidence most frequent clinical tool (82.4%), ChatGPT most used for admin (38.5%). 79.1% used for rapid evidence retrieval. 91.8% considered ethically appropriate, 79.5% reliable, but only 53% confident in data security, 55.3% always verify outputs. 58.4% rated LLMs better than UpToDate, 63.8% better than PubMed. Low response rate limits generalizability.",
+    "qc_tags": [
+      "LLM",
+      "OpenEvidence",
+      "clinician survey",
+      "Mayo Clinic",
+      "adoption",
+      "verification",
+      "UpToDate",
+      "ChatGPT"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-11",
+    "pmid": "43165806"
+  },
+  {
+    "id": "PMID:43165772",
+    "title": "Comment on 'Long-Term Impact of a Clinical Decision Support System on Potassium Prescription Safety'",
+    "authors": "Shahid F, Nasir LA, Shakir S",
+    "journal": "Journal of Evaluation in Clinical Practice",
+    "pubdate": "2026-12-01",
+    "doi": "10.1111/jep.70786",
+    "category": "CDSS Evaluation",
+    "summary": "Commentary on Moura et al. CDSS for potassium prescription safety. Praised study for following system into routine use beyond rollout and critically assessing whether CDSS kept working in everyday clinical workflows. Drop in potassium-related adverse drug events noted as encouraging.",
+    "qc_tags": [
+      "CDSS",
+      "potassium",
+      "prescription safety",
+      "long-term evaluation",
+      "commentary"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-11",
+    "pmid": "43165772"
+  },
+  {
+    "id": "PMID:43165733",
+    "title": "Association Between Clinician Well-Being and Burnout and Adoption of an AI-Decision Support Tool: Cross-Sectional Study",
+    "authors": "Mahmud A, Simanonok M, Dale CR, Dix R",
+    "journal": "JMIR Human Factors",
+    "pubdate": "2026-12-10",
+    "doi": "10.2196/107719",
+    "category": "Clinical AI Adoption",
+    "summary": "Cross-sectional study examining association between clinician well-being/burnout and adoption of an AI-decision support tool at Providence Research Network. Investigates whether burnout affects AI-CDSS adoption patterns.",
+    "qc_tags": [
+      "AI decision support",
+      "clinician burnout",
+      "well-being",
+      "adoption",
+      "cross-sectional"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-11",
+    "pmid": "43165733"
+  },
+  {
+    "id": "PMID:43165218",
+    "title": "AI-Assisted Clinical Decision Support in the Evaluation of Metabolic Dysfunction-Associated Steatotic Liver Disease: Case Report",
+    "authors": "Edakkanambeth Varayil J, Stephenson C, Bhuiyan MN, Hurt R",
+    "journal": "JMIR Formative Research",
+    "pubdate": "2026-12-10",
+    "doi": "10.2196/92537",
+    "category": "AI Clinical Decision Support",
+    "summary": "Case report of AI-assisted clinical decision support for MASLD evaluation at Mayo Clinic. Demonstrates how AI-CDS tools provide evidence-based information during diagnostic evaluation and management of metabolic dysfunction-associated steatotic liver disease in primary care, where hepatology consultation may be limited. Emphasizes clinician oversight and complementary role.",
+    "qc_tags": [
+      "AI CDS",
+      "MASLD",
+      "fatty liver",
+      "case report",
+      "Mayo Clinic",
+      "primary care"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-11",
+    "pmid": "43165218"
+  },
+  {
+    "id": "PMID:43165141",
+    "title": "AI Patient and AI Consultant Simulation for Novice History Taking and Clinical Reasoning as Structured Educational Intervention: Mixed Methods Study",
+    "authors": "Shaif NAS, Yuen KKH, Luke N, Chan GWH, Yap CT",
+    "journal": "JMIR Medical Education",
+    "pubdate": "2026-12-10",
+    "doi": "10.2196/103891",
+    "category": "AI Medical Education",
+    "summary": "Mixed methods study of AI patient and AI consultant simulation for novice history taking and clinical reasoning training. Structured educational intervention using AI simulations for medical trainees.",
+    "qc_tags": [
+      "AI simulation",
+      "medical education",
+      "history taking",
+      "clinical reasoning",
+      "AI patient",
+      "AI consultant"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-11",
+    "pmid": "43165141"
+  },
+  {
+    "id": "PMID:43164393",
+    "title": "Governed context access as a necessary condition: the clinical laboratory in the era of large language models and agentic AI",
+    "authors": "Yuji K, Yuji W",
+    "journal": "Clinical Chemistry and Laboratory Medicine",
+    "pubdate": "2026-12-10",
+    "doi": "10.1515/cclm-2026-1841",
+    "category": "Clinical AI Governance",
+    "summary": "Review on clinical laboratory in era of LLMs and agentic AI. Argues governed context access is necessary condition for safe deployment. Covers LLM and agentic AI applications in clinical laboratory medicine and governance requirements.",
+    "qc_tags": [
+      "LLM",
+      "agentic AI",
+      "clinical laboratory",
+      "governance",
+      "context access"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-11",
+    "pmid": "43164393"
+  },
+  {
+    "id": "PMID:43163296",
+    "title": "Factors associated with attitudes toward generative artificial intelligence among healthcare professionals: a cross-sectional survey using multi-group structural equation modeling",
+    "authors": "Liu Y, Ge Z, Shi J, Li W, Zhang G, Song Y",
+    "journal": "Frontiers in Psychiatry",
+    "pubdate": "2026-11-25",
+    "doi": "10.3389/fpsyt.2026.1997260",
+    "category": "Clinical AI Adoption",
+    "summary": "Cross-sectional survey of healthcare professionals' attitudes toward GenAI using multi-group structural equation modeling. Identifies factors associated with GenAI acceptance in healthcare settings.",
+    "qc_tags": [
+      "GenAI",
+      "healthcare professionals",
+      "attitudes",
+      "structural equation modeling",
+      "adoption"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-11",
+    "pmid": "43163296"
+  },
+  {
+    "id": "PMID:43163222",
+    "title": "Beyond the algorithm: addressing accountability gaps in clinical artificial intelligence",
+    "authors": "Kumah E, Agyei E",
+    "journal": "Frontiers in Digital Health",
+    "pubdate": "2026-11-25",
+    "doi": "10.3389/fdgth.2026.2010510",
+    "category": "Clinical AI Governance",
+    "summary": "Analysis of accountability gaps in clinical AI. Examines responsibility distribution across developers, healthcare organizations, clinicians, and regulators. Proposes frameworks for addressing accountability in AI-enabled clinical care.",
+    "qc_tags": [
+      "clinical AI",
+      "accountability",
+      "governance",
+      "ethics",
+      "responsibility"
+    ],
+    "source": "PubMed",
+    "date_added": "2026-12-11",
+    "pmid": "43163222"
   }
 ]

@@ -2,10 +2,10 @@
 // Head-to-head standing derived from evaluation studies.
 var scoreboardData = {
  "generated": "2026-12-11",
- "total": 54,
+ "total": 55,
  "tally": {
   "oe": 5,
-  "mixed": 44,
+  "mixed": 45,
   "competitor": 5
  },
  "rows": [
