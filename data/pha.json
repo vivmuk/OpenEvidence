@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -22,6 +22,24 @@
     "safety": "independent coverage reported safety gaps in a meaningful share of generated summaries"
   },
   "timeline": [
+    {
+      "date": "2026-12-08",
+      "cat": "Product",
+      "title": "CARE Unveils Hallee, a Whole-Person Health and Wellness Superintelligence",
+      "desc": "CARE unveiled Hallee (pronounced HAL-ee), which it calls a health and wellness superintelligence: an AI that holds sleep, stress, movement, mood, relationships and purpose in one picture, notices patterns before the user does, and turns them into one clear daily action. Founded by Tevin Lucas after a college football injury left him temporarily paralyzed, Hallee reads wearable data alongside daily check-ins and is expert-informed by a multidisciplinary advisory board. It does not diagnose or prescribe, and redirects to clinicians when needed. Opens to everyone Jan 4, 2027. Represents the holistic, whole-person design pattern for personal health agents, extending beyond physical metrics to social connection and purpose dimensions. Vendor claim: health and wellness superintelligence, not a medical device.",
+      "src": "Fitt Insider / CARE",
+      "url": "https://insider.fitt.co/press-release/care-reveals-hallee-a-health-and-wellness-superintelligence-at-private-event-in-austin/",
+      "new": true
+    },
+    {
+      "date": "2026-12-03",
+      "cat": "Research",
+      "title": "Patients Preferred AI Answers Over Clinician Answers in Blinded Post-Discharge QA Study, but Severity Risks Were Higher",
+      "desc": "PLOS Digital Health published a peer-reviewed blinded evaluation comparing clinical expert answers to 8 AI configurations (GPT-4o and Qwen with 4 knowledge base settings) using 128 Q&A generated from de-identified hospital discharge summaries. Consumers preferred AI-generated answers over clinician-written answers (avg rank 3.38 vs 4.13, p=5.577e-16). Overall safety risk rates were similar (3.6% for best AI config vs 6.3% for clinicians), but AI responses had more moderate or high severity risks. ROUGE and BERTScore showed no correlation with consumer preference. Demonstrates that consumer preference and safety are distinct dimensions: patients can prefer AI answers that carry higher severity risk. Peer-reviewed.",
+      "src": "PLOS Digital Health",
+      "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001870",
+      "new": true
+    },
     {
       "date": "2026-12-10",
       "cat": "Product",
@@ -109,9 +127,9 @@
       "title": "OpenAI Reverses Privacy Pledge: ChatGPT Health Conversations Now Eligible for Model Training",
       "desc": "Becker's Hospital Review reports that under an updated Health Privacy Notice effective Nov 19, OpenAI can now use ChatGPT conversations that draw on users' connected health data to improve its AI models, reversing a commitment made when Health in ChatGPT launched July 23. Connected Health Accounts include medical providers, Apple Health and Android Health Connect. Users can opt out by turning off model improvement in Settings. The reversal narrows the governance gap: once data leaves a provider, HIPAA no longer protects it, and now OpenAI's original no-training pledge no longer does either.",
       "src": "Becker's Hospital Review",
-      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/openai-opens-chatgpt-health-chats-to-model-training-reversing-pledge/",
-      "new": true
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/openai-opens-chatgpt-health-chats-to-model-training-reversing-pledge/"
     },
+    null,
     {
       "date": "2026-11-24",
       "cat": "Research",
@@ -2616,6 +2634,15 @@
       "finding": "Argues that LLM-based health agents operate in siloed configurations supporting individual users rather than the multi-stakeholder relationships central to healthcare. Proposes a collaborative decision mediator design where the agent mediates between patients, clinicians, and caregivers rather than serving a single user. Siloed use can fragment understanding and exclude key stakeholders from shared decisions. The framework reimagines the agent as a mediator across the care ecosystem.",
       "caveat": "Preprint, not peer-reviewed. The framework is conceptual and has not been validated in a clinical deployment. The collaborative mediator model raises implementation questions about multi-party consent and data sharing.",
       "url": "https://arxiv.org/abs/2603.24986"
+    },
+    {
+      "title": "A safety and patient-centred evaluation of a personalised AI conversational agent following hospital discharge: A comparative evaluation",
+      "type": "peer-reviewed",
+      "date": "2026-12-03",
+      "venue": "PLOS Digital Health",
+      "finding": "In a blinded evaluation using 128 Q&A from de-identified hospital discharge summaries across 8 AI configurations (GPT-4o and QWen), consumers preferred AI-generated answers over clinician-written answers (avg rank 3.38 vs 4.13, p=5.577e-16). Overall safety risk rates were similar (3.6% vs 6.3%), but AI responses had more moderate/high severity risks. ROUGE and BERTScore did not correlate with consumer preference.",
+      "caveat": "Consumer preference does not equal clinical safety; AI answers carried higher severity risks despite lower overall risk rate and higher patient preference.",
+      "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001870"
     }
   ],
   "sources": [
@@ -3322,6 +3349,14 @@
     {
       "name": "Digital Trends - ChatGPT Health adds Labcorp and Quest Diagnostics integration (Dec 10, 2026)",
       "url": "https://www.digitaltrends.com/computing/chatgpt-health-wants-to-read-your-lab-results-now-and-it-can-do-more-than-explain-them/"
+    },
+    {
+      "name": "Fitt Insider / CARE - Hallee health and wellness superintelligence reveal (Dec 8, 2026)",
+      "url": "https://insider.fitt.co/press-release/care-reveals-hallee-a-health-and-wellness-superintelligence-at-private-event-in-austin/"
+    },
+    {
+      "name": "PLOS Digital Health - Safety evaluation of personalised AI conversational agent post-discharge (Dec 3, 2026)",
+      "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001870"
     }
   ],
   "freeTierDefaults": [

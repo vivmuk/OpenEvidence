@@ -176,4 +176,6 @@ var phaSourcesData = [
   {name:"The Tribune / ANI - HUNO Health Personal Health OS launch at IAFMCON 2026 (Dec 5, 2026)", url:"https://www.tribuneindia.com/news/business/from-health-data-to-wisdom-dr-arjun-dang-launches-huno-health-at-iafmcon-2026-in-bengaluru/"},
   {name:"Digital Trends - ChatGPT Health adds Labcorp and Quest Diagnostics integration (Dec 10, 2026)", url:"https://www.digitaltrends.com/computing/chatgpt-health-wants-to-read-your-lab-results-now-and-it-can-do-more-than-explain-them/"},
 
+  {name:"Fitt Insider / CARE - Hallee health and wellness superintelligence reveal (Dec 8, 2026)", url:"https://insider.fitt.co/press-release/care-reveals-hallee-a-health-and-wellness-superintelligence-at-private-event-in-austin/"},
+  {name:"PLOS Digital Health - Safety evaluation of personalised AI conversational agent post-discharge (Dec 3, 2026)", url:"https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001870"},
 ];
