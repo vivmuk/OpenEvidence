@@ -9732,5 +9732,91 @@
     "key_findings": "Mixed methods study of AI patient and AI consultant simulation for novice history taking and clinical reasoning. Structured educational intervention using AI simulations for medical trainees.",
     "models_evaluated": [],
     "date_added": "2026-12-11"
+  },
+  {
+    "id": "PMID:43175267",
+    "title": "RL Agent for Loop Diuretic Dosing in Heart Failure",
+    "pmid": "43175267",
+    "journal": "Journal of Clinical Medicine",
+    "pubdate": "2026-11-27",
+    "type": "RL CDSS Evaluation",
+    "key_findings": "Offline RL agent for loop diuretic dosing in HF. MIMIC-IV (2410) + eICU-CRD (635) validation. FQE values 0.255-0.312 (RL) vs 0.125-0.173 (clinician). Lower AKI/mortality with higher expected returns. External FQE 0.282 vs 0.225.",
+    "models_evaluated": [
+      "RL Agent",
+      "Clinician Policy"
+    ],
+    "date_added": "2026-12-12"
+  },
+  {
+    "id": "PMID:43174381",
+    "title": "CARDIA-TR RAG LLM Framework for CHD Explanation",
+    "pmid": "43174381",
+    "journal": "Diagnostics",
+    "pubdate": "2026-11-26",
+    "type": "RAG LLM Clinical Explanation Benchmark",
+    "key_findings": "ML model (logistic regression, AUC 0.911) + LLM explanation via RAG over 52 guideline docs. 8 LLMs, 150 clinical questions. Qwen3.6-27B and Gemma-4-26B-A4B highest physician scores (1.68/1.70 out of 2). All 80 faithful explanations rated correct including for wrong ML predictions. Guideline-discordant detection F1 0.986/0.935.",
+    "models_evaluated": [
+      "Qwen3.6-27B",
+      "Gemma-4-26B-A4B",
+      "Turkish-Gemma-9B",
+      "6 other open-source LLMs"
+    ],
+    "date_added": "2026-12-12"
+  },
+  {
+    "id": "PMID:43174334",
+    "title": "GPT-5.6 Sol Bone Density Estimation Accuracy vs QCT",
+    "pmid": "43174334",
+    "journal": "Diagnostics",
+    "pubdate": "2026-11-24",
+    "type": "LLM Clinical Prediction Accuracy Benchmark",
+    "key_findings": "GPT-5.6 Sol predicting QCT-derived bone density from clinical data in 450 adults. Lumbar r=0.383, hip r=0.262. AUC 0.700 for hip osteoporosis (sensitivity 27.7%, specificity 90.2%). Linear regression outperformed LLM. Cannot substitute for direct densitometry.",
+    "models_evaluated": [
+      "GPT-5.6 Sol",
+      "5-fold CV linear regression"
+    ],
+    "date_added": "2026-12-12"
+  },
+  {
+    "id": "PMID:43173777",
+    "title": "LLM High-Risk Medication Advice Benchmark - 864 Responses English and Arabic",
+    "pmid": "43173777",
+    "journal": "Healthcare",
+    "pubdate": "2026-12-07",
+    "type": "LLM Medication Safety Benchmark",
+    "key_findings": "864 LLM responses to 144 medication scenarios in English and mixed-script Arabic. 3 clinicians scored. Strict completeness 96.30% (panel) vs 94.10% (majority). GPT-Gemini differences +1.74pp (R1) to -12.50pp (R2). 5 responses harm >=2 (original) vs 1 (panel). Aggregation order materially influences outcomes.",
+    "models_evaluated": [
+      "GPT",
+      "Gemini"
+    ],
+    "date_added": "2026-12-12"
+  },
+  {
+    "id": "PMID:43173604",
+    "title": "Gemini 2.5 Flash Exercise Prescription Reliability Evaluation",
+    "pmid": "43173604",
+    "journal": "Healthcare",
+    "pubdate": "2026-11-25",
+    "type": "LLM Clinical Output Reliability Benchmark",
+    "key_findings": "Gemini 2.5 Flash exercise prescriptions x20 per scenario (n=120). Semantic similarity 0.939-0.967. Unclassifiable intensity in 10-25% resistance outputs. Safety expressions in 100% but counts varied significantly (H=86.18, p<0.001). Quantitative components vary even under identical prompting.",
+    "models_evaluated": [
+      "Gemini 2.5 Flash"
+    ],
+    "date_added": "2026-12-12"
+  },
+  {
+    "id": "PMID:43171535",
+    "title": "Multimodal LLM Neurosurgical Approach Suggestion Evaluation",
+    "pmid": "43171535",
+    "journal": "JMIR AI",
+    "pubdate": "2026-12-11",
+    "type": "LLM Clinical Suggestion Multimodel Evaluation",
+    "key_findings": "59 intracranial tumor cases, 3 LLMs (GPT-5, Gemini 3 Pro, Claude Sonnet 4.5), 22 neurosurgeons. 1296 recommendations, 5184 ratings. Acceptability 76.7% text vs 72.4% MRI-augmented. Gemini highest (mean 3.97). Pituitary 87.4%, IA superficial 56.5%. Trainees more influenced (26.6% vs 15.0%). Interrater alpha=0.270.",
+    "models_evaluated": [
+      "GPT-5",
+      "Gemini 3 Pro",
+      "Claude Sonnet 4.5"
+    ],
+    "date_added": "2026-12-12"
   }
 ]
