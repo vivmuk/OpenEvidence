@@ -666,8 +666,17 @@
   "timeline": [
     {
       "date": "2026-12-10",
+      "cat": "Company",
+      "title": "Geisinger Sued Over Abridge AI Recordings of Patient Conversations",
+      "desc": "Wisevoter reports a wiretapping class action filed Dec. 2, 2026 in Dauphin County Court of Common Pleas against Geisinger Health and Geisinger Clinic by plaintiff R.S., alleging the system used Abridge to record patient conversations without adequate notice. The suit alleges violation of Pennsylvania's Wiretapping and Electronic Surveillance and Control Act, claiming some patients were told nothing about the AI program while others received only a passing reference. Geisinger's CMIO Dr. Ben Hohmuth reported doctors saved 45 minutes every eight hours on notes. The case extends AI scribe recording lawsuits to a sixth filing across four states and adds Geisinger as another major Abridge enterprise customer facing legal exposure.",
+      "src": "Wisevoter",
+      "url": "https://wisevoter.com/world/us/pa/harrisburg/2026/12/10/geisinger-sued-abridge-ai-patient-recordings",
+      "new": true
+    },
+    {
+      "date": "2026-12-10",
       "cat": "Competitor",
-      "title": "Endpoints News: AI Scribes Lost Their Edge — Now They're Trying on New Identities",
+      "title": "Endpoints News: AI Scribes Lost Their Edge - Now They're Trying on New Identities",
       "desc": "Endpoints News reports that ambient AI scribe companies are evolving in increasingly similar ways and searching for new identities beyond notetaking as the core scribing capability commoditizes. The article frames the category as at an inflection point where differentiation has shifted from transcription quality to workflow orchestration, clinical decision support, and revenue cycle integration. The piece signals that the ambient AI market is entering a post-scribing phase where vendors must redefine their value proposition or risk being subsumed by EHR-native alternatives.",
       "src": "Endpoints News",
       "url": "https://endpoints.news/ai-scribes-lost-their-edge-now-theyre-trying-on-new-identities/",
@@ -1750,7 +1759,11 @@
     {
       "name": "Endpoints News - AI scribes lost their edge, trying on new identities (Dec 10, 2026)",
       "url": "https://endpoints.news/ai-scribes-lost-their-edge-now-theyre-trying-on-new-identities/"
+    },
+    {
+      "name": "Wisevoter - Geisinger sued over Abridge AI recordings (Dec 10, 2026)",
+      "url": "https://wisevoter.com/world/us/pa/harrisburg/2026/12/10/geisinger-sued-abridge-ai-patient-recordings"
     }
   ],
-  "updated": "2026-12-11"
+  "updated": "2026-12-13"
 }
