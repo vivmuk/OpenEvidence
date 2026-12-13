@@ -339,7 +339,7 @@ var signalsData = [
   "date": "2026-12-10",
   "cat": "Partnership",
   "title": "OpenEvidence and Gastro Health Partner to Improve Digestive and Liver Care Nationwide",
-  "desc": "OpenEvidence and Gastro Health, one of the nation's largest gastroenterology practices, announced a partnership bringing OpenEvidence's enterprise deployment and EHR integration to all of Gastro Health's providers across 150 locations nationwide (approximately 650 clinicians). Gastro Health provider",
+  "desc": "OpenEvidence and Gastro Health, one of the nation's largest gastroenterology practices, announced a partnership bringing OpenEvidence enterprise deployment and EHR integration to all Gastro Health providers across 150 locations nationwide (~650 clinicians).",
   "src": "OpenEvidence",
   "url": "https://www.openevidence.com/announcements/openevidence-and-gastro-health-partner-to-improve-digestive-and-liver-care-nationwide",
   "score": 81,
