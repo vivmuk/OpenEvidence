@@ -88,5 +88,6 @@ var abridgeSourcesData = [
   {name:"HIT Consultant - Abridge Launches Desktop Experience (Dec 8, 2026)",url:"https://hitconsultant.net/2026/12/08/abridge-launches-desktop-experience-dictation-abridge-assistant-clinical-workflows/"},
   {name:"Abridge - November 2026 Release blog post (Nov 24, 2026)",url:"https://www.abridge.com/blog/now-in-practice-november-2026"},
   {name:"Endpoints News - AI scribes lost their edge, trying on new identities (Dec 10, 2026)",url:"https://endpoints.news/ai-scribes-lost-their-edge-now-theyre-trying-on-new-identities/"},
-  {name:"Wisevoter - Geisinger sued over Abridge AI recordings (Dec 10, 2026)",url:"https://wisevoter.com/world/us/pa/harrisburg/2026/12/10/geisinger-sued-abridge-ai-patient-recordings"}
+  {name:"Wisevoter - Geisinger sued over Abridge AI recordings (Dec 10, 2026)",url:"https://wisevoter.com/world/us/pa/harrisburg/2026/12/10/geisinger-sued-abridge-ai-patient-recordings"},
+  {name:"Doximity - Best Ambient AI Scribes in 2026 comparison (Dec 10, 2026)",url:"https://blog.doximity.com/articles/the-best-ambient-ai-scribes-in-2026"}
 ];

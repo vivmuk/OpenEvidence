@@ -9924,5 +9924,58 @@
     "relevance": "high",
     "doi": "10.1093/jncics/pkag140",
     "status": "new"
+  },
+  {
+    "id": "pubmed/43182741",
+    "source": "PubMed",
+    "title": "Guideline Adherence of AI-Generated Responses in Central Venous Catheter Care: ChatGPT Plus 5.2 vs Gemini 1.5 Flash",
+    "authors": [],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43182741/",
+    "published": "2026-12-14",
+    "journal": "Nursing in Critical Care",
+    "tags": [
+      "LLM benchmark",
+      "clinical guideline adherence",
+      "ChatGPT",
+      "Gemini",
+      "nursing",
+      "CVC care"
+    ],
+    "key_findings": "20 CVC care scenarios, 6 domains (entry site, port disinfection, infusion sets, monitoring, flushing, hand hygiene). ChatGPT 75% vs Gemini 80% fully adherent. Both had non-adherent responses requiring guideline verification.",
+    "tools_evaluated": [
+      "ChatGPT Plus 5.2",
+      "Gemini 1.5 Flash"
+    ],
+    "scale": "20 scenarios, 6 domains, 2 nurse researchers",
+    "relevance": "high",
+    "doi": "10.1111/nicc.70812",
+    "status": "new"
+  },
+  {
+    "id": "pubmed/43181827",
+    "source": "PubMed",
+    "title": "Evaluating Medical LLMs for Clinical Decision Support: Real-World Performance Across Specialties and Complexity Levels",
+    "authors": [],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181827/",
+    "published": "2026-12-14",
+    "journal": "BMC Medical Informatics and Decision Making",
+    "tags": [
+      "LLM evaluation",
+      "clinical decision support",
+      "OpenEvidence",
+      "MedGemma",
+      "MediSearch",
+      "real-world performance"
+    ],
+    "key_findings": "45 real patient cases across 3 specialties and 3 complexity levels. MedGemma 7.8\u00b11.2 > OpenEvidence 7.1\u00b11.4 > MediSearch 6.4\u00b11.6. Performance degrades significantly with complexity (simple 8.2\u2192complex 6.1, P<0.001). Safety: hallucinations, missed contraindications, dosing errors across all models. MedGemma 3.2% high-risk vs MediSearch 12.4%.",
+    "tools_evaluated": [
+      "MediSearch",
+      "MedGemma",
+      "OpenEvidence"
+    ],
+    "scale": "45 cases, 3 specialties, 3 complexity levels, 3 board-certified physicians",
+    "relevance": "high",
+    "doi": "10.1186/s12911-026-03807-4",
+    "status": "new"
   }
 ]

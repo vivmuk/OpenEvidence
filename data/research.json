@@ -25561,5 +25561,71 @@
     "scale": null,
     "status": "new",
     "doi": "10.7759/cureus.121046"
+  },
+  {
+    "id": "pubmed/43182741",
+    "pmid": "43182741",
+    "source": "PubMed",
+    "type": "journal_article",
+    "title": "Guideline Adherence of Artificial Intelligence-Generated Responses in Central Venous Catheter Care: A Descriptive Comparative Study of ChatGPT Plus 5.2 and Gemini 1.5 Flash.",
+    "authors": [],
+    "abstract": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43182741/",
+    "pdf_url": "",
+    "published": "2026-12-14",
+    "updated": "2026-01-01",
+    "journal": "Nursing in Critical Care",
+    "tags": [
+      "LLM benchmark",
+      "clinical guideline adherence",
+      "ChatGPT",
+      "Gemini",
+      "nursing",
+      "CVC care",
+      "patient safety"
+    ],
+    "relevance": "high",
+    "key_findings": "Compared ChatGPT Plus-5.2 and Gemini 1.5 Flash on 20 CVC care scenarios across 6 domains. ChatGPT 75% fully adherent, Gemini 80% fully adherent to CDC/SHEA/IDSA/INS guidelines. Both had partially adherent and non-adherent responses, requiring verification against guidelines.",
+    "tools_evaluated": [
+      "ChatGPT Plus 5.2",
+      "Gemini 1.5 Flash"
+    ],
+    "scale": "20 clinical scenarios, 6 domains, 2 nurse researchers",
+    "status": "new",
+    "doi": "10.1111/nicc.70812"
+  },
+  {
+    "id": "pubmed/43181827",
+    "pmid": "43181827",
+    "source": "PubMed",
+    "type": "journal_article",
+    "title": "Evaluating medical Large Language Models (LLMs) for clinical decision support: real-world performance across specialties and complexity levels.",
+    "authors": [],
+    "abstract": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181827/",
+    "pdf_url": "",
+    "published": "2026-12-14",
+    "updated": "2026-09-23",
+    "journal": "BMC Medical Informatics and Decision Making",
+    "tags": [
+      "LLM evaluation",
+      "clinical decision support",
+      "OpenEvidence",
+      "MedGemma",
+      "MediSearch",
+      "real-world",
+      "specialties",
+      "complexity"
+    ],
+    "relevance": "high",
+    "key_findings": "Prospective cross-sectional evaluation of 3 medical LLMs (MediSearch, MedGemma, OpenEvidence) across 45 real patient cases (internal medicine, surgery, pediatrics) and 3 complexity levels. MedGemma 7.8\u00b11.2 outperformed OpenEvidence 7.1\u00b11.4 and MediSearch 6.4\u00b11.6. All models showed significant performance degradation with complexity (simple 8.2 to complex 6.1, P<0.001). Safety concerns: hallucinations, missed contraindications, dosing errors across all models. MedGemma 3.2% high-risk vs MediSearch 12.4%.",
+    "tools_evaluated": [
+      "MediSearch",
+      "MedGemma",
+      "OpenEvidence"
+    ],
+    "scale": "45 cases, 3 specialties, 3 physicians, 3 complexity levels",
+    "status": "new",
+    "doi": "10.1186/s12911-026-03807-4"
   }
 ]
