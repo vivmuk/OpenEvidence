@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -83,6 +83,15 @@
       "desc": "Crowell & Moring analysis finds that traditional informed consent forms and biobank permissions, many drafted before AI/ML tools were common, do not expressly authorize uses of patient data, biospecimens, and genomic material in AI-driven research and development. The Common Rule's broad-consent framework does not provide a categorical safe harbor for commercial AI/ML model training. Whether existing broad consent covers a proposed AI/ML use turns on an IRB scope determination and applicable state laws. Directly relevant to personal health agents that ingest consumer health data for model improvement, especially after OpenAI resumed training on health chat conversations.",
       "src": "Crowell & Moring LLP",
       "url": "https://www.crowell.com/en/insights/client-alerts/artificial-intelligence-in-life-sciences-informed-consent-in-the-age-of-ai",
+      "new": true
+    },
+    {
+      "date": "2026-12-03",
+      "cat": "Regulatory",
+      "title": "Masters of Privacy Publishes Practical Compliance Guide for Health, Wellness and Companion Apps Across US States",
+      "desc": "Masters of Privacy published a detailed compliance guide for health, wellness, and companion chatbot apps in the United States, covering 14 key state-specific compliance questions. Washington's MHMDA definition of consent explicitly excludes 'acceptance of a general or broad terms of use agreement'; both Washington and Nevada require separate consent to share health data versus collect it, and a signed authorization (not a tick box) to sell it. The guide covers consent screens, in-app disclosures, and Apple App Privacy details across Washington, Nevada, Connecticut and other states. Adds practical implementation detail to the state privacy landscape mapped by Moraph on Nov 14, covering the gap between knowing which laws apply and knowing how to build compliant consent flows.",
+      "src": "Masters of Privacy",
+      "url": "https://www.mastersofprivacy.com/p/health-wellness-apps-companion-chatbots-2027",
       "new": true
     },
     {
@@ -2643,6 +2652,15 @@
       "finding": "In a blinded evaluation using 128 Q&A from de-identified hospital discharge summaries across 8 AI configurations (GPT-4o and QWen), consumers preferred AI-generated answers over clinician-written answers (avg rank 3.38 vs 4.13, p=5.577e-16). Overall safety risk rates were similar (3.6% vs 6.3%), but AI responses had more moderate/high severity risks. ROUGE and BERTScore did not correlate with consumer preference.",
       "caveat": "Consumer preference does not equal clinical safety; AI answers carried higher severity risks despite lower overall risk rate and higher patient preference.",
       "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001870"
+    },
+    {
+      "title": "Ensuring Compliance of Health, Wellness, and Companion Apps in the United States",
+      "type": "Regulatory analysis · compliance guide",
+      "date": "Dec 3, 2026",
+      "venue": "Masters of Privacy",
+      "finding": "A detailed compliance guide for health, wellness, and companion chatbot apps in the United States, covering 14 key state-specific compliance questions. Washington's MHMDA definition of consent explicitly excludes 'acceptance of a general or broad terms of use agreement'. Both Washington and Nevada require separate consent to share health data versus collect it, and a signed authorization (not a tick box) to sell it. Connecticut requires consent for sensitive data processing. The guide covers practical implementation: consent screens, in-app disclosures, Apple App Privacy details, and data sale versus sharing distinctions.",
+      "caveat": "Industry analysis by a privacy advocacy publication; not legal advice. The guide acknowledges it was AI-assisted (Claude Code on Fable 5.1) and manually reviewed. State laws are evolving rapidly and the guide reflects a point-in-time snapshot.",
+      "url": "https://www.mastersofprivacy.com/p/health-wellness-apps-companion-chatbots-2027"
     }
   ],
   "sources": [
@@ -3357,6 +3375,10 @@
     {
       "name": "PLOS Digital Health - Safety evaluation of personalised AI conversational agent post-discharge (Dec 3, 2026)",
       "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001870"
+    },
+    {
+      "name": "Masters of Privacy - Ensuring compliance of health, wellness, and companion apps (Dec 3, 2026)",
+      "url": "https://www.mastersofprivacy.com/p/health-wellness-apps-companion-chatbots-2027"
     }
   ],
   "freeTierDefaults": [

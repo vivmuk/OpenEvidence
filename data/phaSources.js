@@ -178,4 +178,5 @@ var phaSourcesData = [
 
   {name:"Fitt Insider / CARE - Hallee health and wellness superintelligence reveal (Dec 8, 2026)", url:"https://insider.fitt.co/press-release/care-reveals-hallee-a-health-and-wellness-superintelligence-at-private-event-in-austin/"},
   {name:"PLOS Digital Health - Safety evaluation of personalised AI conversational agent post-discharge (Dec 3, 2026)", url:"https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001870"},
+  {name:"Masters of Privacy - Ensuring compliance of health, wellness, and companion apps (Dec 3, 2026)", url:"https://www.mastersofprivacy.com/p/health-wellness-apps-companion-chatbots-2027"},
 ];
