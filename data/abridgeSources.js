@@ -89,5 +89,10 @@ var abridgeSourcesData = [
   {name:"Abridge - November 2026 Release blog post (Nov 24, 2026)",url:"https://www.abridge.com/blog/now-in-practice-november-2026"},
   {name:"Endpoints News - AI scribes lost their edge, trying on new identities (Dec 10, 2026)",url:"https://endpoints.news/ai-scribes-lost-their-edge-now-theyre-trying-on-new-identities/"},
   {name:"Wisevoter - Geisinger sued over Abridge AI recordings (Dec 10, 2026)",url:"https://wisevoter.com/world/us/pa/harrisburg/2026/12/10/geisinger-sued-abridge-ai-patient-recordings"},
-  {name:"Doximity - Best Ambient AI Scribes in 2026 comparison (Dec 10, 2026)",url:"https://blog.doximity.com/articles/the-best-ambient-ai-scribes-in-2026"}
+  {name:"Doximity - Best Ambient AI Scribes in 2026 comparison (Dec 10, 2026)",url:"https://blog.doximity.com/articles/the-best-ambient-ai-scribes-in-2026"},
+  {name:"Weber Gallagher - AI scribes documentation errors and malpractice risks (Dec 3, 2026)",url:"https://www.wglaw.com/news/ai-in-the-exam-room-ai-scribes-documentation-errors-and-medical-malpractice-risks/"},
+  {name:"The HealthTech Signal - Local Pathways and the clinician's first question (Nov 13, 2026)",url:"https://thehealthtechsignal.com/article/abridge-local-pathways-clinician-first-question"},
+  {name:"CASRAI - Abridge AI competitors technical comparison (Nov 10, 2026)",url:"https://casrai.org/guides/abridge-competitors"},
+  {name:"iatrox - Abridge VA and UT enterprise deals analysis (Oct 15, 2026)",url:"https://www.iatrox.com/blog/abridge-va-university-texas-enterprise-deals-clinical-ai-adoption"},
+  {name:"Abridge - Desktop press release (Dec 7, 2026)",url:"https://www.abridge.com/press-release/abridge-dictation-assistant-desktop"}
 ];

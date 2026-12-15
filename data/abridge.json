@@ -746,6 +746,15 @@
       "new": true
     },
     {
+      "date": "2026-12-03",
+      "cat": "Company",
+      "title": "Weber Gallagher: AI Scribes, Documentation Errors, and Medical Malpractice Risks",
+      "desc": "Law firm Weber Gallagher published a legal analysis examining malpractice risks from AI scribe documentation errors, citing the Allegheny Health Network class action over Abridge recordings. The piece argues that inaccurate AI-generated documentation could create physician liability distinct from privacy claims, and that health systems must verify note accuracy before signature. The analysis extends legal risk beyond wiretapping and consent into clinical negligence.",
+      "src": "Weber Gallagher",
+      "url": "https://www.wglaw.com/news/ai-in-the-exam-room-ai-scribes-documentation-errors-and-medical-malpractice-risks/",
+      "new": true
+    },
+    {
       "date": "2026-12-02",
       "cat": "Partnership",
       "title": "MemorialCare Deploys Visit Dx to Align Diagnoses Between Note and EHR",
@@ -884,6 +893,15 @@
       "new": false
     },
     {
+      "date": "2026-11-13",
+      "cat": "Product",
+      "title": "The HealthTech Signal: Local Pathways and the Fight for the Clinician's First Question",
+      "desc": "The HealthTech Signal published an in-depth analysis of Abridge's Local Pathways launch, framing it as a shift in what ambient AI companies compete over: not only who writes the note, but who answers the clinician's first question and whose rules that answer follows. The piece examines how the knowledge layer of clinical AI is becoming a contested space, with Abridge's institution-specific guidance positioning as a governance asset for health systems.",
+      "src": "The HealthTech Signal",
+      "url": "https://thehealthtechsignal.com/article/abridge-local-pathways-clinician-first-question",
+      "new": true
+    },
+    {
       "date": "2026-11-12",
       "cat": "Product",
       "title": "Abridge Assistant Adds Local Pathways: Institution-Specific Care Guidance at the Point of Care",
@@ -945,6 +963,15 @@
       "src": "Machine.net",
       "url": "https://machine.net/news/abridge-heidi-ai-medical-scribe-layoffs-epic-ai-charting-squeeze/",
       "new": false
+    },
+    {
+      "date": "2026-11-10",
+      "cat": "Competitor",
+      "title": "CASRAI: Technical Comparison of Abridge AI Competitors Across EHR Sync and HIPAA",
+      "desc": "CASRAI Editorial Board published a technical comparison of Abridge against Microsoft DAX Copilot, Ambience Healthcare, DeepScribe, Suki, Nabla, and Commure across four dimensions: bidirectional EHR integration depth, CDI automation, audio-to-text evidence linkage, and HIPAA compliance. The guide provides the most detailed technical feature matrix of the ambient AI category to date.",
+      "src": "CASRAI",
+      "url": "https://casrai.org/guides/abridge-competitors",
+      "new": true
     },
     {
       "date": "2026-11-09",
@@ -1078,6 +1105,15 @@
       "src": "Healthcare Dive / TechTimes",
       "url": "https://www.healthcaredive.com/news/suki-raises-90m-in-series-e-round-to-create-ai-agents/832862/",
       "new": false
+    },
+    {
+      "date": "2026-10-15",
+      "cat": "Company",
+      "title": "iatrox: What Abridge's VA and UT Enterprise Deals Actually Tell Us About Clinical AI Adoption",
+      "desc": "Dr. Kola Tytler on iatrox published an independent analysis of Abridge's VA and University of Texas enterprise agreements, arguing that enterprise agreements remove procurement obstacles but do not guarantee consistent clinician use or patient benefit. The piece distinguishes between purchasing access and operationalizing AI, noting that the VA's 75 medical centers had Abridge available but usage varied by facility.",
+      "src": "iatrox",
+      "url": "https://www.iatrox.com/blog/abridge-va-university-texas-enterprise-deals-clinical-ai-adoption",
+      "new": true
     },
     {
       "date": "2026-09-29",
@@ -1776,7 +1812,27 @@
     {
       "name": "Doximity - Best Ambient AI Scribes in 2026 comparison (Dec 10, 2026)",
       "url": "https://blog.doximity.com/articles/the-best-ambient-ai-scribes-in-2026"
+    },
+    {
+      "name": "Weber Gallagher - AI scribes documentation errors and malpractice risks (Dec 3, 2026)",
+      "url": "https://www.wglaw.com/news/ai-in-the-exam-room-ai-scribes-documentation-errors-and-medical-malpractice-risks/"
+    },
+    {
+      "name": "The HealthTech Signal - Local Pathways and the clinician's first question (Nov 13, 2026)",
+      "url": "https://thehealthtechsignal.com/article/abridge-local-pathways-clinician-first-question"
+    },
+    {
+      "name": "CASRAI - Abridge AI competitors technical comparison (Nov 10, 2026)",
+      "url": "https://casrai.org/guides/abridge-competitors"
+    },
+    {
+      "name": "iatrox - Abridge VA and UT enterprise deals analysis (Oct 15, 2026)",
+      "url": "https://www.iatrox.com/blog/abridge-va-university-texas-enterprise-deals-clinical-ai-adoption"
+    },
+    {
+      "name": "Abridge - Desktop press release (Dec 7, 2026)",
+      "url": "https://www.abridge.com/press-release/abridge-dictation-assistant-desktop"
     }
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
 }
