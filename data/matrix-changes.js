@@ -6,11 +6,13 @@ var matrixChangesData = {
  "baselineWeek": "2026-W50",
  "baselineDate": "2026-12-13",
  "statusChangeCount": 0,
- "newPlatformCount": 1,
+ "newPlatformCount": 3,
  "newPlatforms": [
-  "Medinous MedJini"
+  "Medinous MedJini",
+  "Aurora Health Systems",
+  "Medscape (WebMD)"
  ],
- "changeCount": 9,
+ "changeCount": 27,
  "changes": [
   {
    "platform": "Medinous MedJini",
@@ -73,6 +75,132 @@ var matrixChangesData = {
    "region": "mea",
    "from": null,
    "to": "yes",
+   "kind": "added"
+  },
+  {
+   "platform": "Aurora Health Systems",
+   "region": "us",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Aurora Health Systems",
+   "region": "eu",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Aurora Health Systems",
+   "region": "uk",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Aurora Health Systems",
+   "region": "cn",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Aurora Health Systems",
+   "region": "in",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Aurora Health Systems",
+   "region": "jp",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Aurora Health Systems",
+   "region": "sea",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Aurora Health Systems",
+   "region": "latam",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Aurora Health Systems",
+   "region": "mea",
+   "from": null,
+   "to": "yes",
+   "kind": "added"
+  },
+  {
+   "platform": "Medscape (WebMD)",
+   "region": "us",
+   "from": null,
+   "to": "yes",
+   "kind": "added"
+  },
+  {
+   "platform": "Medscape (WebMD)",
+   "region": "eu",
+   "from": null,
+   "to": "partial",
+   "kind": "added"
+  },
+  {
+   "platform": "Medscape (WebMD)",
+   "region": "uk",
+   "from": null,
+   "to": "yes",
+   "kind": "added"
+  },
+  {
+   "platform": "Medscape (WebMD)",
+   "region": "cn",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Medscape (WebMD)",
+   "region": "in",
+   "from": null,
+   "to": "partial",
+   "kind": "added"
+  },
+  {
+   "platform": "Medscape (WebMD)",
+   "region": "jp",
+   "from": null,
+   "to": "partial",
+   "kind": "added"
+  },
+  {
+   "platform": "Medscape (WebMD)",
+   "region": "sea",
+   "from": null,
+   "to": "partial",
+   "kind": "added"
+  },
+  {
+   "platform": "Medscape (WebMD)",
+   "region": "latam",
+   "from": null,
+   "to": "partial",
+   "kind": "added"
+  },
+  {
+   "platform": "Medscape (WebMD)",
+   "region": "mea",
+   "from": null,
+   "to": "partial",
    "kind": "added"
   }
  ]

@@ -201,9 +201,9 @@ var modelStackData = [
    {
     "title": "ChatGPT for Clinicians (product page)",
     "url": "https://chatgpt.com/plans/clinicians/",
-    "date": "no visible date on page; retrieved 2026-11-07",
+    "date": "no visible date on page; retrieved 2026-12-15",
     "kind": "vendor",
-    "quote": "Higher limits on GPT-6 - our most capable model for healthcare - help with complex questions, research, and documentation more reliably."
+    "quote": "Higher limits on GPT-6.2 - our most capable model for healthcare - help with complex questions, research, and documentation more reliably."
    },
    {
     "title": "Making ChatGPT better for clinicians | OpenAI",
@@ -222,9 +222,9 @@ var modelStackData = [
    {
     "title": "GPT-6 and other models in ChatGPT | OpenAI Help Center",
     "url": "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt",
-    "date": "updated ~2026-10-30 (page says 'Updated: 8 days ago')",
+    "date": "updated ~2026-11-24 (page says 'Updated: 3 weeks ago')",
     "kind": "vendor",
-    "quote": "When GPT‑6 is selected, GPT‑6 Sol powers Instant, Medium, High, and Extra High; Pro uses GPT‑6 Pro, powered by GPT‑6 Astra."
+    "quote": "When GPT‑6.2 is selected, GPT‑6.2 Sol powers Instant, Medium, High, and Extra High; Pro uses GPT‑6.2 Pro, powered by GPT‑6.2 Astra."
    },
    {
     "title": "Karan Singhal (Health and Human Flourishing @ OpenAI): verified U.S. clinicians can get free GPT-6 Astra (Pro) via ChatGPT for Clinicians",
@@ -1028,11 +1028,11 @@ var modelStackData = [
   "vendor": "Microsoft",
   "category": "Ambient documentation + clinical assistant",
   "model": null,
-  "modelFamily": "Microsoft in-house fine-tuned clinical model (Dragon core medical model) on Azure; Azure OpenAI Service for content filtering and Healthcare Agent Service; MAI-Transcribe-1.5 for multilingual ASR",
+  "modelFamily": "Microsoft in-house fine-tuned clinical model (Dragon core medical model) on Azure; Azure OpenAI Service for content filtering and Healthcare Agent Service; MAI Transcribe / MAI-Transcribe-1.5 for multilingual ASR (rolled out worldwide Dec 2026)",
   "confidence": "undisclosed",
-  "asOf": "2026-10-13",
+  "asOf": "2026-12-14",
   "userSelectable": false,
-  "notes": "Microsoft never names the generative model that writes Dragon Copilot's notes; the transparency note (updated 2026-10-13) and privacy whitepaper speak only of 'large language models and generative AI technology specific to Microsoft for Healthcare' and 'AI/ML models trained solely on anonymized data'. What is verifiable: Dragon Copilot (launched 2025-03-03) merges Dragon Medical One dictation/ASR with DAX Copilot ambient listening plus fine-tuned generative AI with healthcare-adapted safeguards; the note generator is a 'trusted core medical model, fine-tuned on millions of real-world patient encounters' and then specialty-adapted (clinician's primary specialty selects which note model runs). An Azure engineering post describes a 'signals loop': they fine-tune on a clinical-data repository and re-evaluate whenever new foundation models ship, with current models ~50% better than the base foundation model - i.e. the base is a moving target that Microsoft has not named. ASR is now Microsoft in-house: MAI-Transcribe-1.5 replaced the prior transcription model in Dragon Copilot's multilingual workflow across 58 languages (July 2026). Content filtering uses Azure OpenAI Service classifiers, and the Information Assist extension is powered by Microsoft Azure Healthcare Agent Service doing RAG over admin-enabled vetted sources (FDA, CDC, MedlinePlus, MSD Manuals, DailyMed, plus customer sources) with a Clinical Safeguards engine and inline reference numbers. Lineage: the older Nuance DAX Express was explicitly built on OpenAI GPT-4 hosted in Azure OpenAI. Clinicians do not pick a model; they pick their specialty, their templates, their Information Assist sources, and partner-built Marketplace apps/agents.",
+  "notes": "Microsoft never names the generative model that writes Dragon Copilot's notes; the transparency note (updated 2026-10-13) and privacy whitepaper speak only of 'large language models and generative AI technology specific to Microsoft for Healthcare' and 'AI/ML models trained solely on anonymized data'. What is verifiable: Dragon Copilot (launched 2025-03-03) merges Dragon Medical One dictation/ASR with DAX Copilot ambient listening plus fine-tuned generative AI with healthcare-adapted safeguards; the note generator is a 'trusted core medical model, fine-tuned on millions of real-world patient encounters' and then specialty-adapted (clinician's primary specialty selects which note model runs). An Azure engineering post describes a 'signals loop': they fine-tune on a clinical-data repository and re-evaluate whenever new foundation models ship, with current models ~50% better than the base foundation model - i.e. the base is a moving target that Microsoft has not named. ASR is now Microsoft in-house: MAI-Transcribe-1.5 replaced the prior transcription model in Dragon Copilot's multilingual workflow across 58 languages (July 2026). Content filtering uses Azure OpenAI Service classifiers, and the Information Assist extension is powered by Microsoft Azure Healthcare Agent Service doing RAG over admin-enabled vetted sources (FDA, CDC, MedlinePlus, MSD Manuals, DailyMed, plus customer sources) with a Clinical Safeguards engine and inline reference numbers. Lineage: the older Nuance DAX Express was explicitly built on OpenAI GPT-4 hosted in Azure OpenAI. Clinicians do not pick a model; they pick their specialty, their templates, their Information Assist sources, and partner-built Marketplace apps/agents. On 2026-12-14 Microsoft said its in-house MAI Transcribe model now powers Dragon Copilot speech across the product worldwide and that the assistant handles about 10 million clinical conversations a month; Dragon Copilot 6.1 shipped the same month. That is the vendor's own claim (Microsoft AI blog); the generative note model remains unnamed.",
   "conflict": "Older coverage (2023-2025) states the generative layer is GPT-4/GPT-4o on Azure OpenAI; current Microsoft documentation names no model and describes an in-house fine-tuned core medical model plus MAI models for speech. The in-house description is the current one, so no GPT claim is recorded for 2026.",
   "stack": [
    {
@@ -1057,10 +1057,17 @@ var modelStackData = [
    },
    {
     "l": "Version",
-    "v": "Dragon Copilot 6.0 (Nov 2026)"
+    "v": "Dragon Copilot 6.1 (Dec 2026)"
    }
   ],
   "citations": [
+   {
+    "title": "MAI Transcribe in Dragon Copilot: Powering 10 million clinical conversations a month | Microsoft AI",
+    "url": "https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/",
+    "date": "2026-12-14",
+    "kind": "vendor",
+    "quote": "MAI Transcribe in Dragon Copilot: Powering 10 million clinical conversations a month."
+   },
    {
     "title": "Transparency white paper | Microsoft Learn (Dragon Copilot)",
     "url": "https://learn.microsoft.com/en-us/industry/healthcare/dragon-copilot/whitepapers/transparency",
@@ -1439,17 +1446,17 @@ var modelStackData = [
   "tool": "MedGemma",
   "vendor": "Google",
   "category": "Open-weight medical foundation models (developer line)",
-  "model": "MedGemma 1.5 4B (multimodal, instruction-tuned)",
+  "model": "MedGemma 2 (Dec 2026); previous latest MedGemma 1.5 4B (Jan 2026)",
   "modelFamily": "MedGemma (Gemma 3 backbone + SigLIP medical vision encoder); family also includes MedGemma 1 4B multimodal, 27B text-only, 27B multimodal",
   "confidence": "disclosed",
-  "asOf": "2026-09-23",
+  "asOf": "2026-12-03",
   "userSelectable": false,
-  "notes": "The latest MedGemma is MedGemma 1.5 4B, released 2026-01-13 as the only 1.5 variant (4B multimodal instruction-tuned, google/medgemma-1.5-4b-it). It is built on Gemma 3 (decoder-only transformer) with a SigLIP image encoder pre-trained on de-identified medical images, and adds CT/MRI volume interpretation, whole-slide histopathology, longitudinal chest X-ray comparison, bounding-box anatomical localization, lab-report extraction and text-EHR understanding over MedGemma 1 4B. Weights are open (Hugging Face + Vertex AI Model Garden) under the Health AI Developer Foundations licence, run on a single GPU via transformers/vLLM or a custom serving container, and are explicitly positioned as 'starting points for developers to evaluate and adapt' - so MedGemma is a developer foundation, not a shipped Google clinical product. Google's own health AI runs on Gemini (Personal Health LLM is 'a version of the Gemini model fine-tuned for health'; AMIE is a research system), while MedGemma/TxGemma are the open-weight developer line. Model choice is the developer's: pick 4B vs 27B, multimodal vs text-only, pre-trained vs instruction-tuned, then fine-tune; Google requires validation for any use case.",
-  "conflict": "Documentation lags the release: the HAI-DEF MedGemma landing page lists MedGemma 1.5 as 4B multimodal only, while the Hugging Face collection and GitHub README still describe only the MedGemma 1 lineup - the 27B variants were never refreshed to 1.5. There is no MedGemma 2, and the wider Gemma family has moved on (Gemma 4) without a medical refresh, so MedGemma remains a Gemma 3 derivative.",
+  "notes": "MedGemma 2, announced 2026-12-03, is now the latest release in the line; Google describes it as its most capable open model for health AI developers (detailed specs were not yet published on the Health AI Developer Foundations model pages consulted at sweep time). Before it, the latest was MedGemma 1.5 4B, released 2026-01-13 as the only 1.5 variant (4B multimodal instruction-tuned, google/medgemma-1.5-4b-it). It is built on Gemma 3 (decoder-only transformer) with a SigLIP image encoder pre-trained on de-identified medical images, and adds CT/MRI volume interpretation, whole-slide histopathology, longitudinal chest X-ray comparison, bounding-box anatomical localization, lab-report extraction and text-EHR understanding over MedGemma 1 4B. Weights are open (Hugging Face + Vertex AI Model Garden) under the Health AI Developer Foundations licence, run on a single GPU via transformers/vLLM or a custom serving container, and are explicitly positioned as 'starting points for developers to evaluate and adapt' - so MedGemma is a developer foundation, not a shipped Google clinical product. Google's own health AI runs on Gemini (Personal Health LLM is 'a version of the Gemini model fine-tuned for health'; AMIE is a research system), while MedGemma/TxGemma are the open-weight developer line. Model choice is the developer's: pick 4B vs 27B, multimodal vs text-only, pre-trained vs instruction-tuned, then fine-tune; Google requires validation for any use case.",
+  "conflict": "Documentation lags the release: the HAI-DEF MedGemma landing page lists MedGemma 1.5 as 4B multimodal only, while the Hugging Face collection and GitHub README still describe only the MedGemma 1 lineup - the 27B variants were never refreshed to 1.5. A claim carried in the previous revision of this entry - that 'there is no MedGemma 2' - is no longer valid: Google announced MedGemma 2 on 2026-12-03. What has not changed is that Google's own health products run on Gemini (Personal Health LLM is a health-tuned Gemini; AMIE is a research system) while MedGemma remains the open developer line.",
   "stack": [
    {
     "l": "Latest release",
-    "v": "MedGemma 1.5 4B multimodal instruction-tuned (Jan 2026)"
+    "v": "MedGemma 2 (announced 2026-12-03); previously MedGemma 1.5 4B (Jan 2026)"
    },
    {
     "l": "Backbone",
@@ -1473,6 +1480,13 @@ var modelStackData = [
    }
   ],
   "citations": [
+   {
+    "title": "Introducing MedGemma 2: our most capable open model for health AI developers | Google",
+    "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+    "date": "2026-12-03",
+    "kind": "vendor",
+    "quote": "Introducing MedGemma 2: our most capable open model for health AI developers."
+   },
    {
     "title": "Gemma releases (release log)",
     "url": "https://ai.google.dev/gemma/docs/releases",

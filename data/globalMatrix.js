@@ -160,4 +160,6 @@ var globalMatrixData = [
 {platform:"Sanome MEMORI",us:"no",eu:"no",uk:"yes",cn:"no",in:"no",jp:"no",sea:"no",latam:"no",mea:"no"},
 {platform:"Diadia Health",us:"yes",eu:"no",uk:"no",cn:"no",in:"no",jp:"no",sea:"no",latam:"no",mea:"no"},
 {platform:"Ellipsis Health",us:"yes",eu:"no",uk:"no",cn:"no",in:"no",jp:"no",sea:"no",latam:"no",mea:"no"},
+{platform:"Aurora Health Systems",us:"no",eu:"no",uk:"no",cn:"no",in:"no",jp:"no",sea:"no",latam:"no",mea:"yes"},
+{platform:"Medscape (WebMD)",us:"yes",eu:"partial",uk:"yes",cn:"no",in:"partial",jp:"partial",sea:"partial",latam:"partial",mea:"partial"},
 ];;

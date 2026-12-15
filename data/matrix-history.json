@@ -11161,6 +11161,28 @@
      "sea": "no",
      "latam": "no",
      "mea": "no"
+    },
+    "Aurora Health Systems": {
+     "us": "no",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "yes"
+    },
+    "Medscape (WebMD)": {
+     "us": "yes",
+     "eu": "partial",
+     "uk": "yes",
+     "cn": "no",
+     "in": "partial",
+     "jp": "partial",
+     "sea": "partial",
+     "latam": "partial",
+     "mea": "partial"
     }
    }
   }

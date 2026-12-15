@@ -1428,5 +1428,39 @@ var competitorsLongData = [
   "investors": "",
   "comparison": "",
   "url": ""
+ },
+ {
+  "company": "Medscape (WebMD)",
+  "founded": "2025",
+  "hq": "New York, US",
+  "type": "Private (WebMD)",
+  "focus": "Clinician reference plus AI assistant (Medscape AI",
+  "keyProduct": "Gray Areas)",
+  "launchDate": "Medscape AI",
+  "revenue": "2025-11-18",
+  "valuation": "N/A",
+  "physicians": "N/A",
+  "healthSystems": "N/A",
+  "funding": "N/A",
+  "investors": "N/A",
+  "comparison": "WebMD/Internet Brands",
+  "url": "Incumbent clinician platform retrofitting its own AI assistant onto a large existing audience - competes for the same clinical question"
+ },
+ {
+  "company": "Aurora Health Systems",
+  "founded": "2026",
+  "hq": "Nairobi, Kenya",
+  "type": "Private",
+  "focus": "AI cardiac monitoring for primary-care clinics",
+  "keyProduct": "Aurora cardiac monitoring",
+  "launchDate": "2026-11-30",
+  "revenue": "N/A",
+  "valuation": "N/A",
+  "physicians": "N/A",
+  "healthSystems": "200+",
+  "funding": "N/A",
+  "investors": "Undisclosed",
+  "comparison": "New entrant from East Africa - narrow-workflow AI cardiac monitoring across 200+ clinics vs OpenEvidence's broad medical search.",
+  "url": "https://techcabal.com/2026/11/30/aurora-health-systems-ai-cardiac-monitoring-kenya/"
  }
 ];
