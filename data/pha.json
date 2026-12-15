@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -22,6 +22,24 @@
     "safety": "independent coverage reported safety gaps in a meaningful share of generated summaries"
   },
   "timeline": [
+    {
+      "date": "2026-12-14",
+      "cat": "Product",
+      "title": "Redesigned Apple Health App Is Now Available with iOS 27.3, Bringing AI Insights, Health Age and Siri Health Queries",
+      "desc": "Apple announced the redesigned Health app is now available on iPhone and iPad with iOS 27.3 and iPadOS 27.3. The app uses Apple Intelligence for deeper insights through three tabs: Insights (day-to-day AI summaries of heart, sleep, readiness, fitness, vitals, and cycle tracking plus a For You section with personalized recommendations), Longevity (months-to-years trends including a Health Age metric derived from Apple Heart and Movement Study data on 200,000+ participants), and Browse (individual data categories). Siri AI can now retrieve health insights and log medications and menstrual cycle details via on-device processing and Private Cloud Compute. Health Age is presented as a trend indicator, not a medical diagnosis. Apple Fitness+ adds Gym Strength. Marks the consumer launch of Apple's most significant Health app redesign, previously previewed in Nov 3 and Sep 15 announcements. Vendor claim: product feature, not a medical device.",
+      "src": "Apple Newsroom",
+      "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+      "new": true
+    },
+    {
+      "date": "2026-12-14",
+      "cat": "Research",
+      "title": "ProPHA: Reinforcement Learning Method for Training Health Agents to Proactively Understand Users",
+      "desc": "arXiv preprint introducing ProPHA, a reinforcement learning method for training health agents to proactively gather information and understand users' health context during multi-turn dialogue. Current agents excel at being perceived as empathetic but often fail to proactively collect the information needed to understand users' goals, needs, and concerns. ProPHA trains agents to ask proactive questions that build health context efficiently. Addresses the gap between perceived empathy and actual user understanding in personal health agents, a key challenge for wearable-based coaches and symptom checkers that need longitudinal context. Preprint, not peer-reviewed.",
+      "src": "arXiv",
+      "url": "https://arxiv.org/abs/2612.21495",
+      "new": true
+    },
     {
       "date": "2026-12-08",
       "cat": "Product",
@@ -1940,6 +1958,15 @@
   ],
   "research": [
     {
+      "title": "Training Health Agents for Proactive User Understanding",
+      "type": "arXiv preprint · agent training",
+      "date": "Dec 14, 2026",
+      "venue": "arXiv (cs.CL, cs.LG)",
+      "finding": "Introduces ProPHA, a reinforcement learning method for training health agents to proactively understand users during multi-turn dialogue interactions. Current agents excel at being perceived as empathetic but fail to proactively gather information to understand users' health contexts. ProPHA trains agents to ask proactive questions that build health context efficiently, addressing the gap between perceived empathy and actual user understanding in personal health agents.",
+      "caveat": "Preprint, not peer-reviewed. No clinical validation or real-world deployment results reported.",
+      "url": "https://arxiv.org/abs/2612.21495"
+    },
+    {
       "title": "Longitudinal Simulations for Evaluating AI Health Agents",
       "type": "Industry research · evaluation framework",
       "date": "Dec 7, 2026",
@@ -3379,6 +3406,14 @@
     {
       "name": "Masters of Privacy - Ensuring compliance of health, wellness, and companion apps (Dec 3, 2026)",
       "url": "https://www.mastersofprivacy.com/p/health-wellness-apps-companion-chatbots-2027"
+    },
+    {
+      "name": "Apple Newsroom - The redesigned Apple Health app is now available (Dec 14, 2026)",
+      "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/"
+    },
+    {
+      "name": "arXiv - Training Health Agents for Proactive User Understanding / ProPHA (Dec 14, 2026)",
+      "url": "https://arxiv.org/abs/2612.21495"
     }
   ],
   "freeTierDefaults": [

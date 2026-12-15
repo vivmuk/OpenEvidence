@@ -1,5 +1,10 @@
 // Evidence base for personal health agents: peer-reviewed studies, evaluations and regulatory analysis.
 var phaResearchData = [
+  {title:"Training Health Agents for Proactive User Understanding", type:"arXiv preprint · agent training", date:"Dec 14, 2026", venue:"arXiv (cs.CL, cs.LG)",
+    finding:"Introduces ProPHA, a reinforcement learning method for training health agents to proactively understand users during multi-turn dialogue interactions. Current agents excel at being perceived as empathetic but fail to proactively gather information to understand users' health contexts. ProPHA trains agents to ask proactive questions that build health context efficiently, addressing the gap between perceived empathy and actual user understanding in personal health agents.",
+    caveat:"Preprint, not peer-reviewed. No clinical validation or real-world deployment results reported.",
+    url:"https://arxiv.org/abs/2612.21495"},
+
   {title:"Longitudinal Simulations for Evaluating AI Health Agents", type:"Industry research \u00b7 evaluation framework", date:"Dec 7, 2026", venue:"Google Developers Blog - Google Health Coach team",
    finding:"Introduces a longitudinal simulation framework for evaluating personal AI health agents across extended user journeys spanning weeks of simulated interactions. The framework tests whether an agent makes the right call when users deviate from plans, skip workouts, or report changing symptoms, addressing the evaluation gap between single-turn benchmarks and the longitudinal behavior that determines whether a health coach actually helps. Uses simulated user personas with realistic behavior patterns to test agent responses over time.",
    caveat:"Industry blog post, not a peer-reviewed paper. The simulation framework's fidelity to real user behavior is not independently validated. Published by Google employees (potential conflict of interest for Google Health Coach evaluation).",
