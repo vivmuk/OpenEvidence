@@ -9435,6 +9435,17 @@
    "week": "2026-W51",
    "date": "2026-12-15",
    "state": {
+    "Medinous MedJini": {
+     "us": "no",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "yes"
+    },
     "Kantesti Doctor AI": {
      "us": "no",
      "eu": "no",

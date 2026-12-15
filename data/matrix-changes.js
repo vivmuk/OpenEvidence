@@ -6,8 +6,74 @@ var matrixChangesData = {
  "baselineWeek": "2026-W50",
  "baselineDate": "2026-12-13",
  "statusChangeCount": 0,
- "newPlatformCount": 0,
- "newPlatforms": [],
- "changeCount": 0,
- "changes": []
+ "newPlatformCount": 1,
+ "newPlatforms": [
+  "Medinous MedJini"
+ ],
+ "changeCount": 9,
+ "changes": [
+  {
+   "platform": "Medinous MedJini",
+   "region": "us",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Medinous MedJini",
+   "region": "eu",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Medinous MedJini",
+   "region": "uk",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Medinous MedJini",
+   "region": "cn",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Medinous MedJini",
+   "region": "in",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Medinous MedJini",
+   "region": "jp",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Medinous MedJini",
+   "region": "sea",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Medinous MedJini",
+   "region": "latam",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Medinous MedJini",
+   "region": "mea",
+   "from": null,
+   "to": "yes",
+   "kind": "added"
+  }
+ ]
 };
