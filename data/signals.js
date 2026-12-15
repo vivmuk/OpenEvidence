@@ -348,18 +348,6 @@ var signalsData = [
   "comparative": false
  },
  {
-  "date": "2026-12-01",
-  "cat": "Partnership",
-  "title": "American College of Surgeons and OpenEvidence Launch Landmark Collaboration to Advance Surgical Care Through Personalized Medical Education",
-  "desc": "The American College of Surgeons (ACS), the world's largest organization of surgeons, and OpenEvidence announced a landmark collaboration to bring ACS surgical knowledge and resources into OpenEvidence. The platform will surface ACS content including guidelines, quality standards, and educational re",
-  "src": "OpenEvidence",
-  "url": "https://www.openevidence.com/announcements/american-college-of-surgeons-and-openevidence-launch-landmark-collaboration-to-advance-surgical-care-through-personalized-medical-education",
-  "score": 81,
-  "confidence": "confirmed",
-  "competitors": [],
-  "comparative": false
- },
- {
   "date": "2026-09-24",
   "cat": "Funding",
   "title": "OpenEvidence Raises $250M at $15B Valuation, Pivots Into Drug Development",
@@ -404,6 +392,18 @@ var signalsData = [
   "url": "https://www.cnbc.com/2025/02/19/ai-startup-openevidence-secures-sequoia-funding-1-billion-valuation.html",
   "score": 79,
   "confidence": "reported",
+  "competitors": [],
+  "comparative": false
+ },
+ {
+  "date": "2026-12-01",
+  "cat": "Partnership",
+  "title": "American College of Surgeons and OpenEvidence Launch Landmark Collaboration to Advance Surgical Care Through Personalized Medical Education",
+  "desc": "The American College of Surgeons (ACS), the world's largest organization of surgeons, and OpenEvidence announced a landmark collaboration to bring ACS surgical knowledge and resources into OpenEvidence. The platform will surface ACS content including guidelines, quality standards, and educational re",
+  "src": "OpenEvidence",
+  "url": "https://www.openevidence.com/announcements/american-college-of-surgeons-and-openevidence-launch-landmark-collaboration-to-advance-surgical-care-through-personalized-medical-education",
+  "score": 77,
+  "confidence": "confirmed",
   "competitors": [],
   "comparative": false
  },
