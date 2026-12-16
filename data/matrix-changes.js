@@ -6,13 +6,16 @@ var matrixChangesData = {
  "baselineWeek": "2026-W50",
  "baselineDate": "2026-12-13",
  "statusChangeCount": 0,
- "newPlatformCount": 3,
+ "newPlatformCount": 6,
  "newPlatforms": [
   "Medinous MedJini",
   "Aurora Health Systems",
-  "Medscape (WebMD)"
+  "Medscape (WebMD)",
+  "Qortexa (Akrys AI Healthcare)",
+  "Evidently Reference",
+  "Proufe"
  ],
- "changeCount": 27,
+ "changeCount": 54,
  "changes": [
   {
    "platform": "Medinous MedJini",
@@ -201,6 +204,195 @@ var matrixChangesData = {
    "region": "mea",
    "from": null,
    "to": "partial",
+   "kind": "added"
+  },
+  {
+   "platform": "Qortexa (Akrys AI Healthcare)",
+   "region": "us",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Qortexa (Akrys AI Healthcare)",
+   "region": "eu",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Qortexa (Akrys AI Healthcare)",
+   "region": "uk",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Qortexa (Akrys AI Healthcare)",
+   "region": "cn",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Qortexa (Akrys AI Healthcare)",
+   "region": "in",
+   "from": null,
+   "to": "yes",
+   "kind": "added"
+  },
+  {
+   "platform": "Qortexa (Akrys AI Healthcare)",
+   "region": "jp",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Qortexa (Akrys AI Healthcare)",
+   "region": "sea",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Qortexa (Akrys AI Healthcare)",
+   "region": "latam",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Qortexa (Akrys AI Healthcare)",
+   "region": "mea",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Evidently Reference",
+   "region": "us",
+   "from": null,
+   "to": "yes",
+   "kind": "added"
+  },
+  {
+   "platform": "Evidently Reference",
+   "region": "eu",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Evidently Reference",
+   "region": "uk",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Evidently Reference",
+   "region": "cn",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Evidently Reference",
+   "region": "in",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Evidently Reference",
+   "region": "jp",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Evidently Reference",
+   "region": "sea",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Evidently Reference",
+   "region": "latam",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Evidently Reference",
+   "region": "mea",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Proufe",
+   "region": "us",
+   "from": null,
+   "to": "yes",
+   "kind": "added"
+  },
+  {
+   "platform": "Proufe",
+   "region": "eu",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Proufe",
+   "region": "uk",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Proufe",
+   "region": "cn",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Proufe",
+   "region": "in",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Proufe",
+   "region": "jp",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Proufe",
+   "region": "sea",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Proufe",
+   "region": "latam",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Proufe",
+   "region": "mea",
+   "from": null,
+   "to": "no",
    "kind": "added"
   }
  ]

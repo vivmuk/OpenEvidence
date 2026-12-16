@@ -219,7 +219,7 @@ var siteMetrics = {
   },
   "counts": {
     "partners": 70,
-    "competitors": 83,
+    "competitors": 86,
     "research": 988,
     "benchmarks": 463,
     "publications": 161,
