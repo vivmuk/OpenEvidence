@@ -665,6 +665,33 @@
   ],
   "timeline": [
     {
+      "date": "2026-12-16",
+      "cat": "Product",
+      "title": "HLTH Insights: Abridge Adds Desktop Dictation to Its Ambient AI Platform",
+      "desc": "HLTH's industry insights platform published a concise analysis of Abridge's new desktop experience, noting it moves the company into more direct competition with established medical dictation vendors while giving health systems a path to consolidate standalone tools. The piece highlights that Abridge opened a waitlist for wider access to the desktop app.",
+      "src": "HLTH",
+      "url": "https://hlth.com/insights/news/abridge-adds-desktop-dictation-to-its-ambient-ai-platform",
+      "new": true
+    },
+    {
+      "date": "2026-12-15",
+      "cat": "Product",
+      "title": "Fierce Healthcare: Abridge Brings Traditional Dictation and Clinical AI Together in New Desktop Tool",
+      "desc": "Fierce Healthcare's Heather Landi provides the first major independent trade media analysis of Abridge's desktop launch. The piece positions Abridge as competing directly with established medical dictation vendors while offering health systems a path to consolidate multiple clinical technology tools onto a single platform. Clinicians can dictate into EHR fields using handheld mics, voice commands, and templates, then ask the Abridge Assistant clinical questions without switching tools.",
+      "src": "Fierce Healthcare",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/abridge-brings-traditional-dictation-clinical-ai-together-new-desktop-tool",
+      "new": true
+    },
+    {
+      "date": "2026-12-14",
+      "cat": "Partnership",
+      "title": "Steamboat Pilot: UCHealth Clinicians Use Abridge to Spend More Time Focused on Patients",
+      "desc": "The Steamboat Pilot published a patient-facing feature on UCHealth's use of Abridge, describing how the documentation tool listens to conversations during appointments and creates draft notes so clinicians can focus on patients rather than screens. The piece highlights patient experience as a benefit alongside clinician efficiency. UCHealth is an existing Abridge enterprise partner with 2,300+ providers.",
+      "src": "Steamboat Pilot",
+      "url": "https://www.steamboatpilot.com/news/weekly-wellness-note-taking-tool-helps-providers-spend-more-time-focused-on-patients/",
+      "new": true
+    },
+    {
       "date": "2026-12-10",
       "cat": "Competitor",
       "title": "Doximity: The Best Ambient AI Scribes in 2026",
@@ -899,7 +926,7 @@
       "desc": "The HealthTech Signal published an in-depth analysis of Abridge's Local Pathways launch, framing it as a shift in what ambient AI companies compete over: not only who writes the note, but who answers the clinician's first question and whose rules that answer follows. The piece examines how the knowledge layer of clinical AI is becoming a contested space, with Abridge's institution-specific guidance positioning as a governance asset for health systems.",
       "src": "The HealthTech Signal",
       "url": "https://thehealthtechsignal.com/article/abridge-local-pathways-clinician-first-question",
-      "new": true
+      "new": false
     },
     {
       "date": "2026-11-12",
@@ -971,7 +998,7 @@
       "desc": "CASRAI Editorial Board published a technical comparison of Abridge against Microsoft DAX Copilot, Ambience Healthcare, DeepScribe, Suki, Nabla, and Commure across four dimensions: bidirectional EHR integration depth, CDI automation, audio-to-text evidence linkage, and HIPAA compliance. The guide provides the most detailed technical feature matrix of the ambient AI category to date.",
       "src": "CASRAI",
       "url": "https://casrai.org/guides/abridge-competitors",
-      "new": true
+      "new": false
     },
     {
       "date": "2026-11-09",
@@ -1113,7 +1140,7 @@
       "desc": "Dr. Kola Tytler on iatrox published an independent analysis of Abridge's VA and University of Texas enterprise agreements, arguing that enterprise agreements remove procurement obstacles but do not guarantee consistent clinician use or patient benefit. The piece distinguishes between purchasing access and operationalizing AI, noting that the VA's 75 medical centers had Abridge available but usage varied by facility.",
       "src": "iatrox",
       "url": "https://www.iatrox.com/blog/abridge-va-university-texas-enterprise-deals-clinical-ai-adoption",
-      "new": true
+      "new": false
     },
     {
       "date": "2026-09-29",
@@ -1832,7 +1859,19 @@
     {
       "name": "Abridge - Desktop press release (Dec 7, 2026)",
       "url": "https://www.abridge.com/press-release/abridge-dictation-assistant-desktop"
+    },
+    {
+      "name": "Fierce Healthcare - Abridge brings dictation and clinical AI together in desktop tool (Dec 15, 2026)",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/abridge-brings-traditional-dictation-clinical-ai-together-new-desktop-tool"
+    },
+    {
+      "name": "Steamboat Pilot - UCHealth clinicians use Abridge for patient-focused care (Dec 14, 2026)",
+      "url": "https://www.steamboatpilot.com/news/weekly-wellness-note-taking-tool-helps-providers-spend-more-time-focused-on-patients/"
+    },
+    {
+      "name": "HLTH Insights - Abridge Adds Desktop Dictation to Its Ambient AI Platform (Dec 16, 2026)",
+      "url": "https://hlth.com/insights/news/abridge-adds-desktop-dictation-to-its-ambient-ai-platform"
     }
   ],
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }

@@ -94,5 +94,8 @@ var abridgeSourcesData = [
   {name:"The HealthTech Signal - Local Pathways and the clinician's first question (Nov 13, 2026)",url:"https://thehealthtechsignal.com/article/abridge-local-pathways-clinician-first-question"},
   {name:"CASRAI - Abridge AI competitors technical comparison (Nov 10, 2026)",url:"https://casrai.org/guides/abridge-competitors"},
   {name:"iatrox - Abridge VA and UT enterprise deals analysis (Oct 15, 2026)",url:"https://www.iatrox.com/blog/abridge-va-university-texas-enterprise-deals-clinical-ai-adoption"},
-  {name:"Abridge - Desktop press release (Dec 7, 2026)",url:"https://www.abridge.com/press-release/abridge-dictation-assistant-desktop"}
+  {name:"Abridge - Desktop press release (Dec 7, 2026)",url:"https://www.abridge.com/press-release/abridge-dictation-assistant-desktop"},
+  {name:"Fierce Healthcare - Abridge brings dictation and clinical AI together in desktop tool (Dec 15, 2026)",url:"https://www.fiercehealthcare.com/ai-and-machine-learning/abridge-brings-traditional-dictation-clinical-ai-together-new-desktop-tool"},
+  {name:"Steamboat Pilot - UCHealth clinicians use Abridge for patient-focused care (Dec 14, 2026)",url:"https://www.steamboatpilot.com/news/weekly-wellness-note-taking-tool-helps-providers-spend-more-time-focused-on-patients/"},
+  {name:"HLTH Insights - Abridge Adds Desktop Dictation to Its Ambient AI Platform (Dec 16, 2026)",url:"https://hlth.com/insights/news/abridge-adds-desktop-dictation-to-its-ambient-ai-platform"}
 ];
