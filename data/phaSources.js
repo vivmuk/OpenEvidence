@@ -181,4 +181,5 @@ var phaSourcesData = [
   {name:"Masters of Privacy - Ensuring compliance of health, wellness, and companion apps (Dec 3, 2026)", url:"https://www.mastersofprivacy.com/p/health-wellness-apps-companion-chatbots-2027"},  {name:"Apple Newsroom - The redesigned Apple Health app is now available (Dec 14, 2026)", url:"https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/"},
   {name:"arXiv - Training Health Agents for Proactive User Understanding / ProPHA (Dec 14, 2026)", url:"https://arxiv.org/abs/2612.21495"},
 
+  {name:"Ropes & Gray / JDSupra - Three themes that defined state health AI legislation in 2026 (Dec 16, 2026)", url:"https://www.jdsupra.com/legalnews/on-the-third-day-of-data-health-ai-laws-8127064/"},
 ];

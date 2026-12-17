@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -22,6 +22,15 @@
     "safety": "independent coverage reported safety gaps in a meaningful share of generated summaries"
   },
   "timeline": [
+    {
+      "date": "2026-12-16",
+      "cat": "Regulatory",
+      "title": "Ropes & Gray Identifies Three Themes That Defined State Health AI Legislation in 2026",
+      "desc": "Ropes & Gray published a year-end analysis of health AI laws enacted or taking effect in 2026, identifying three themes: (1) guardrails for AI chatbots, (2) transparency and consent when AI touches patient care, and (3) protecting clinical judgment from AI substitution. With no overarching federal framework, states have filled the gap, building a growing patchwork that providers and developers must navigate. The analysis covers enacted legislation and effective dates, highlighting the compliance burden on consumer health AI products that operate across state lines.",
+      "src": "Ropes & Gray / JDSupra",
+      "url": "https://www.jdsupra.com/legalnews/on-the-third-day-of-data-health-ai-laws-8127064/",
+      "new": true
+    },
     {
       "date": "2026-12-14",
       "cat": "Product",
@@ -118,8 +127,7 @@
       "title": "CareHarness: Biopsychosocial Clinical Reasoning Harness for Longitudinal Healthcare Agents",
       "desc": "arXiv preprint from HKUST and Southeast University introducing CareHarness, a dedicated harness for longitudinal healthcare agents with three components: a BPSM-guided patient-data representation, clinician-inspired actions, and a handbook governing their use. Introduces Evidence-Attributed Reward for Reinforcement Learning (EAR-RL) to teach models how to use the harness. Each evidence-gathering action exposes source-preserving patient-record items, with EAR-RL scoring their utility and attributing credit to acquiring actions. Across all three backbones on MedMemoryBench, the strongest EAR-RL variant outperforms the strongest backbone-matched external baseline by 4.6-6.6 Macro points. Addresses the gap in longitudinal healthcare agent evaluation by providing a dedicated harness for organizing evolving patient data. Preprint, not peer-reviewed.",
       "src": "arXiv",
-      "url": "https://arxiv.org/abs/2612.03330",
-      "new": true
+      "url": "https://arxiv.org/abs/2612.03330"
     },
     {
       "date": "2026-12-01",
@@ -127,8 +135,7 @@
       "title": "AllAIWear Compares Six Wearable AI Coaches Across Cost, Hardware Lock-in and Two-Year Total",
       "desc": "AllAIWear published a comprehensive comparison of six wearable AI coaches available in late 2026: WHOOP Coach ($199-359/yr included in membership, with editable memory and proactive check-ins), Google Health Coach ($9.99/mo or $99/yr, conversational onboarding and weekly plans), Oura Advisor (included in $5.99/mo membership), Apple Workout Buddy (free, voice-based motivation during workouts), Garmin Connect+ Active Intelligence ($6.99/mo or $69.99/yr, written insights and nutrition logging), and Samsung Health Assistant (free beta, US only). The comparison highlights that every coach only reads its own maker devices, meaning switching brands loses AI memory and history. Updates the competitive landscape with Garmin Active Intelligence and Samsung beta entry alongside the four platforms compared in August. Vendor claim: market analysis, not product evaluation.",
       "src": "AllAIWear",
-      "url": "https://allaiwear.com/guides/ai-fitness-coaches-compared/",
-      "new": true
+      "url": "https://allaiwear.com/guides/ai-fitness-coaches-compared/"
     },
     {
       "date": "2026-12-01",
@@ -136,8 +143,7 @@
       "title": "Holistic Launches Free Health Guide That Lives in iMessage and Google Messages",
       "desc": "Holistic launched a free personal health guide that works through iMessage and Google Messages with no app, wearable, or blood draw required. The AI guide looks at the whole person, gives next best steps grounded in more than 2 million research papers, and helps people act across labs, supplements, doctors, nutrition and lifestyle, then checks in. Represents the messaging-native, zero-friction design pattern for personal health agents: meet users where they already are rather than requiring a new download or device. Vendor claim: health guide, not a medical device.",
       "src": "Business Wire / Holistic",
-      "url": "https://www.businesswire.com/news/home/20261124490660/en/No-New-App-No-Wearable-No-Blood-Draw-Holistic-Launches-a-Free-Health-Guide-You-Just-Text",
-      "new": true
+      "url": "https://www.businesswire.com/news/home/20261124490660/en/No-New-App-No-Wearable-No-Blood-Draw-Holistic-Launches-a-Free-Health-Guide-You-Just-Text"
     },
     {
       "date": "2026-12-01",
@@ -145,8 +151,7 @@
       "title": "Carrot Launches 'Good Answers' AI Agent for Women's Health, Starting with Pregnancy and Postpartum",
       "desc": "Carrot, the global fertility and family care company, launched Good Answers, a first-of-its-kind conversational AI agent for maternal health with persistent context, predictive capabilities, and hyper-personalized support. The agent finds and grades clinical evidence to deliver trusted responses to women's health questions, starting with pregnancy and postpartum. Represents the condition-specific, evidence-graded design pattern for personal health agents in women's health, where the agent grounds its responses in graded clinical evidence rather than general knowledge. Vendor claim: AI companion for maternal health, not a medical device.",
       "src": "PR Newswire / Carrot Fertility",
-      "url": "https://www.prnewswire.com/news-releases/carrot-launches-good-answers-an-ai-agent-that-finds-and-grades-clinical-evidence-to-deliver-the-most-trusted-responses-to-womens-health-questions--starting-with-pregnancy-and-postpartum-302953255.html",
-      "new": true
+      "url": "https://www.prnewswire.com/news-releases/carrot-launches-good-answers-an-ai-agent-that-finds-and-grades-clinical-evidence-to-deliver-the-most-trusted-responses-to-womens-health-questions--starting-with-pregnancy-and-postpartum-302953255.html"
     },
     {
       "date": "2026-11-25",
@@ -2688,6 +2693,15 @@
       "finding": "A detailed compliance guide for health, wellness, and companion chatbot apps in the United States, covering 14 key state-specific compliance questions. Washington's MHMDA definition of consent explicitly excludes 'acceptance of a general or broad terms of use agreement'. Both Washington and Nevada require separate consent to share health data versus collect it, and a signed authorization (not a tick box) to sell it. Connecticut requires consent for sensitive data processing. The guide covers practical implementation: consent screens, in-app disclosures, Apple App Privacy details, and data sale versus sharing distinctions.",
       "caveat": "Industry analysis by a privacy advocacy publication; not legal advice. The guide acknowledges it was AI-assisted (Claude Code on Fable 5.1) and manually reviewed. State laws are evolving rapidly and the guide reflects a point-in-time snapshot.",
       "url": "https://www.mastersofprivacy.com/p/health-wellness-apps-companion-chatbots-2027"
+    },
+    {
+      "title": "Three Themes That Defined State Health AI Legislation in 2026",
+      "type": "Regulatory analysis · year-end review",
+      "date": "Dec 16, 2026",
+      "venue": "Ropes & Gray LLP / JDSupra",
+      "finding": "A year-end analysis of health AI laws enacted or taking effect in 2026 identifies three themes: (1) guardrails for AI chatbots, including disclosure requirements and crisis-response protocols; (2) transparency and consent when AI touches patient care, with states requiring disclosure of AI involvement and patient consent; and (3) protecting clinical judgment from AI substitution, with laws requiring human oversight of AI-driven clinical decisions. With no overarching federal framework governing health care AI, states have filled the gap, building a growing patchwork that providers and developers must navigate.",
+      "caveat": "Legal analysis by a law firm; summarises enacted legislation but does not assess enforcement capacity or practical impact on consumer health AI products. State laws are evolving rapidly and the analysis reflects a point-in-time snapshot.",
+      "url": "https://www.jdsupra.com/legalnews/on-the-third-day-of-data-health-ai-laws-8127064/"
     }
   ],
   "sources": [
@@ -3414,6 +3428,10 @@
     {
       "name": "arXiv - Training Health Agents for Proactive User Understanding / ProPHA (Dec 14, 2026)",
       "url": "https://arxiv.org/abs/2612.21495"
+    },
+    {
+      "name": "Ropes & Gray / JDSupra - Three themes that defined state health AI legislation in 2026 (Dec 16, 2026)",
+      "url": "https://www.jdsupra.com/legalnews/on-the-third-day-of-data-health-ai-laws-8127064/"
     }
   ],
   "freeTierDefaults": [
