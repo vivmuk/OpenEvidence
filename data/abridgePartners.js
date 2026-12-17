@@ -42,7 +42,7 @@ var abridgePartnersData = [
   {name:"Eli Lilly",type:"Strategic investor · life sciences / trial screening",date:"Jun 11, 2026",url:"https://fortune.com/2026/06/11/abridge-operating-system-medicine-nvidia-eli-lilly-artsight/",new:false},
   {name:"Artisight",type:"Smart-hospital computer vision integration",date:"Jun 11, 2026",url:"https://www.abridge.com/press-release/patient-centered-clinician-intelligence-platform-keynote",new:false},
   {name:"Hellocare",type:"Virtual care integration",date:"Jun 11, 2026",url:"https://www.abridge.com/press-release/patient-centered-clinician-intelligence-platform-keynote",new:false},
-  {name:"Availity",type:"Payer connectivity · prior authorization",date:"Jan 2026",url:"https://www.abridge.com/press",new:false},
+  {name:"Availity",type:"Payer connectivity · prior authorization, real-time prior auth",date:"Jan 12, 2026",url:"https://www.fiercehealthcare.com/ai-and-machine-learning/jpm26-abridge-teams-availity-scale-real-time-prior-authorization",new:false},
   {name:"Wolters Kluwer UpToDate",type:"Clinical decision support content",date:"Apr 2026",url:"https://www.abridge.com/press-release/abridge-integrates-nejm-jama",new:false},
   {name:"American Heart Association",type:"Clinical guidance content · cardiovascular insights",date:"Jun 11, 2026",url:"https://www.abridge.com/press-release/patient-centered-clinician-intelligence-platform-keynote",new:false},
   {name:"NEJM Group",type:"Content · New England Journal of Medicine",date:"Apr 15, 2026",url:"https://www.abridge.com/press-release/abridge-integrates-nejm-jama",new:false},
@@ -62,6 +62,6 @@ var abridgePartnersData = [
   {name:"Dayton Children's Hospital",type:"Pediatric health system · Local Pathways design partner",date:"Nov 2026",url:"https://www.abridge.com/press-release/local-pathways-abridge-assistant",new:false},
   {name:"NACHC (National Association of Community Health Centers)",type:"Health system · 108,000 clinicians, 52M patients, Assistant at no cost",date:"Nov 13, 2026",url:"https://www.abridge.com/press-release/abridge-national-association-community-health-centers",new:false},
   {name:"Wiley / Cochrane",type:"Content · Cochrane Database of Systematic Reviews, Cochrane Clinical Answers",date:"Nov 16, 2026",url:"https://www.abridge.com/press-release/abridge-wiley-cochrane-partnership",new:false},
-  {name:"MemorialCare",type:"Health system · 4 hospitals, 200+ sites, LA/Orange County, Visit Dx",date:"Dec 2, 2026",url:"https://www.abridge.com/blog/visit-dx-at-memorialcare",new:true},
+  {name:"MemorialCare",type:"Health system · 4 hospitals, 200+ sites, LA/Orange County, Visit Dx",date:"Dec 2, 2026",url:"https://www.abridge.com/blog/visit-dx-at-memorialcare"},
   {name:"Adventist Health",type:"Health system · skipped pilot, clinician self-nomination model",date:"Nov 29, 2026",url:"https://case-studies.ai/case-studies/document-intelligence/DI-085-ambient-clinical-documentation-adventist-health/",new:false}
 ];

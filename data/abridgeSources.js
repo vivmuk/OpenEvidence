@@ -97,5 +97,7 @@ var abridgeSourcesData = [
   {name:"Abridge - Desktop press release (Dec 7, 2026)",url:"https://www.abridge.com/press-release/abridge-dictation-assistant-desktop"},
   {name:"Fierce Healthcare - Abridge brings dictation and clinical AI together in desktop tool (Dec 15, 2026)",url:"https://www.fiercehealthcare.com/ai-and-machine-learning/abridge-brings-traditional-dictation-clinical-ai-together-new-desktop-tool"},
   {name:"Steamboat Pilot - UCHealth clinicians use Abridge for patient-focused care (Dec 14, 2026)",url:"https://www.steamboatpilot.com/news/weekly-wellness-note-taking-tool-helps-providers-spend-more-time-focused-on-patients/"},
-  {name:"HLTH Insights - Abridge Adds Desktop Dictation to Its Ambient AI Platform (Dec 16, 2026)",url:"https://hlth.com/insights/news/abridge-adds-desktop-dictation-to-its-ambient-ai-platform"}
+  {name:"HLTH Insights - Abridge Adds Desktop Dictation to Its Ambient AI Platform (Dec 16, 2026)",url:"https://hlth.com/insights/news/abridge-adds-desktop-dictation-to-its-ambient-ai-platform"},
+  {name:"Fierce Healthcare - Abridge teams with Availity for real-time prior auth at JPM26 (Jan 12, 2026)",url:"https://www.fiercehealthcare.com/ai-and-machine-learning/jpm26-abridge-teams-availity-scale-real-time-prior-authorization"},
+  {name:"BusinessWire - KLAS Names Abridge #1 Best in KLAS for Ambient AI in RCM for Second Year (Feb 4, 2026)",url:"https://www.businesswire.com/news/home/20260204158436/en/KLAS-Names-Abridge-1-Market-Leader-for-Ambient-AI-in-Revenue-Cycle-Management-for-Second-Year-in-a-Row"}
 ];

@@ -443,9 +443,9 @@
     },
     {
       "name": "Availity",
-      "type": "Payer connectivity · prior authorization",
-      "date": "Jan 2026",
-      "url": "https://www.abridge.com/press",
+      "type": "Payer connectivity · prior authorization, real-time prior auth",
+      "date": "Jan 12, 2026",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/jpm26-abridge-teams-availity-scale-real-time-prior-authorization",
       "new": false
     },
     {
@@ -578,8 +578,7 @@
       "name": "MemorialCare",
       "type": "Health system · 4 hospitals, 200+ sites, LA/Orange County, Visit Dx",
       "date": "Dec 2, 2026",
-      "url": "https://www.abridge.com/blog/visit-dx-at-memorialcare",
-      "new": true
+      "url": "https://www.abridge.com/blog/visit-dx-at-memorialcare"
     },
     {
       "name": "Adventist Health",
@@ -787,8 +786,7 @@
       "title": "MemorialCare Deploys Visit Dx to Align Diagnoses Between Note and EHR",
       "desc": "Abridge published a case study with Dr. Vinh Nguyen, CMIO of MemorialCare, a nonprofit integrated health system with four hospitals and 200+ sites in Los Angeles and Orange County. MemorialCare added Visit Dx in February 2026, eliminating double documentation by aligning EHR diagnoses with note language. Clinicians report fewer coding queries, reduced clicks, and less cognitive load, especially for last-minute 'doorknob diagnoses.' The case study is the first public confirmation that MemorialCare is an Abridge enterprise customer.",
       "src": "Abridge",
-      "url": "https://www.abridge.com/blog/visit-dx-at-memorialcare",
-      "new": true
+      "url": "https://www.abridge.com/blog/visit-dx-at-memorialcare"
     },
     {
       "date": "2026-12-02",
@@ -796,8 +794,7 @@
       "title": "PhysEmp Legal Analysis: Ambient Scribes in Court - Who Asked the Patient?",
       "desc": "A legal analysis on PhysEmp synthesizes six sources from the week ending Dec 1, 2026, examining the class-action lawsuits against Dayton Children's Hospital and Allegheny Health Network over Abridge AI recordings. The piece argues every ambient AI scribe rollout depends on one sentence clinicians must say before the visit starts, and that courts will test whether health systems obtained informed consent for recording, transmission, and AI training. The analysis frames patient consent as the defining legal risk for the ambient AI category.",
       "src": "PhysEmp",
-      "url": "https://www.physemp.com/blog/ambient-scribes-in-court-who-asked-the-patient/",
-      "new": true
+      "url": "https://www.physemp.com/blog/ambient-scribes-in-court-who-asked-the-patient/"
     },
     {
       "date": "2026-11-29",
@@ -1358,6 +1355,30 @@
       "url": "https://hitconsultant.net/2026/04/02/klas-report-abridge-ambient-ai-nursing-flowsheets-ehr/"
     },
     {
+      "date": "2026-02-11",
+      "cat": "Milestone",
+      "title": "Forbes Names Abridge to 250 Greatest Innovators List",
+      "desc": "Forbes named Abridge to its inaugural 250 Greatest Innovators list, recognizing the company's impact on healthcare delivery through AI-powered clinical conversations. The recognition adds to a year that already includes Best in KLAS for Ambient AI, TIME Best Inventions, and a CNBC Disruptor 50 ranking.",
+      "src": "Forbes",
+      "url": "https://www.forbes.com/sites/alexknapp/2026/02/11/forbes-250-americas-greatest-innovators/"
+    },
+    {
+      "date": "2026-02-04",
+      "cat": "Milestone",
+      "title": "KLAS Names Abridge #1 Best in KLAS for Ambient AI in Revenue Cycle Management for Second Year",
+      "desc": "Abridge was named #1 Best in KLAS for Ambient AI in the Revenue Cycle Management category for the second consecutive year. The 2026 Best in KLAS Software and Services designation is based on direct feedback from healthcare organizations, with customers highlighting tangible outcomes and long-term value. Abridge earned the highest overall score based on independent customer feedback from the nation's largest and most complex health systems.",
+      "src": "BusinessWire / KLAS",
+      "url": "https://www.businesswire.com/news/home/20260204158436/en/KLAS-Names-Abridge-1-Market-Leader-for-Ambient-AI-in-Revenue-Cycle-Management-for-Second-Year-in-a-Row"
+    },
+    {
+      "date": "2026-01-12",
+      "cat": "Partnership",
+      "title": "Abridge Teams Up with Availity to Scale Real-Time Prior Authorization at JPM 2026",
+      "desc": "At the J.P. Morgan Healthcare Conference, Abridge and Availity announced a partnership to scale AI-powered prior authorization. The collaboration combines Abridge's conversational AI platform with Availity's FHIR-native Intelligent Utilization Management technology, integrating prior authorization into the clinical conversation rather than requiring a separate workflow. The partnership targets real-time coverage approval for more providers, moving prior auth from a post-visit claim task into the encounter itself.",
+      "src": "Fierce Healthcare",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/jpm26-abridge-teams-availity-scale-real-time-prior-authorization"
+    },
+    {
       "date": "2026-04-01",
       "cat": "Funding",
       "title": "Abridge Raises $316M Series E Extension at $5.3B",
@@ -1871,7 +1892,15 @@
     {
       "name": "HLTH Insights - Abridge Adds Desktop Dictation to Its Ambient AI Platform (Dec 16, 2026)",
       "url": "https://hlth.com/insights/news/abridge-adds-desktop-dictation-to-its-ambient-ai-platform"
+    },
+    {
+      "name": "Fierce Healthcare - Abridge teams with Availity for real-time prior auth at JPM26 (Jan 12, 2026)",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/jpm26-abridge-teams-availity-scale-real-time-prior-authorization"
+    },
+    {
+      "name": "BusinessWire - KLAS Names Abridge #1 Best in KLAS for Ambient AI in RCM for Second Year (Feb 4, 2026)",
+      "url": "https://www.businesswire.com/news/home/20260204158436/en/KLAS-Names-Abridge-1-Market-Leader-for-Ambient-AI-in-Revenue-Cycle-Management-for-Second-Year-in-a-Row"
     }
   ],
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }
