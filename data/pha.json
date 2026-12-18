@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -22,6 +22,31 @@
     "safety": "independent coverage reported safety gaps in a meaningful share of generated summaries"
   },
   "timeline": [
+    {
+      "date": "2026-12-16",
+      "cat": "Product",
+      "title": "Ren Launches AI Health App Showing What Real People With Your Condition Tried",
+      "desc": "Ren, formerly known as Qi, launched its AI-powered health app to the public after a beta with more than 10,000 users. The app pairs firsthand accounts from online health communities and Ren users with relevant clinical research, showing what others with the same condition tried, what helped and what fell short. Available on the App Store and at RenByQi.com. Represents the community-evidence design pattern for personal health agents: grounding AI responses in lived experience alongside clinical research rather than either alone. Vendor claim: health information app, not a medical device.",
+      "src": "Business Wire / Ren",
+      "url": "https://www.businesswire.com/news/home/20261216044715/en/Ren-Launches-AI-Health-App-Showing-What-Real-People-With-Your-Condition-Tried",
+      "new": true
+    },
+    {
+      "date": "2026-11-18",
+      "cat": "Research",
+      "title": "Decision2Care: Auditable Decision Agent for Emergency Care That Generates Probabilities at Each Step",
+      "desc": "arXiv preprint introducing Decision2Care, a decision agent that generates a probability for every option at each step rather than outputting text alone. Diagnosed 546 emergency admissions across 12 diseases with 86.5% accuracy in a median of 2.2 seconds; language-model agents reached 86.1-91.7% accuracy but took more than 90 seconds. Drug orders were judged guideline-adherent more often than documented first-day care and with about half as many errors. Addresses the auditability gap in clinical AI agents: language-model agents output text, but emergency care requires auditable decisions with traceable reasoning. Preprint, not peer-reviewed.",
+      "src": "arXiv",
+      "url": "https://arxiv.org/abs/2611.23700"
+    },
+    {
+      "date": "2026-09-06",
+      "cat": "Regulatory",
+      "title": "Applied Policy: HIPAA Protects Health Data by Who Holds It, Not What It Reveals — States Move to Close the Gap",
+      "desc": "Applied Policy published an analysis explaining that HIPAA, enacted in 1996, protects health information according to who holds it, not according to what it reveals. A heart rhythm recorded in a cardiologist's office is protected; the same rhythm recorded by a consumer wearable is not. The analysis maps how states are moving to close the gap between HIPAA's entity-based protections and the reality of consumer health data generated outside the traditional healthcare system. Directly relevant to personal health agents that ingest wearable and app data outside HIPAA's scope.",
+      "src": "Applied Policy",
+      "url": "https://www.appliedpolicy.com/states-move-to-close-gaps-in-health-data-privacy/"
+    },
     {
       "date": "2026-12-16",
       "cat": "Regulatory",
@@ -64,8 +89,7 @@
       "title": "Patients Preferred AI Answers Over Clinician Answers in Blinded Post-Discharge QA Study, but Severity Risks Were Higher",
       "desc": "PLOS Digital Health published a peer-reviewed blinded evaluation comparing clinical expert answers to 8 AI configurations (GPT-4o and Qwen with 4 knowledge base settings) using 128 Q&A generated from de-identified hospital discharge summaries. Consumers preferred AI-generated answers over clinician-written answers (avg rank 3.38 vs 4.13, p=5.577e-16). Overall safety risk rates were similar (3.6% for best AI config vs 6.3% for clinicians), but AI responses had more moderate or high severity risks. ROUGE and BERTScore showed no correlation with consumer preference. Demonstrates that consumer preference and safety are distinct dimensions: patients can prefer AI answers that carry higher severity risk. Peer-reviewed.",
       "src": "PLOS Digital Health",
-      "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001870",
-      "new": true
+      "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001870"
     },
     {
       "date": "2026-12-10",
@@ -109,8 +133,7 @@
       "title": "Traditional Informed Consent Forms Don't Cover AI/ML Use of Patient Data, Legal Analysis Warns",
       "desc": "Crowell & Moring analysis finds that traditional informed consent forms and biobank permissions, many drafted before AI/ML tools were common, do not expressly authorize uses of patient data, biospecimens, and genomic material in AI-driven research and development. The Common Rule's broad-consent framework does not provide a categorical safe harbor for commercial AI/ML model training. Whether existing broad consent covers a proposed AI/ML use turns on an IRB scope determination and applicable state laws. Directly relevant to personal health agents that ingest consumer health data for model improvement, especially after OpenAI resumed training on health chat conversations.",
       "src": "Crowell & Moring LLP",
-      "url": "https://www.crowell.com/en/insights/client-alerts/artificial-intelligence-in-life-sciences-informed-consent-in-the-age-of-ai",
-      "new": true
+      "url": "https://www.crowell.com/en/insights/client-alerts/artificial-intelligence-in-life-sciences-informed-consent-in-the-age-of-ai"
     },
     {
       "date": "2026-12-03",
@@ -118,8 +141,7 @@
       "title": "Masters of Privacy Publishes Practical Compliance Guide for Health, Wellness and Companion Apps Across US States",
       "desc": "Masters of Privacy published a detailed compliance guide for health, wellness, and companion chatbot apps in the United States, covering 14 key state-specific compliance questions. Washington's MHMDA definition of consent explicitly excludes 'acceptance of a general or broad terms of use agreement'; both Washington and Nevada require separate consent to share health data versus collect it, and a signed authorization (not a tick box) to sell it. The guide covers consent screens, in-app disclosures, and Apple App Privacy details across Washington, Nevada, Connecticut and other states. Adds practical implementation detail to the state privacy landscape mapped by Moraph on Nov 14, covering the gap between knowing which laws apply and knowing how to build compliant consent flows.",
       "src": "Masters of Privacy",
-      "url": "https://www.mastersofprivacy.com/p/health-wellness-apps-companion-chatbots-2027",
-      "new": true
+      "url": "https://www.mastersofprivacy.com/p/health-wellness-apps-companion-chatbots-2027"
     },
     {
       "date": "2026-12-02",
@@ -1253,6 +1275,31 @@
   ],
   "players": [
     {
+      "name": "Ren (formerly Qi)",
+      "type": "Community-evidence app · condition-specific",
+      "badge": "COMMUNITY EVIDENCE",
+      "stats": [
+        {
+          "l": "Launched",
+          "v": "Dec 16, 2026"
+        },
+        {
+          "l": "Beta users",
+          "v": "10,000+"
+        },
+        {
+          "l": "Platform",
+          "v": "iOS + web"
+        },
+        {
+          "l": "Model",
+          "v": "Clinical research + firsthand accounts"
+        }
+      ],
+      "desc": "Ren, formerly known as Qi, is an AI-powered health app that shows users what other people with the same condition tried, what helped and what fell short. The app pairs firsthand accounts from online health communities and Ren users with relevant clinical research, grounding AI responses in lived experience alongside clinical evidence rather than either alone. Launched publicly on Dec 16, 2026 after a beta with more than 10,000 users. Available on the App Store and at RenByQi.com. Represents the community-evidence design pattern: aggregating real-world patient experience as a complement to clinical literature. Vendor claim: health information app, not a medical device.",
+      "url": "https://www.businesswire.com/news/home/20261216044715/en/Ren-Launches-AI-Health-App-Showing-What-Real-People-With-Your-Condition-Tried"
+    },
+    {
       "name": "OpenAI - Health in ChatGPT",
       "type": "Frontier platform · records + Apple Health",
       "badge": "SCALE LEADER",
@@ -1962,6 +2009,15 @@
     }
   ],
   "research": [
+    {
+      "title": "Decision2Care: Auditable Clinical Support with Decision Agents",
+      "type": "arXiv preprint · clinical agent safety",
+      "date": "Nov 18, 2026",
+      "venue": "arXiv (cs.AI)",
+      "finding": "Introduces Decision2Care, a decision agent that generates a probability for every option at each step rather than outputting text alone. Diagnosed 546 emergency admissions across 12 diseases with 86.5% accuracy in a median of 2.2 seconds; language-model agents reached 86.1-91.7% accuracy but took more than 90 seconds. Drug orders were judged guideline-adherent more often than documented first-day care and with about half as many errors. Addresses the auditability gap: language-model agents output text, but emergency care requires auditable decisions with traceable reasoning and probability estimates.",
+      "caveat": "Preprint, not peer-reviewed. Evaluated on retrospective emergency admissions data, not prospectively deployed. The 12-disease scope is narrow relative to the full emergency medicine landscape.",
+      "url": "https://arxiv.org/abs/2611.23700"
+    },
     {
       "title": "Training Health Agents for Proactive User Understanding",
       "type": "arXiv preprint · agent training",
@@ -3432,6 +3488,18 @@
     {
       "name": "Ropes & Gray / JDSupra - Three themes that defined state health AI legislation in 2026 (Dec 16, 2026)",
       "url": "https://www.jdsupra.com/legalnews/on-the-third-day-of-data-health-ai-laws-8127064/"
+    },
+    {
+      "name": "Business Wire / Ren - AI Health App Launch (Dec 16, 2026)",
+      "url": "https://www.businesswire.com/news/home/20261216044715/en/Ren-Launches-AI-Health-App-Showing-What-Real-People-With-Your-Condition-Tried"
+    },
+    {
+      "name": "arXiv - Decision2Care: Auditable Clinical Support with Decision Agents (Nov 18, 2026)",
+      "url": "https://arxiv.org/abs/2611.23700"
+    },
+    {
+      "name": "Applied Policy - States Move to Close Gaps in Health Data Privacy (Sep 6, 2026)",
+      "url": "https://www.appliedpolicy.com/states-move-to-close-gaps-in-health-data-privacy/"
     }
   ],
   "freeTierDefaults": [

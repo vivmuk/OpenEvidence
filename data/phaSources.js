@@ -182,4 +182,7 @@ var phaSourcesData = [
   {name:"arXiv - Training Health Agents for Proactive User Understanding / ProPHA (Dec 14, 2026)", url:"https://arxiv.org/abs/2612.21495"},
 
   {name:"Ropes & Gray / JDSupra - Three themes that defined state health AI legislation in 2026 (Dec 16, 2026)", url:"https://www.jdsupra.com/legalnews/on-the-third-day-of-data-health-ai-laws-8127064/"},
+  {name:"Business Wire / Ren - AI Health App Launch (Dec 16, 2026)", url:"https://www.businesswire.com/news/home/20261216044715/en/Ren-Launches-AI-Health-App-Showing-What-Real-People-With-Your-Condition-Tried"},
+  {name:"arXiv - Decision2Care: Auditable Clinical Support with Decision Agents (Nov 18, 2026)", url:"https://arxiv.org/abs/2611.23700"},
+  {name:"Applied Policy - States Move to Close Gaps in Health Data Privacy (Sep 6, 2026)", url:"https://www.appliedpolicy.com/states-move-to-close-gaps-in-health-data-privacy/"},
 ];

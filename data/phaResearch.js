@@ -1,5 +1,10 @@
 // Evidence base for personal health agents: peer-reviewed studies, evaluations and regulatory analysis.
 var phaResearchData = [
+  {title:"Decision2Care: Auditable Clinical Support with Decision Agents", type:"arXiv preprint · clinical agent safety", date:"Nov 18, 2026", venue:"arXiv (cs.AI)",
+   finding:"Introduces Decision2Care, a decision agent that generates a probability for every option at each step rather than outputting text alone. Diagnosed 546 emergency admissions across 12 diseases with 86.5% accuracy in a median of 2.2 seconds; language-model agents reached 86.1-91.7% accuracy but took more than 90 seconds. Drug orders were judged guideline-adherent more often than documented first-day care and with about half as many errors. Addresses the auditability gap: language-model agents output text, but emergency care requires auditable decisions with traceable reasoning and probability estimates.",
+   caveat:"Preprint, not peer-reviewed. Evaluated on retrospective emergency admissions data, not prospectively deployed. The 12-disease scope is narrow relative to the full emergency medicine landscape.",
+   url:"https://arxiv.org/abs/2611.23700"},
+
   {title:"Training Health Agents for Proactive User Understanding", type:"arXiv preprint · agent training", date:"Dec 14, 2026", venue:"arXiv (cs.CL, cs.LG)",
     finding:"Introduces ProPHA, a reinforcement learning method for training health agents to proactively understand users during multi-turn dialogue interactions. Current agents excel at being perceived as empathetic but fail to proactively gather information to understand users' health contexts. ProPHA trains agents to ask proactive questions that build health context efficiently, addressing the gap between perceived empathy and actual user understanding in personal health agents.",
     caveat:"Preprint, not peer-reviewed. No clinical validation or real-world deployment results reported.",
