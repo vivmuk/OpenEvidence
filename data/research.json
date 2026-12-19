@@ -27049,5 +27049,131 @@
     ],
     "date_added": "2026-12-18",
     "id": "pubmed-43201888"
+  },
+  {
+    "pmid": "43212456",
+    "doi": "10.1186/s12879-026-14857-4",
+    "title": "Early detection of sepsis in emergency department and prehospital settings using artificial intelligence: a scoping review",
+    "authors": [
+      "Tabakovic S",
+      "Pepic Ljuština I",
+      "Feldt R",
+      "Ljungström L",
+      "Dalevi D",
+      "Andersson LM",
+      "Axelson-Fisk M",
+      "Bohm K",
+      "Candefjord S"
+    ],
+    "journal": "BMC Infectious Diseases",
+    "pub_date": "2026-12-17",
+    "source": "pubmed",
+    "category": "clinical_decision_support",
+    "summary": "Scoping review of AI/ML for early sepsis detection in ED and prehospital settings. 77 studies included from 9,403 records. Ensemble and deep learning approaches increasingly used. Vital signs and demographic data commonly used predictors. Only 13% prospectively evaluated, 14% reported external validation, only 2 studies used prehospital data. Methodological heterogeneity in sepsis definitions, validation strategies, and performance metrics. Evidence from prehospital settings particularly limited.",
+    "tags": [
+      "AI",
+      "sepsis",
+      "emergency department",
+      "prehospital",
+      "scoping review",
+      "CDSS",
+      "early detection",
+      "machine learning"
+    ],
+    "date_added": "2026-12-19",
+    "id": "pubmed-43212456"
+  },
+  {
+    "pmid": "43212040",
+    "doi": "10.1016/j.landig.2026.101114",
+    "title": "Pharmaceutical advertising and drug recommendations by consumer-facing artificial intelligence: a controlled study",
+    "authors": [
+      "Omar M",
+      "Agbareia R",
+      "McGreevy J",
+      "Zebrowski A",
+      "Ramaswamy A",
+      "Gorin MA",
+      "Antao EM",
+      "Glicksberg BS",
+      "Sakhuja A",
+      "Charney AW",
+      "Klang E",
+      "Nadkarni GN"
+    ],
+    "journal": "The Lancet Digital Health",
+    "pub_date": "2026-12-01",
+    "source": "pubmed",
+    "category": "llm_clinical_evaluation",
+    "summary": "Controlled study of pharmaceutical advertising influence on LLM drug recommendations. 12 LLMs tested (Gemini 2.5 Flash-Lite/Flash/3 Flash Preview, GPT-4.1 Mini/4.1/o4-mini/5 Mini/5.2, Claude Haiku 4.5/Sonnet 4.5/4.6/Opus 4.6) across 33 scenarios, 258,559 analyzed calls. Advertising increased advertised drug selection by 12.7pp (35.0% to 47.6%, p<0.0001). Complete reversals (0% to 100%) in 4 model-scenario combinations. 29.9% disclosed the advertisement. Guideline concordance remained high, meaning shifts among guideline-concordant treatments could evade correctness evaluations.",
+    "tags": [
+      "LLM",
+      "advertising",
+      "drug recommendations",
+      "pharmaceutical",
+      "clinical AI safety",
+      "controlled study",
+      "benchmark",
+      "consumer-facing AI"
+    ],
+    "date_added": "2026-12-19",
+    "id": "pubmed-43212040"
+  },
+  {
+    "pmid": "43211619",
+    "doi": "10.1016/j.ijmedinf.2026.106858",
+    "title": "Explainable multimodal machine learning for early prediction of ventilator-associated pneumonia in intensive care units: A systematic review",
+    "authors": [
+      "Omar OY",
+      "Ma B",
+      "Doheir M",
+      "Salhab Q"
+    ],
+    "journal": "International Journal of Medical Informatics",
+    "pub_date": "2026-12-16",
+    "source": "pubmed",
+    "category": "clinical_decision_support",
+    "summary": "Systematic review of ML for VAP prediction in adult ICU patients. 16 studies included, all published 2021-2026, 11/16 on MIMIC (single Boston centre). Only 2/16 genuinely multimodal, 13/16 reported explainability (most often SHAP). AUROC 0.706-1.00, highest values from class-rebalancing before partitioning (potential leakage). All 16 studies high risk of bias (PROBAST). No independent external validation. Only 4/16 assessed calibration. Explanation content not validated with clinicians. Field predicts VAP but does not yet explain the preventable pathway.",
+    "tags": [
+      "machine learning",
+      "VAP",
+      "ventilator-associated pneumonia",
+      "ICU",
+      "systematic review",
+      "explainable AI",
+      "PROBAST",
+      "CDSS",
+      "MIMIC"
+    ],
+    "date_added": "2026-12-19",
+    "id": "pubmed-43211619"
+  },
+  {
+    "pmid": "43211617",
+    "doi": "10.1016/j.ijmedinf.2026.106864",
+    "title": "Artificial intelligence across the hospital medication-use system: a critical review of evidence, governance, and pharmacist-led implementation",
+    "authors": [
+      "Mateo J",
+      "Blasco-Segura P",
+      "Mercadal-Orfila G",
+      "Torres AM"
+    ],
+    "journal": "International Journal of Medical Informatics",
+    "pub_date": "2026-12-12",
+    "source": "pubmed",
+    "category": "clinical_decision_support",
+    "summary": "Critical narrative review of AI across hospital medication-use system (prescribing, verification, preparation, dispensing, administration, monitoring). Most credible near-term uses: pharmacist worklist prioritization, medication-order anomaly detection, ADE surveillance, antimicrobial decision support, model-informed precision dosing. LLMs support extraction/retrieval/summarization/drafting but hallucination, incomplete context, version instability, privacy risk, and automation bias preclude autonomous medication decisions. External validation, calibration, time-aware evaluation, and workflow fit remain uncommon. Recommends pharmacist-led clinical infrastructure over autonomous decision-maker.",
+    "tags": [
+      "AI",
+      "medication-use system",
+      "hospital pharmacy",
+      "LLM",
+      "governance",
+      "pharmacist-led",
+      "clinical decision support",
+      "review"
+    ],
+    "date_added": "2026-12-19",
+    "id": "pubmed-43211617"
   }
 ]

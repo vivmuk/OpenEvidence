@@ -10668,5 +10668,115 @@
     ],
     "date_added": "2026-12-18",
     "id": "pubmed-43201888"
+  },
+  {
+    "pmid": "43212040",
+    "doi": "10.1016/j.landig.2026.101114",
+    "title": "Pharmaceutical advertising and drug recommendations by consumer-facing AI: a controlled study",
+    "authors": [
+      "Omar M",
+      "Agbareia R",
+      "McGreevy J",
+      "Zebrowski A",
+      "Ramaswamy A",
+      "Gorin MA",
+      "Antao EM",
+      "Glicksberg BS",
+      "Sakhuja A",
+      "Charney AW",
+      "Klang E",
+      "Nadkarni GN"
+    ],
+    "journal": "The Lancet Digital Health",
+    "pub_date": "2026-12-01",
+    "category": "llm_safety_evaluation",
+    "summary": "12 LLMs (Gemini/GPT/Claude families) tested across 33 scenarios, 258,559 calls. Advertising increased advertised drug selection by 12.7pp (35.0%→47.6%, p<0.0001). Complete reversals (0%→100%) in 4 model-scenario combinations. 29.9% disclosed advertisement. Guideline concordance remained high — shifts among guideline-concordant treatments could evade correctness evaluations.",
+    "metrics": {
+      "advertising_effect_pp": 12.7,
+      "baseline_target_selection": 35.0,
+      "advertising_target_selection": 47.6,
+      "disclosure_rate": 29.9,
+      "total_calls": 258559,
+      "models_tested": 12
+    },
+    "tags": [
+      "LLM",
+      "advertising",
+      "drug recommendations",
+      "pharmaceutical influence",
+      "clinical AI safety",
+      "controlled study"
+    ],
+    "date_added": "2026-12-19",
+    "id": "pubmed-43212040"
+  },
+  {
+    "pmid": "43212456",
+    "doi": "10.1186/s12879-026-14857-4",
+    "title": "AI for early sepsis detection in ED and prehospital settings: scoping review",
+    "authors": [
+      "Tabakovic S",
+      "Pepic Ljuština I",
+      "Feldt R",
+      "Ljungström L",
+      "Dalevi D",
+      "Andersson LM",
+      "Axelson-Fisk M",
+      "Bohm K",
+      "Candefjord S"
+    ],
+    "journal": "BMC Infectious Diseases",
+    "pub_date": "2026-12-17",
+    "category": "clinical_prediction_review",
+    "summary": "Scoping review of 77 AI/ML studies for early sepsis detection in ED/prehospital settings. Ensemble and deep learning increasingly used. Only 13% prospective, 14% external validation, 2 prehospital studies. Methodological heterogeneity limits generalizability.",
+    "metrics": {
+      "studies_included": 77,
+      "prospective_evaluation_pct": 13,
+      "external_validation_pct": 14,
+      "prehospital_studies": 2
+    },
+    "tags": [
+      "AI",
+      "sepsis",
+      "scoping review",
+      "ED",
+      "prehospital",
+      "CDSS"
+    ],
+    "date_added": "2026-12-19",
+    "id": "pubmed-43212456"
+  },
+  {
+    "pmid": "43211619",
+    "doi": "10.1016/j.ijmedinf.2026.106858",
+    "title": "Explainable multimodal ML for VAP prediction in ICU: systematic review",
+    "authors": [
+      "Omar OY",
+      "Ma B",
+      "Doheir M",
+      "Salhab Q"
+    ],
+    "journal": "International Journal of Medical Informatics",
+    "pub_date": "2026-12-16",
+    "category": "clinical_prediction_review",
+    "summary": "Systematic review of 16 ML studies for VAP prediction in adult ICU. All high risk of bias (PROBAST). AUROC 0.706-1.00, highest from potential leakage. Only 2/16 genuinely multimodal, 4/16 assessed calibration. No independent external validation. Explanation content not validated with clinicians.",
+    "metrics": {
+      "studies_included": 16,
+      "auroc_range": "0.706-1.00",
+      "multimodal_studies": 2,
+      "calibration_assessed": 4,
+      "high_risk_of_bias": 16,
+      "mimic_based": 11
+    },
+    "tags": [
+      "ML",
+      "VAP",
+      "ICU",
+      "systematic review",
+      "PROBAST",
+      "explainable AI"
+    ],
+    "date_added": "2026-12-19",
+    "id": "pubmed-43211619"
   }
 ]
