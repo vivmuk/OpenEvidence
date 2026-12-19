@@ -86,7 +86,7 @@
       "name": "Abridge Assistant",
       "status": "live",
       "date": "Oct 13, 2026",
-      "desc": "The AI assistant for healthcare. Clinicians ask questions and delegate tasks in natural language; Assistant pulls context from the chart, the clinical conversation, and licensed evidence (UpToDate, NEJM, JAMA Network, ADA, AAFP, Neurology, JCO, Cochrane), citing sources and opening calculators pre-filled with chart values. Runs inside the EHR and on mobile, under health-system security and governance. As of the September release, every clinician at all 300+ partner health systems has access, whether or not they use Abridge for documentation. Unifies and supersedes the prior Context-Aware Clinical Decision Support and Clinician Intelligence Agent capabilities. August 2026 release added AMA PRA Category 1 CME credits for eligible questions, voice input (Speak to Abridge AI), Voiceprint personalization, medical calculators pre-filled from chart context, pre-visit/pre-admission/pre-round summaries, and inline CPT Level of Service with evidence. September 2026 release added inpatient cues, inline diagnosis organization, expanded specialty support, and admin/CDI controls. October 2026 blog post detailed specialty-aware pre-visit summaries across outpatient, inpatient, and ED settings, with personalization via Abridge Assistant coming in a future release. October 2026 release added Visit Topics (chronic-condition tracking with Medicare Advantage HCC gap detection), In-Visit Orders (orders staged in Epic's Heard in Visit Recording module as discussed), patient visit summary editing via Assistant (reading level, plain language, tone, length), chart-informed inpatient H&P and progress notes citing chart sources inline, outpatient CDI queries and cues via the Query Engine, inpatient diagnosis write-back at note signature, and an Evaluation Dashboard for governance teams. November 2026 added Visit Dx enhancements (diagnosis organization under problem headers, search-and-replace, specificity modifiers) and Local Pathways (institution-specific care guidance surfaced alongside published evidence, with links to source documents). November 2026 release added an Impact Dashboard in the Enterprise Portal (adoption, engagement, utilization by setting and specialty), endocrinology note type (medication doses, insulin pump settings, CGM metrics), pre-visit summary persistence alongside the note, procedure/radiology/pathology results in pre-visit summaries, pre-round and pre-admission summaries in Epic Haiku, reduced Assistant prior-note window from 10 years to 18 months, user labels/tags for adoption reporting, and updated weekly export fields for Visit Diagnosis and CDI Query Engine activity. Maine Health and Children's Hospital of Philadelphia cited as using pre-visit summaries. UC Irvine Health and Dayton Children's Hospital cited as Local Pathways design partners. At Abridge's annual customer event The Conversation in San Diego, Rao demoed an agentic AI assistant that coordinates work across fragmented systems - entering registry data, calling pharmacies, navigating payer portals for prior auths, and scheduling follow-ups - live in early environments with select partners.",
+      "desc": "The AI assistant for healthcare. Clinicians ask questions and delegate tasks in natural language; Assistant pulls context from the chart, the clinical conversation, and licensed evidence (UpToDate, NEJM, JAMA Network, ADA, AAFP, Neurology, JCO, Cochrane, DynaMed), citing sources and opening calculators pre-filled with chart values. Runs inside the EHR and on mobile, under health-system security and governance. As of the September release, every clinician at all 300+ partner health systems has access, whether or not they use Abridge for documentation. Unifies and supersedes the prior Context-Aware Clinical Decision Support and Clinician Intelligence Agent capabilities. August 2026 release added AMA PRA Category 1 CME credits for eligible questions, voice input (Speak to Abridge AI), Voiceprint personalization, medical calculators pre-filled from chart context, pre-visit/pre-admission/pre-round summaries, and inline CPT Level of Service with evidence. September 2026 release added inpatient cues, inline diagnosis organization, expanded specialty support, and admin/CDI controls. October 2026 blog post detailed specialty-aware pre-visit summaries across outpatient, inpatient, and ED settings, with personalization via Abridge Assistant coming in a future release. October 2026 release added Visit Topics (chronic-condition tracking with Medicare Advantage HCC gap detection), In-Visit Orders (orders staged in Epic's Heard in Visit Recording module as discussed), patient visit summary editing via Assistant (reading level, plain language, tone, length), chart-informed inpatient H&P and progress notes citing chart sources inline, outpatient CDI queries and cues via the Query Engine, inpatient diagnosis write-back at note signature, and an Evaluation Dashboard for governance teams. November 2026 added Visit Dx enhancements (diagnosis organization under problem headers, search-and-replace, specificity modifiers) and Local Pathways (institution-specific care guidance surfaced alongside published evidence, with links to source documents). November 2026 release added an Impact Dashboard in the Enterprise Portal (adoption, engagement, utilization by setting and specialty), endocrinology note type (medication doses, insulin pump settings, CGM metrics), pre-visit summary persistence alongside the note, procedure/radiology/pathology results in pre-visit summaries, pre-round and pre-admission summaries in Epic Haiku, reduced Assistant prior-note window from 10 years to 18 months, user labels/tags for adoption reporting, and updated weekly export fields for Visit Diagnosis and CDI Query Engine activity. Maine Health and Children's Hospital of Philadelphia cited as using pre-visit summaries. UC Irvine Health and Dayton Children's Hospital cited as Local Pathways design partners. At Abridge's annual customer event The Conversation in San Diego, Rao demoed an agentic AI assistant that coordinates work across fragmented systems - entering registry data, calling pharmacies, navigating payer portals for prior auths, and scheduling follow-ups - live in early environments with select partners.",
       "url": "https://www.abridge.com/platform/assistant"
     },
     {
@@ -586,9 +586,32 @@
       "date": "Nov 29, 2026",
       "url": "https://case-studies.ai/case-studies/document-intelligence/DI-085-ambient-clinical-documentation-adventist-health/",
       "new": false
+    },
+    {
+      "name": "EBSCO Clinical Decisions / DynaMed",
+      "type": "Content · DynaMed clinical decision support content for Abridge Assistant",
+      "date": "Dec 15, 2026",
+      "url": "https://www.linkedin.com/posts/ebsco-cd_dynamed-abridge-clinicaldecisionsupport-activity-7538663359039074304-SY6Z",
+      "new": false
     }
   ],
   "research": [
+    {
+      "title": "JAMIA: Rapid Comparative Evaluation of Abridge and Nabla at OHSU",
+      "type": "Peer-reviewed comparative study",
+      "date": "Nov 24, 2026",
+      "finding": "In a 90-day cluster randomized crossover comparison at Oregon Health & Science University, 100 providers used both Abridge and Nabla across 16,479 encounters. Both achieved 76% note element accuracy in simulated encounters. Abridge had higher usability scores (78.5 vs 73), lower speech recognition error rates, and was preferred 3-to-1 by clinicians. 95% of patients were neutral or positive. Scribes were used in 35.7% of visits; total EHR time decreased ~5 minutes/day.",
+      "caveat": "Simulated encounters for accuracy, not real clinical notes. One author affiliated with Talkiatry. No psychiatric encounters tested.",
+      "url": "https://doi.org/10.1093/jamia/ocag192"
+    },
+    {
+      "title": "JAMIA: Longitudinal Effects of Ambient AI Scribe Use at WashU/BJC (150-Day Study)",
+      "type": "Peer-reviewed quasi-experimental study",
+      "date": "2026",
+      "finding": "A 150-day quasi-experimental study followed 220 primary care clinicians from 36 clinics at WashU Medicine/BJC Health across 314,845 encounters. Note writing time fell 7% on first access and 16% by day 150. Pajama time was 19% lower by day 150, time outside scheduled hours 13% lower, and work RVUs 2% higher. Same-day note closure rose 5% initially but returned to baseline. Gains grew over months rather than appearing on day one.",
+      "caveat": "One author is an unpaid advisor on Abridge's research steering committee. Primary care only; no inpatient or specialty settings.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42893542/"
+    },
     {
       "title": "KLAS Ambient AI 2026: A High-Performing Market Shifts",
       "type": "Market evaluation",
@@ -663,6 +686,24 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-16",
+      "cat": "Research",
+      "title": "JAMIA: Abridge Preferred 3-to-1 Over Nabla in OHSU Head-to-Head Evaluation",
+      "desc": "A study published in JAMIA on Nov 24 and shared by Abridge on Dec 16 compared Abridge and Nabla among 100 providers over 90 days at Oregon Health & Science University across 16,479 encounters. Both tools achieved 76% note element accuracy in simulated encounters, but Abridge had higher usability scores (78.5 vs 73), lower speech recognition error rates, and was preferred 3-to-1 by clinicians. 95% of patients were neutral or positive. Scribes were used in 35.7% of visits, and total EHR time decreased ~5 minutes/day. The study is one of the few to compare two commercial scribes head-to-head within the same health system.",
+      "src": "JAMIA / Clinical AI Weekly",
+      "url": "https://doi.org/10.1093/jamia/ocag192",
+      "new": true
+    },
+    {
+      "date": "2026-12-15",
+      "cat": "Partnership",
+      "title": "Abridge Adds DynaMed from EBSCO Clinical Decisions to Abridge Assistant Sources",
+      "desc": "Abridge announced that DynaMed from EBSCO Clinical Decisions is now part of the evidence sources the Abridge Assistant draws on for clinical decision support. EBSCO confirmed the partnership on LinkedIn, describing DynaMed's rigorously reviewed, continuously updated clinical content combined with Abridge's context-aware AI capabilities. DynaMed joins existing sources including UpToDate, NEJM, JAMA Network, Cochrane, ADA, AAFP, Neurology, and JCO.",
+      "src": "Abridge / EBSCO",
+      "url": "https://www.linkedin.com/posts/ebsco-cd_dynamed-abridge-clinicaldecisionsupport-activity-7538663359039074304-SY6Z",
+      "new": true
+    },
     {
       "date": "2026-12-16",
       "cat": "Product",
@@ -741,8 +782,7 @@
       "title": "The Inference: Dayton Children's Lawsuit Meets Abridge at 120 Million Encounters",
       "desc": "The Inference reports the Dayton Children's class action (filed Nov 20) alongside a new milestone: Abridge says it will support more than 120 million patient encounters this year across 300+ health systems, carrying a $6.69B private valuation. The article notes the suit's deletion remedy - ordering destruction of recordings, transcripts, and all derived data - is the clause every hospital buyer will now negotiate. It also cites Menlo Ventures data showing ambient scribing grew only 1.6x year-over-year while clinical copilots grew 5.5x, framing the legal risk as hitting the slowest-growing segment of healthcare AI.",
       "src": "The Inference",
-      "url": "https://theinference.org/article/mother-sues-dayton-children-s-over-abridge-recordings-as-the-ai-scribe-scales-to-120-million-encounters",
-      "new": true
+      "url": "https://theinference.org/article/mother-sues-dayton-children-s-over-abridge-recordings-as-the-ai-scribe-scales-to-120-million-encounters"
     },
     {
       "date": "2026-11-30",
@@ -750,8 +790,7 @@
       "title": "MedCity News: Health Systems Face Legal Challenges in Training AI Models",
       "desc": "MedCity News surveys the wave of class-action lawsuits against health systems using ambient AI scribes, including Allegheny Health Network/Highmark and Dayton Children's Hospital, both involving Abridge recordings. The article frames patient consent and privacy as the central legal battleground: recorded conversations shared with outside vendors like Abridge for model training raise wiretapping and HIPAA-adjacent claims. The piece signals that legal risk is now a category-level issue for ambient AI deployments, not a single-vendor problem.",
       "src": "MedCity News",
-      "url": "https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/",
-      "new": true
+      "url": "https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/"
     },
     {
       "date": "2026-12-03",
@@ -802,8 +841,7 @@
       "title": "Adventist Health Skips Pilot, Lets Clinicians Self-Nominate for Abridge Ambient AI",
       "desc": "A third-party case study on case-studies.ai reports that Adventist Health skipped the pilot phase and allowed clinicians to nominate themselves for Abridge's ambient AI scribe, which drafts visit notes clinicians send to the EHR with one click. The self-nomination model contrasts with Abridge's typical enterprise wave-based deployment. The case study is the first public confirmation that Adventist Health is an Abridge customer.",
       "src": "case-studies.ai",
-      "url": "https://case-studies.ai/case-studies/document-intelligence/DI-085-ambient-clinical-documentation-adventist-health/",
-      "new": true
+      "url": "https://case-studies.ai/case-studies/document-intelligence/DI-085-ambient-clinical-documentation-adventist-health/"
     },
     {
       "date": "2026-11-24",
@@ -1900,7 +1938,23 @@
     {
       "name": "BusinessWire - KLAS Names Abridge #1 Best in KLAS for Ambient AI in RCM for Second Year (Feb 4, 2026)",
       "url": "https://www.businesswire.com/news/home/20260204158436/en/KLAS-Names-Abridge-1-Market-Leader-for-Ambient-AI-in-Revenue-Cycle-Management-for-Second-Year-in-a-Row"
+    },
+    {
+      "name": "JAMIA - OHSU Abridge vs Nabla comparative evaluation (Nov 24, 2026)",
+      "url": "https://doi.org/10.1093/jamia/ocag192"
+    },
+    {
+      "name": "Clinical AI Weekly - Abridge vs Nabla head-to-head analysis (Nov 30, 2026)",
+      "url": "https://www.clinicalaiweekly.com/blog/abridge-vs-nabla-head-to-head-100-clinicians"
+    },
+    {
+      "name": "JAMIA - WashU/BJC longitudinal ambient AI scribe study (2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42893542/"
+    },
+    {
+      "name": "EBSCO Clinical Decisions / LinkedIn - DynaMed added to Abridge Assistant (Dec 15, 2026)",
+      "url": "https://www.linkedin.com/posts/ebsco-cd_dynamed-abridge-clinicaldecisionsupport-activity-7538663359039074304-SY6Z"
     }
   ],
-  "updated": "2026-12-17"
+  "updated": "2026-12-19"
 }

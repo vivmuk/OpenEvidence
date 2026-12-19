@@ -99,5 +99,9 @@ var abridgeSourcesData = [
   {name:"Steamboat Pilot - UCHealth clinicians use Abridge for patient-focused care (Dec 14, 2026)",url:"https://www.steamboatpilot.com/news/weekly-wellness-note-taking-tool-helps-providers-spend-more-time-focused-on-patients/"},
   {name:"HLTH Insights - Abridge Adds Desktop Dictation to Its Ambient AI Platform (Dec 16, 2026)",url:"https://hlth.com/insights/news/abridge-adds-desktop-dictation-to-its-ambient-ai-platform"},
   {name:"Fierce Healthcare - Abridge teams with Availity for real-time prior auth at JPM26 (Jan 12, 2026)",url:"https://www.fiercehealthcare.com/ai-and-machine-learning/jpm26-abridge-teams-availity-scale-real-time-prior-authorization"},
-  {name:"BusinessWire - KLAS Names Abridge #1 Best in KLAS for Ambient AI in RCM for Second Year (Feb 4, 2026)",url:"https://www.businesswire.com/news/home/20260204158436/en/KLAS-Names-Abridge-1-Market-Leader-for-Ambient-AI-in-Revenue-Cycle-Management-for-Second-Year-in-a-Row"}
+  {name:"BusinessWire - KLAS Names Abridge #1 Best in KLAS for Ambient AI in RCM for Second Year (Feb 4, 2026)",url:"https://www.businesswire.com/news/home/20260204158436/en/KLAS-Names-Abridge-1-Market-Leader-for-Ambient-AI-in-Revenue-Cycle-Management-for-Second-Year-in-a-Row"},
+  {name:"JAMIA - OHSU Abridge vs Nabla comparative evaluation (Nov 24, 2026)",url:"https://doi.org/10.1093/jamia/ocag192"},
+  {name:"Clinical AI Weekly - Abridge vs Nabla head-to-head analysis (Nov 30, 2026)",url:"https://www.clinicalaiweekly.com/blog/abridge-vs-nabla-head-to-head-100-clinicians"},
+  {name:"JAMIA - WashU/BJC longitudinal ambient AI scribe study (2026)",url:"https://pubmed.ncbi.nlm.nih.gov/42893542/"},
+  {name:"EBSCO Clinical Decisions / LinkedIn - DynaMed added to Abridge Assistant (Dec 15, 2026)",url:"https://www.linkedin.com/posts/ebsco-cd_dynamed-abridge-clinicaldecisionsupport-activity-7538663359039074304-SY6Z"}
 ];

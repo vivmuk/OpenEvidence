@@ -1,6 +1,22 @@
 // Independent evaluation and research relevant to Abridge and ambient clinical AI.
 var abridgeResearchData = [
   {
+    title:"JAMIA: Rapid Comparative Evaluation of Abridge and Nabla at OHSU",
+    type:"Peer-reviewed comparative study",
+    date:"Nov 24, 2026",
+    finding:"In a 90-day cluster randomized crossover comparison at Oregon Health & Science University, 100 providers used both Abridge and Nabla across 16,479 encounters. Both achieved 76% note element accuracy in simulated encounters. Abridge had higher usability scores (78.5 vs 73), lower speech recognition error rates, and was preferred 3-to-1 by clinicians. 95% of patients were neutral or positive. Scribes were used in 35.7% of visits; total EHR time decreased ~5 minutes/day.",
+    caveat:"Simulated encounters for accuracy, not real clinical notes. One author affiliated with Talkiatry. No psychiatric encounters tested.",
+    url:"https://doi.org/10.1093/jamia/ocag192"
+  },
+  {
+    title:"JAMIA: Longitudinal Effects of Ambient AI Scribe Use at WashU/BJC (150-Day Study)",
+    type:"Peer-reviewed quasi-experimental study",
+    date:"2026",
+    finding:"A 150-day quasi-experimental study followed 220 primary care clinicians from 36 clinics at WashU Medicine/BJC Health across 314,845 encounters. Note writing time fell 7% on first access and 16% by day 150. Pajama time was 19% lower by day 150, time outside scheduled hours 13% lower, and work RVUs 2% higher. Same-day note closure rose 5% initially but returned to baseline. Gains grew over months rather than appearing on day one.",
+    caveat:"One author is an unpaid advisor on Abridge's research steering committee. Primary care only; no inpatient or specialty settings.",
+    url:"https://pubmed.ncbi.nlm.nih.gov/42893542/"
+  },
+  {
     title:"KLAS Ambient AI 2026: A High-Performing Market Shifts",
     type:"Market evaluation",
     date:"2026",
