@@ -1,4 +1,5 @@
 var phaSourcesData = [
+  {name:"Communications Medicine - ChatGPT model versions care-seeking advice accuracy (Feb 25, 2026)", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC13031804/"},
   {name:"Nature Medicine - ChatGPT Health performance in a structured test of triage recommendations (Feb 2026)", url:"https://www.nature.com/articles/s41591-026-04297-7"},
   {name:"News-Medical.net - ChatGPT Health fails critical emergency and suicide safety tests (Feb 24, 2026)", url:"https://www.news-medical.net/news/20260224/ChatGPT-Health-fails-critical-emergency-and-suicide-safety-tests.aspx"},
   {name:"JMIR Formative Research - Verily PHA analytical validation study (Aug 19, 2026)", url:"https://doi.org/10.2196/103419"},
