@@ -1481,3 +1481,92 @@ tbody a:hover { text-decoration: underline; }
   .oe-chat-panel { width: calc(100vw - 24px); height: min(560px, calc(100vh - 100px)); }
   .oe-chat-chip-title { max-width: 150px; }
 }
+
+/* =====================================================================
+   UI REVAMP 2026-12 — MOTION LAYER
+   Palette and typography are FROZEN. This block adds timing tokens and
+   cross-document view transitions only. No new colour or font family.
+   ===================================================================== */
+
+:root {
+  --oe-dur-1: 120ms;   /* hover, focus, chip */
+  --oe-dur-2: 200ms;   /* popover, drawer, list reflow */
+  --oe-dur-3: 280ms;   /* cross-document page transition */
+  --oe-ease: cubic-bezier(.2, .0, .0, 1);
+  --oe-ease-exit: cubic-bezier(.4, 0, 1, 1);
+}
+
+/* @view-transition must sit at the stylesheet top level; it is NOT valid
+   inside @media. Reduced motion is handled by neutralising the animations
+   below rather than by omitting the at-rule. */
+@view-transition { navigation: auto; }
+
+.oe-sidebar { view-transition-name: oe-sidebar; }
+.oe-main    { view-transition-name: oe-main; }
+
+/* Chrome stays put; only the main column animates. */
+::view-transition-group(oe-sidebar) { animation: none; }
+
+::view-transition-old(oe-main) {
+  animation: oe-fade-out var(--oe-dur-2) var(--oe-ease-exit) both;
+}
+::view-transition-new(oe-main) {
+  animation: oe-rise-in var(--oe-dur-3) var(--oe-ease) both;
+}
+
+@keyframes oe-fade-out { to { opacity: 0; } }
+@keyframes oe-rise-in  { from { opacity: 0; transform: translateY(8px); } }
+
+/* Back navigation travels the other way. */
+html:active-view-transition-type(back) ::view-transition-new(oe-main) {
+  animation-name: oe-rise-in-back;
+}
+@keyframes oe-rise-in-back { from { opacity: 0; transform: translateY(-8px); } }
+
+/* In-page region swaps (filters, sorts) animate instead of snapping. */
+::view-transition-old(oe-swap) { animation: oe-fade-out var(--oe-dur-1) var(--oe-ease-exit) both; }
+::view-transition-new(oe-swap) { animation: oe-rise-in var(--oe-dur-2) var(--oe-ease) both; }
+
+/* Long lists stay smooth without changing what is in the DOM. */
+.oe-cv {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 320px;
+}
+@media print { .oe-cv { content-visibility: visible; } }
+
+/* Reading progress, driven by scroll position rather than a JS listener. */
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .oe-progress {
+      position: fixed; top: 0; left: 0; height: 2px; z-index: 150;
+      background: var(--oe-orange);
+      transform-origin: 0 50%;
+      animation: oe-progress-grow linear both;
+      animation-timeline: scroll(root block);
+    }
+  }
+}
+@keyframes oe-progress-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* Focus rings, so keyboard navigation is visible everywhere. */
+:is(a, button, summary, input, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--oe-orange);
+  outline-offset: 2px;
+  border-radius: var(--oe-radius);
+}
+
+/* Reduced motion: state changes still happen, they just apply instantly.
+   The progress bar and sticky headers are exempt because they convey
+   position and layout rather than decoration. */
+@media (prefers-reduced-motion: reduce) {
+  :root { --oe-dur-1: 0ms; --oe-dur-2: 0ms; --oe-dur-3: 0ms; }
+  *, *::before, *::after {
+    animation-duration: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) { animation: none !important; }
+}

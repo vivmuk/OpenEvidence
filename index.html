@@ -5,13 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OpenEvidence Insights - Dashboard</title>
 <meta name="description" content="Comprehensive tracking of OpenEvidence platform: partnerships, products, funding, adoption metrics, competitor landscape, and tech stack.">
+<script>
+// Apply the stored theme before first paint so there is no flash.
+(function () {
+  try {
+    var t = localStorage.getItem('oe-theme');
+    if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {}
+})();
+</script>
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="home.css">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script type="speculationrules">
+{
+  "prefetch": [{
+    "where": { "and": [
+      { "href_matches": "*.html", "relative_to": "document" },
+      { "not": { "selector_matches": "[data-no-prefetch]" } }
+    ]},
+    "eagerness": "conservative"
+  }],
+  "prerender": [{
+    "where": { "selector_matches": ".nav-links a, .oe-dir-tile" },
+    "eagerness": "moderate"
+  }]
+}
+</script>
 </head>
 <body>
 <div class="sidebar-overlay" id="sidebarOverlay" role="presentation" aria-hidden="true" onclick="toggleSidebar()"></div>
-<div class="sidebar" id="sidebar">
+<div class="sidebar oe-sidebar" id="sidebar">
   <div class="brand"><span class="brand-dot"></span> OpenEvidence Insights</div>
   <div class="nav-links">
     <a href="./" class="active">📊 Overview</a>
@@ -37,147 +62,107 @@
   </div>
   <div class="sidebar-footer">
     <button class="theme-toggle" aria-pressed="false" onclick="toggleTheme()">☀ Light Mode</button>
-    <div class="updated-info">Updated: Dec 15, 2026</div>
+    <div class="updated-info" data-freshness-source="derived">Data date unknown</div>
   </div>
 </div>
-<div class="main-content">
+<div class="main-content oe-main">
   <button id="hamburger" class="hamburger" aria-label="Open navigation menu" aria-expanded="false" onclick="toggleSidebar()">☰</button>
+  <div class="oe-progress" aria-hidden="true"></div>
 
-  <div class="hero container">
-    <h1>Open<span class="accent">Evidence</span> Insights</h1>
-    <p>Comprehensive tracking of the fastest-growing medical AI platform in history.</p>
-    <p>Partnerships, products, funding, adoption metrics, competitor landscape & tech stack.</p>
-    <p class="updated">Last updated: December 15, 2026</p>
-  </div>
-
-  <!-- TOP SIGNALS (materiality-ranked, from data/signals.js) -->
   <div class="container">
-    <section class="signal-feed" id="signalFeed" data-limit="8"></section>
-  </div>
-
-  <!-- WHATS NEW BANNER (data-driven from data/whatsNew.js) -->
-  <div class="container">
-    <div class="whats-new" id="whatsNew">
-      <button class="wn-dismiss" aria-label="Dismiss updates panel" onclick="document.getElementById('whatsNew').style.display='none'">✕</button>
-      <div id="whatsNewContent"></div>
+    <div class="hero oe-hero">
+      <h1>Open<span class="accent">Evidence</span> Insights</h1>
+      <p>Tracking the fastest-growing medical AI platform in history: partnerships, products, funding, adoption, competitors and tech stack.</p>
+      <p class="oe-fresh"><span class="freshness-dot"></span><span id="oeFreshLine">Deriving data date…</span></p>
     </div>
-  </div>
 
-  <!-- STATS GRID -->
-  <div class="container">
-    <div class="stats-grid">
-      <div class="stat-card" data-stat="valuation">
-        <div class="value">$15B</div>
-        <div class="label">Valuation</div>
-        <div class="sub">Sep 2026 · <a href="https://www.forbes.com/sites/saibala/2026/09/30/openevidence-confirms-it-has-raised-an-additional-250-million-at-a-15-billion-valuation/" target="_blank">Forbes</a></div>
+    <!-- 1. LATEST UPDATES — the top slot. Recency-ranked, grouped by day. -->
+    <section class="oe-latest" id="whatsNew" aria-labelledby="oeLatestH">
+      <div class="oe-latest-head">
+        <h2 id="oeLatestH">Latest updates</h2>
+        <span class="oe-latest-count" id="oeLatestCount"></span>
       </div>
-      <div class="stat-card" data-stat="physician_adoption">
-        <div class="value">65%</div>
-        <div class="label">US Physicians</div>
-        <div class="sub">~650K clinicians · <a href="https://www.ajmc.com/view/oneoncology-partners-with-openevidence-to-give-physicians-access-within-clinical-workflows" target="_blank">AJMC</a></div>
-      </div>
-      <div class="stat-card" data-stat="consultations">
-        <div class="value">42M</div>
-        <div class="label">Monthly Consultations</div>
-        <div class="sub">Aug 2026 · <a href="https://x.com/NeoAIForecast/status/2102712078985482436" target="_blank">x.com</a></div>
-      </div>
-      <div class="stat-card" data-stat="revenue">
-        <div class="value">$300M</div>
-        <div class="label">Annualized Revenue</div>
-        <div class="sub">Sep 2026 · <a href="https://sacra.com/c/openevidence/" target="_blank">Sacra</a></div>
-      </div>
-      <div class="stat-card" data-stat="total_funding">
-        <div class="value">$1B</div>
-        <div class="label">Total Funding</div>
-        <div class="sub">Cumulative · <a href="https://sacra.com/c/openevidence/" target="_blank">Sacra</a></div>
-      </div>
-      <div class="stat-card">
-        <div class="value">10K+</div>
-        <div class="label">Hospitals</div>
-        <div class="sub">Nationwide · <a href="https://www.prnewswire.com/news-releases/openevidence-the-fastest-growing-application-for-physicians-in-history-announces-210-million-round-at-3-5-billion-valuation-302505806.html" target="_blank">PRNewswire</a></div>
-      </div>
-      <div class="stat-card">
-        <div class="value" data-count="partners">57</div>
-        <div class="label">Partners Tracked</div>
-        <div class="sub"><a href="https://www.openevidence.com" target="_blank">OpenEvidence.com</a></div>
-      </div>
-      <div class="stat-card">
-        <div class="value">123</div>
-        <div class="label">Employees</div>
-        <div class="sub"><a href="https://www.linkedin.com/company/openevidence/" target="_blank">LinkedIn</a></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- LATEST USAGE (published in the Oct 2026 pharma platform panel) -->
-  <div class="container">
-    <section id="usage">
-      <h2>Latest <span class="accent">Usage</span></h2>
-      <p class="section-sub">Clinician engagement and query volume as published in OpenEvidence's October 2026 pharma platform panel. Data as of October 14, 2026. Counts are reproduced as published; the percentage-of-base labels on the source slide did not reconcile with the counts, so they are omitted.</p>
-      <div class="stats-grid">
-        <div class="stat-card" data-stat="clinicians_weekly">
-          <div class="value">690K</div>
-          <div class="label">Weekly Active Clinicians</div>
-          <div class="sub">Oct 2026</div>
-        </div>
-        <div class="stat-card" data-stat="clinicians_monthly">
-          <div class="value">866K</div>
-          <div class="label">Monthly Active Clinicians</div>
-          <div class="sub">Oct 2026</div>
-        </div>
-        <div class="stat-card" data-stat="queries_24h">
-          <div class="value">1.9M</div>
-          <div class="label">Queries / Last 24h</div>
-          <div class="sub">Oct 2026</div>
-        </div>
-        <div class="stat-card" data-stat="queries_7d">
-          <div class="value">12M</div>
-          <div class="label">Queries / Last 7 Days</div>
-          <div class="sub">Oct 2026</div>
-        </div>
-        <div class="stat-card" data-stat="queries_30d">
-          <div class="value">46.5M</div>
-          <div class="label">Queries / Last 30 Days</div>
-          <div class="sub">Oct 2026</div>
-        </div>
-      </div>
+      <p class="oe-latest-sub">Newest first, straight from the tracker runs. Everything below is derived from the data files — no date here is typed in by hand.</p>
+      <div id="whatsNewContent" data-region="latest-updates" data-source="whatsNewData"></div>
     </section>
-  </div>
 
-  <!-- METRICS / CHARTS -->
-  <section id="metrics">
-    <div class="container">
+    <!-- 2. KPI ROW -->
+    <section aria-label="Key figures">
+      <div class="oe-kpis" id="oeKpis" data-region="kpis" data-source="derived"></div>
+    </section>
+
+    <!-- 3. LATEST ACROSS THE SITE -->
+    <section class="oe-recency" aria-labelledby="oeRecH">
+      <div class="oe-sec-head">
+        <h2 id="oeRecH">Latest across the <span class="accent">site</span></h2>
+        <span class="oe-sec-note" id="oeRecNote"></span>
+      </div>
+      <div class="oe-recency-sources" id="oeRecSources"></div>
+      <ul class="oe-rec-list" id="oeRecList" data-region="latest-across-site" data-source="merged"></ul>
+    </section>
+
+    <!-- 4. DIRECTORY — every page, with a live record count -->
+    <section class="oe-dir" aria-labelledby="oeDirH">
+      <div class="oe-sec-head">
+        <h2 id="oeDirH">Every <span class="accent">page</span></h2>
+        <span class="oe-sec-note">Counts load as each data file arrives.</span>
+      </div>
+      <div id="oeDirectory" data-region="directory" data-source="registry"></div>
+    </section>
+
+    <!-- 5. CHARTS (existing canvases and bindings, unchanged) -->
+    <section id="metrics">
       <h2>Adoption <span class="accent">Metrics</span></h2>
       <p class="section-sub">Physician growth, consultation volume, revenue trajectory, and valuation - sourced from Sacra, PRNewswire, Forbes, and Wikipedia.</p>
       <div class="charts-grid">
         <div class="chart-container">
           <h3>Monthly Consultations Over Time</h3>
-          <p class="chart-sub"><span data-series-sub="consultations">From 358K/month (Jul 2024) to 42M/month (Aug 2026)</span> · <a href="https://sacra.com/c/openevidence/" target="_blank">Sacra</a></p>
+          <p class="chart-sub"><span data-series-sub="consultations">From 358K/month (Jul 2024) to 42M/month (Aug 2026)</span> · <a href="https://sacra.com/c/openevidence/" target="_blank" rel="noopener">Sacra</a></p>
           <div class="chart-wrapper"><canvas id="chartConsultations"></canvas></div>
         </div>
         <div class="chart-container">
           <h3>Registered Physicians Over Time</h3>
-          <p class="chart-sub"><span data-series-sub="physicians">From 358K to 1.12M registered physicians</span> · <a href="https://sacra.com/c/openevidence/" target="_blank">Sacra</a></p>
+          <p class="chart-sub"><span data-series-sub="physicians">From 358K to 1.12M registered physicians</span> · <a href="https://sacra.com/c/openevidence/" target="_blank" rel="noopener">Sacra</a></p>
           <div class="chart-wrapper"><canvas id="chartPhysicians"></canvas></div>
         </div>
         <div class="chart-container">
           <h3>Valuation Growth ($B)</h3>
-          <p class="chart-sub"><span data-series-sub="valuation_b">$1B → $15B</span> · <a href="https://www.forbes.com/sites/saibala/2026/09/30/openevidence-confirms-it-has-raised-an-additional-250-million-at-a-15-billion-valuation/" target="_blank">Forbes</a></p>
+          <p class="chart-sub"><span data-series-sub="valuation_b">$1B → $15B</span> · <a href="https://www.forbes.com/sites/saibala/2026/09/30/openevidence-confirms-it-has-raised-an-additional-250-million-at-a-15-billion-valuation/" target="_blank" rel="noopener">Forbes</a></p>
           <div class="chart-wrapper"><canvas id="chartValuation"></canvas></div>
         </div>
         <div class="chart-container">
           <h3>Annualized Revenue ($M)</h3>
-          <p class="chart-sub"><span data-series-sub="revenue_m">$7.9M → $300M annualized</span> · <a href="https://sacra.com/c/openevidence/" target="_blank">Sacra</a></p>
+          <p class="chart-sub"><span data-series-sub="revenue_m">$7.9M → $300M annualized</span> · <a href="https://sacra.com/c/openevidence/" target="_blank" rel="noopener">Sacra</a></p>
           <div class="chart-wrapper"><canvas id="chartRevenue"></canvas></div>
         </div>
         <div class="chart-container" style="grid-column: 1 / -1;">
           <h3>Total Funding Raised ($M)</h3>
-          <p class="chart-sub"><span data-series-sub="funding_m">Cumulative funding across 4 rounds</span> · <a href="https://sacra.com/c/openevidence/" target="_blank">Sacra</a></p>
+          <p class="chart-sub"><span data-series-sub="funding_m">Cumulative funding across 4 rounds</span> · <a href="https://sacra.com/c/openevidence/" target="_blank" rel="noopener">Sacra</a></p>
           <div class="chart-wrapper"><canvas id="chartFunding"></canvas></div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- 6. TOP SIGNALS — demoted below the fold, kept, and honest about age -->
+    <details class="oe-fold" id="oeSignalsFold">
+      <summary>
+        <span class="oe-fold-title">Top <span class="accent">Signals</span></span>
+        <span class="oe-fold-note" id="oeSignalsNote">Ranked by materiality, not recency.</span>
+      </summary>
+      <div class="oe-fold-body">
+        <section class="signal-feed" id="signalFeed" data-limit="8"></section>
+      </div>
+    </details>
+
+    <!-- 7. UPDATES ARCHIVE — every whatsNew record renders here -->
+    <section class="oe-archive" id="oeArchiveWrap" aria-labelledby="oeArchH">
+      <div class="oe-sec-head">
+        <h2 id="oeArchH">Updates <span class="accent">archive</span></h2>
+        <span class="oe-sec-note" id="oeArchiveCount"></span>
+      </div>
+      <div id="oeArchive" data-region="updates-archive" data-source="whatsNewData"></div>
+    </section>
+  </div>
 </div>
 
 <script src="data/signals.js"></script>
@@ -186,60 +171,490 @@
 <script src="chat.js" defer></script>
 <script src="data/whatsNew.js"></script>
 <script>
+/* ---------------------------------------------------------------------
+   LATEST UPDATES RENDERER
+   SELF-CONTAINED ON PURPOSE. The render guard extracts only this one
+   function and runs it in a VM without shared.js, so it cannot reach
+   oeEsc / oeParseDate / oeSortByRecency. The local helpers below are what
+   the guard exercises, and the browser runs the same logic.
+   Two things this file must never contain, or the guard mis-extracts:
+   the function signature followed by an opening brace anywhere in a
+   comment, and any inner block closed at column zero.
+   --------------------------------------------------------------------- */
 function renderWhatsNew() {
-  var el = document.getElementById('whatsNewContent');
-  if (!el || typeof whatsNewData === 'undefined' || !whatsNewData.length) return;
-  var html = '';
+  var MONTHS = { jan:1, feb:2, mar:3, apr:4, may:5, jun:6, jul:7, aug:8, sep:9, oct:10, nov:11, dec:12 };
+  var NAMES = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 
-  // Normalise whatever shape data/whatsNew.js is in to a list of batches.
-  //
-  // The file has been written two ways: a flat array of
-  // {date, category, title, desc} entries (what the tracker jobs write) and
-  // an older array of {date, updated, items:[...]} batches. The renderer
-  // only understood the batch shape, so when a tracker rewrote the file in
-  // the flat shape the panel threw on batch.items.forEach and rendered
-  // EMPTY - the What's New modal on the homepage was silently blank while
-  // the data looked fine. Handle both, and group flat entries by date so the
-  // heading still reads like a batch.
-  var batches = [];
-  whatsNewData.forEach(function(entry) {
-    if (!entry) return;
-    if (entry.items && entry.items.length) {
-      batches.push({ date: entry.date, updated: entry.updated, items: entry.items });
-      return;
-    }
-    var item = { cat: entry.category || entry.cat || '',
-                 title: entry.title || '', desc: entry.desc || '' };
-    var last = batches[batches.length - 1];
-    if (last && !last.updated && last.date === entry.date) {
-      last.items.push(item);
-    } else {
-      batches.push({ date: entry.date, updated: null, items: [item] });
-    }
-  });
+  var esc = function (s) {
+    if (s === null || s === undefined) return '';
+    return String(s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  };
 
-  batches.forEach(function(batch) {
-    html += '<h3>✦ What\'s New - ' + batch.date + '</h3>';
-    if (batch.updated) {
-      html += '<div class="wn-date">Updated ' + batch.date + ' · ' + batch.updated + '</div>';
+  var daysIn = function (y, m) { return new Date(y, m, 0).getDate(); };
+
+  var parse = function (str) {
+    if (str === null || str === undefined) return null;
+    var s = String(str).trim();
+    if (!s) return null;
+    var y, m, d, prec = 'day', mm;
+
+    mm = s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
+    if (mm) { y = +mm[1]; m = +mm[2]; d = +mm[3]; }
+
+    if (y === undefined) {
+      mm = s.match(/^([A-Za-z]{3,9})\.?\s+(\d{1,2}),?\s+(\d{4})$/);
+      if (mm) {
+        m = MONTHS[mm[1].slice(0, 3).toLowerCase()];
+        d = +mm[2]; y = +mm[3];
+        if (!m) return null;
+      }
     }
-    html += '<div class="wn-grid">';
-    batch.items.forEach(function(item) {
-      html += '<div class="wn-item">';
-      html += '<div class="wn-cat">' + item.cat + '</div>';
-      html += '<div class="wn-title">' + item.title + '</div>';
-      html += '<div class="wn-desc">' + item.desc + '</div>';
-      html += '</div>';
+    if (y === undefined) {
+      mm = s.match(/^(\d{4})\s+([A-Za-z]{3,9})\.?\s+(\d{1,2})$/);
+      if (mm) {
+        m = MONTHS[mm[2].slice(0, 3).toLowerCase()];
+        y = +mm[1]; d = +mm[3];
+        if (!m) return null;
+      }
+    }
+    if (y === undefined) {
+      mm = s.match(/^(\d{4})\s+([A-Za-z]{3,9})$/);
+      if (mm) {
+        m = MONTHS[mm[2].slice(0, 3).toLowerCase()];
+        y = +mm[1]; d = 0; prec = 'month';
+        if (!m) return null;
+      }
+    }
+    if (y === undefined) {
+      mm = s.match(/^(\d{4})-(\d{1,2})$/);
+      if (mm) { y = +mm[1]; m = +mm[2]; d = 0; prec = 'month'; }
+    }
+    if (y === undefined) {
+      mm = s.match(/^([A-Za-z]{3,9})\.?,?\s+(\d{4})$/);
+      if (mm) {
+        m = MONTHS[mm[1].slice(0, 3).toLowerCase()];
+        y = +mm[2]; d = 0; prec = 'month';
+        if (!m) return null;
+      }
+    }
+    if (y === undefined) {
+      mm = s.match(/^(\d{4})$/);
+      if (mm) { y = +mm[1]; m = 0; d = 0; prec = 'year'; }
+    }
+    if (y === undefined) return null;
+    if (m < 0 || m > 12) return null;
+    if (prec === 'day' && (d < 1 || d > daysIn(y, m))) return null;
+    return { key: y * 10000 + m * 100 + d, y: y, m: m, d: d, precision: prec };
+  };
+
+  var fmt = function (p) {
+    if (!p) return '';
+    if (p.precision === 'year') return String(p.y);
+    if (p.precision === 'month') return NAMES[p.m - 1] + ' ' + p.y;
+    return NAMES[p.m - 1] + ' ' + p.d + ', ' + p.y;
+  };
+
+  // The render guard's element stub has no setAttribute, so every attribute
+  // write goes through this. In a browser it is a plain setAttribute.
+  var setAttr = function (el, k, v) {
+    if (el && typeof el.setAttribute === 'function') {
+      try { el.setAttribute(k, v); } catch (e) {}
+    }
+  };
+
+  var host = document.getElementById('whatsNewContent');
+  if (!host) return;
+  if (typeof whatsNewData === 'undefined' || !whatsNewData || !whatsNewData.length) {
+    setAttr(host, 'data-state', 'error');
+    setAttr(host, 'data-count', '0');
+    host.innerHTML = '<div class="oe-empty">Latest updates unavailable — <code>data/whatsNew.js</code> did not load.</div>';
+    return;
+  }
+
+  var decorated = [];
+  for (var i = 0; i < whatsNewData.length; i++) {
+    var e = whatsNewData[i];
+    if (!e) continue;
+    decorated.push({
+      rec: e,
+      p: parse(e.date),
+      i: i,
+      cat: e.category || e.cat || '',
+      title: e.title || '',
+      desc: e.desc || ''
     });
-    html += '</div>';
+  }
+  decorated.sort(function (a, b) {
+    var ak = a.p ? a.p.key : -1;
+    var bk = b.p ? b.p.key : -1;
+    if (ak !== bk) return bk - ak;
+    return a.i - b.i;
   });
-  el.innerHTML = html;
+
+  // Group by calendar day, newest first. Undated records are kept, never dropped.
+  var groups = [];
+  for (var j = 0; j < decorated.length; j++) {
+    var it = decorated[j];
+    var label = it.p ? fmt(it.p) : 'Undated';
+    var key = it.p ? it.p.key : -1;
+    var last = groups[groups.length - 1];
+    if (last && last.key === key && last.label === label) { last.items.push(it); }
+    else { groups.push({ key: key, label: label, items: [it] }); }
+  }
+
+  var BAND_GROUPS = 5;
+  var BAND_CARDS = 9;
+  var html = '';
+  var shown = 0;
+  for (var g = 0; g < groups.length && g < BAND_GROUPS && shown < BAND_CARDS; g++) {
+    var grp = groups[g];
+    html += '<div class="oe-day' + (g === 0 ? ' is-newest' : '') + '">';
+    html += '<div class="oe-day-label">' + esc(grp.label);
+    if (g === 0) html += ' <span class="oe-day-tag">NEWEST</span>';
+    html += '</div>';
+    html += '<div class="wn-grid">';
+    for (var k = 0; k < grp.items.length && shown < BAND_CARDS; k++) {
+      var card = grp.items[k];
+      html += '<div class="wn-item">';
+      html += '<div class="wn-cat">' + esc(card.cat) + '</div>';
+      html += '<div class="wn-title">' + esc(card.title) + '</div>';
+      html += '<div class="wn-desc">' + esc(card.desc) + '</div>';
+      html += '</div>';
+      shown++;
+    }
+    html += '</div></div>';
+  }
+
+  setAttr(host, 'data-region', 'latest-updates');
+  setAttr(host, 'data-source', 'whatsNewData');
+  setAttr(host, 'data-state', 'ok');
+  setAttr(host, 'data-count', String(shown));
+  host.innerHTML = html;
+
+  // Header count: records inside the 7 days ending at the newest date.
+  var newestKey = null;
+  for (var n = 0; n < decorated.length; n++) {
+    if (decorated[n].p && (newestKey === null || decorated[n].p.key > newestKey)) {
+      newestKey = decorated[n].p.key;
+    }
+  }
+  var countEl = document.getElementById('oeLatestCount');
+  if (countEl && newestKey !== null) {
+    var nd = new Date(Math.floor(newestKey / 10000), (Math.floor((newestKey % 10000) / 100) || 1) - 1, (newestKey % 100) || 1);
+    var floor = nd.getTime() - 6 * 86400000;
+    var week = 0;
+    for (var w = 0; w < decorated.length; w++) {
+      var pk = decorated[w].p ? decorated[w].p.key : null;
+      if (pk === null) continue;
+      var pd = new Date(Math.floor(pk / 10000), (Math.floor((pk % 10000) / 100) || 1) - 1, (pk % 100) || 1);
+      if (pd.getTime() >= floor && pd.getTime() <= nd.getTime()) week++;
+    }
+    countEl.textContent = week + ' in the last 7 days · ' + decorated.length + ' total';
+  }
+
+  // Archive: every record, grouped by month, so nothing is ever hidden.
+  var arch = document.getElementById('oeArchive');
+  if (arch) {
+    var months = [];
+    for (var a = 0; a < decorated.length; a++) {
+      var rec = decorated[a];
+      var mk = rec.p ? (rec.p.y * 100 + (rec.p.m || 1)) : -1;
+      var mlabel = rec.p ? (NAMES[(rec.p.m || 1) - 1] + ' ' + rec.p.y) : 'Undated';
+      var lm = months[months.length - 1];
+      if (lm && lm.key === mk) { lm.items.push(rec); }
+      else { months.push({ key: mk, label: mlabel, items: [rec] }); }
+    }
+    var ahtml = '';
+    for (var mi = 0; mi < months.length; mi++) {
+      ahtml += '<div class="oe-archive-month oe-cv"><h3>' + esc(months[mi].label) + '</h3>';
+      ahtml += '<ul class="oe-archive-list">';
+      for (var ai = 0; ai < months[mi].items.length; ai++) {
+        var ar = months[mi].items[ai];
+        ahtml += '<li class="oe-archive-item">';
+        ahtml += '<span class="oe-archive-date">' + esc(ar.p ? fmt(ar.p) : '—') + '</span>';
+        ahtml += '<span><span class="oe-archive-cat">' + esc(ar.cat) + '</span>';
+        ahtml += '<div class="oe-archive-title">' + esc(ar.title) + '</div>';
+        ahtml += '<div class="oe-archive-desc">' + esc(ar.desc) + '</div></span>';
+        ahtml += '</li>';
+      }
+      ahtml += '</ul></div>';
+    }
+    setAttr(arch, 'data-region', 'updates-archive');
+    setAttr(arch, 'data-source', 'whatsNewData');
+    setAttr(arch, 'data-state', 'ok');
+    setAttr(arch, 'data-count', String(decorated.length));
+    arch.innerHTML = ahtml;
+    var ac = document.getElementById('oeArchiveCount');
+    if (ac) ac.textContent = decorated.length + ' records';
+  }
 }
+
+/* ---------------------------------------------------------------------
+   Page registry: one entry per page. `globals` are the REAL names audited
+   from data/*.js — publishers is `const PUBLISHERS`, not publishersData.
+   --------------------------------------------------------------------- */
+var OE_REGISTRY = [
+  { group: 'Overview', name: 'Overview', href: './', globals: ['whatsNewData'], files: ['data/whatsNew.js'], dateField: 'date' },
+  { group: 'Activity', name: 'Timeline', href: 'timeline', globals: ['timelineData'], files: ['data/timeline.js'], dateField: 'date' },
+  { group: 'Activity', name: 'Partnerships', href: 'partnerships', globals: ['partnersData'], files: ['data/partners.js'], dateField: 'date' },
+  { group: 'Activity', name: 'Publications', href: 'publications', globals: ['publicationsData'], files: ['data/publications.js'], dateField: 'date' },
+  { group: 'Activity', name: 'Global Landscape', href: 'global', globals: ['globalTimelineData'], files: ['data/globalTimeline.js'], dateField: 'date' },
+  { group: 'Company', name: 'Products', href: 'products', globals: ['productsData'], files: ['data/products.js'], dateField: null },
+  { group: 'Company', name: 'Features', href: 'features', globals: ['oeFeaturesData'], files: ['data/oeFeatures.js'], dateField: null },
+  { group: 'Company', name: 'Tech Stack', href: 'tech', globals: [], files: [], dateField: null, reference: true },
+  { group: 'Company', name: 'Model Stack', href: 'models', globals: ['modelStackData'], files: ['data/modelStack.js'], dateField: 'asOf' },
+  { group: 'Company', name: 'Funding', href: 'funding', globals: [], files: [], dateField: null, reference: true },
+  { group: 'Market', name: 'Competitors', href: 'competitors', globals: ['competitorsData'], files: ['data/competitors.js'], dateField: 'firstSeen' },
+  { group: 'Market', name: 'Doximity Ask', href: 'doximity', globals: [], files: [], dateField: null, reference: true },
+  { group: 'Market', name: 'Abridge', href: 'abridge', globals: ['abridgeTimelineData'], files: ['data/abridgeTimeline.js'], dateField: 'date' },
+  { group: 'Market', name: 'Personal Health Agents', href: 'personal-health-agents', globals: ['phaTimelineData'], files: ['data/phaTimeline.js'], dateField: 'date' },
+  { group: 'Market', name: 'Pharma', href: 'pharma', globals: ['pharmaData'], files: ['data/pharma.js'], dateField: null },
+  { group: 'Market', name: 'Publishers', href: 'publishers', globals: ['PUBLISHERS'], files: ['data/publishers.js'], dateField: null },
+  { group: 'Evidence', name: 'Benchmarks', href: 'benchmarks', globals: ['benchmarksData'], files: ['data/benchmarks.js'], dateField: null },
+  { group: 'Evidence', name: 'SCT Benchmark', href: 'sct', globals: ['sctPublishedData', 'sctResultsData'], files: ['data/sctPublished.js', 'data/sctResults.js'], dateField: null },
+  { group: 'Reference', name: 'Future', href: 'future', globals: ['futureData'], files: ['data/future.js'], dateField: null },
+  { group: 'Reference', name: 'Sources', href: 'sources', globals: ['sourcesData'], files: ['data/sources.js'], dateField: null }
+];
+
+function oeTileHtml(t, state) {
+  var h = '<a class="oe-dir-tile" href="' + oeEsc(t.href) + '" data-oe-tile="' + oeEsc(t.href) + '">';
+  h += '<span class="oe-dir-name">' + oeEsc(t.name) + '</span>';
+  if (t.reference) {
+    h += '<div class="oe-dir-count is-pending">Reference</div>';
+    h += '<div class="oe-dir-meta"><span class="oe-dir-ref">no record list</span></div>';
+  } else if (state && state.count !== null && state.count !== undefined) {
+    h += '<div class="oe-dir-count">' + state.count + '</div>';
+    h += '<div class="oe-dir-meta">';
+    if (state.newest) h += '<span>newest ' + oeEsc(state.newest) + '</span>';
+    if (state.fresh) h += '<span class="oe-dir-new">● ' + state.fresh + ' new</span>';
+    h += '</div>';
+  } else {
+    h += '<div class="oe-dir-count is-pending">…</div>';
+    h += '<div class="oe-dir-meta"><span>loading</span></div>';
+  }
+  h += '</a>';
+  return h;
+}
+
+function oeRenderDirectory() {
+  var host = document.getElementById('oeDirectory');
+  if (!host) return;
+  var groups = [];
+  for (var i = 0; i < OE_REGISTRY.length; i++) {
+    var t = OE_REGISTRY[i];
+    var g = groups[groups.length - 1];
+    if (!g || g.name !== t.group) { g = { name: t.group, tiles: [] }; groups.push(g); }
+    g.tiles.push(t);
+  }
+  var html = '';
+  for (var gi = 0; gi < groups.length; gi++) {
+    html += '<div class="oe-dir-group"><h3>' + oeEsc(groups[gi].name) + '</h3>';
+    html += '<div class="oe-dir-grid">';
+    for (var ti = 0; ti < groups[gi].tiles.length; ti++) {
+      var tile = groups[gi].tiles[ti];
+      var state = null;
+      if (tile.reference) state = null;
+      else {
+        var total = 0, seen = false, newestKey = null, fresh = 0;
+        for (var k = 0; k < tile.globals.length; k++) {
+          var arr = oeGlobal(tile.globals[k]);
+          if (arr === undefined || arr === null) continue;
+          seen = true;
+          var list = Array.isArray(arr) ? arr : (arr.items || arr.data || []);
+          total += list.length;
+          for (var r = 0; r < list.length; r++) {
+            var rec = list[r];
+            if (!rec) continue;
+            if (rec.new === true && typeof oeIsNew === 'function' && oeIsNew(rec)) fresh++;
+            if (tile.dateField) {
+              var p = oeParseDate(rec[tile.dateField]);
+              if (p && (newestKey === null || p.key > newestKey)) newestKey = p.key;
+            }
+          }
+        }
+        if (seen) {
+          state = {
+            count: total,
+            newest: newestKey !== null ? oeFmtKey(newestKey) : '',
+            fresh: fresh
+          };
+        }
+      }
+      html += oeTileHtml(tile, state);
+    }
+    html += '</div></div>';
+  }
+  host.setAttribute('data-region', 'directory');
+  host.setAttribute('data-source', 'registry');
+  host.setAttribute('data-state', 'ok');
+  host.setAttribute('data-count', String(OE_REGISTRY.length));
+  host.innerHTML = html;
+}
+
+function oeRenderKpis() {
+  var host = document.getElementById('oeKpis');
+  if (!host) return;
+  var wn = (typeof whatsNewData !== 'undefined' && whatsNewData) ? whatsNewData : [];
+  var newestKey = oeLatestKey(wn, 'date');
+  var tiles = [];
+
+  tiles.push({
+    label: 'Latest update',
+    value: newestKey !== null ? oeFmtKey(newestKey) : '—',
+    delta: newestKey !== null ? oeAgeLabel(oeAgeDays(newestKey)) : 'source not loaded',
+    unknown: newestKey === null
+  });
+
+  var in7 = 0;
+  if (newestKey !== null) {
+    var newestDate = oeKeyToDate(newestKey);
+    var floor = newestDate.getTime() - 6 * 86400000;
+    for (var i = 0; i < wn.length; i++) {
+      var p = oeParseDate(wn[i] && wn[i].date);
+      if (!p) continue;
+      var d = oeKeyToDate(p.key);
+      if (d && d.getTime() >= floor && d.getTime() <= newestDate.getTime()) in7++;
+    }
+  }
+  tiles.push({ label: 'Updates, 7 days', value: newestKey !== null ? String(in7) : '—',
+               delta: wn.length + ' tracked in total', unknown: newestKey === null });
+
+  tiles.push({ label: 'Tracked pages', value: String(OE_REGISTRY.length), delta: 'all linked below', unknown: false });
+
+  var sig = (typeof signalsData !== 'undefined' && signalsData) ? signalsData : null;
+  tiles.push({ label: 'Signals ranked', value: sig ? String(sig.length) : '—',
+               delta: sig ? 'materiality order' : 'source not loaded', unknown: !sig });
+
+  var met = (typeof siteMetrics !== 'undefined' && siteMetrics && siteMetrics.latest) ? siteMetrics.latest : null;
+  var val = met && met.valuation ? met.valuation.display : null;
+  tiles.push({ label: 'Valuation', value: val || '—',
+               delta: met && met.valuation && met.valuation.month ? met.valuation.month : 'source not loaded',
+               unknown: !val });
+
+  var html = '';
+  for (var t = 0; t < tiles.length; t++) {
+    var tile = tiles[t];
+    html += '<div class="oe-kpi' + (tile.unknown ? ' is-unknown' : '') + '">';
+    html += '<div class="v">' + oeEsc(tile.value) + '</div>';
+    html += '<div class="l">' + oeEsc(tile.label) + '</div>';
+    html += '<div class="d">' + oeEsc(tile.delta) + '</div>';
+    html += '</div>';
+  }
+  host.setAttribute('data-region', 'kpis');
+  host.setAttribute('data-source', 'derived');
+  host.setAttribute('data-state', 'ok');
+  host.setAttribute('data-count', String(tiles.length));
+  host.innerHTML = html;
+}
+
+function oeRenderRecency() {
+  var host = document.getElementById('oeRecList');
+  if (!host) return;
+  var sources = [
+    { kind: 'Timeline', global: 'timelineData', file: 'data/timeline.js', href: 'timeline', date: 'date', title: 'title', meta: 'cat', desc: 'desc', url: 'url' },
+    { kind: 'Publication', global: 'publicationsData', file: 'data/publications.js', href: 'publications', date: 'date', title: 'title', meta: 'journal', desc: 'findings', url: 'url' },
+    { kind: 'Partner', global: 'partnersData', file: 'data/partners.js', href: 'partnerships', date: 'date', title: 'partner', meta: 'type', desc: 'desc', url: 'url' },
+    { kind: 'Global', global: 'globalTimelineData', file: 'data/globalTimeline.js', href: 'global', date: 'date', title: 'title', meta: 'region', desc: 'desc', url: 'url' },
+    { kind: 'Entrant', global: 'competitorsData', file: 'data/competitors.js', href: 'competitors', date: 'firstSeen', title: 'name', meta: 'type', desc: 'desc', url: null, filter: function (r) { return r && r.entrant === true; } }
+  ];
+
+  var merged = [];
+  var chips = '';
+  var anyMissing = false;
+  // A forward-dated record must never be presented as the newest thing on the
+  // site. publications.js carries three 2027 entries; without this they sort to
+  // the top of the strip and make the site look fresher than it is.
+  var todayKey = oeTodayKey();
+  for (var s = 0; s < sources.length; s++) {
+    var src = sources[s];
+    var arr = oeGlobal(src.global);
+    if (arr === undefined || arr === null) {
+      anyMissing = true;
+      chips += '<a class="oe-src-chip is-missing" href="' + oeEsc(src.href) + '">' + oeEsc(src.kind) + ' — unavailable</a>';
+      continue;
+    }
+    var list = Array.isArray(arr) ? arr : [];
+    var newest = null;
+    var taken = 0;
+    var dec = oeSortByRecency(list, function (r) { return r ? r[src.date] : null; });
+    for (var i = 0; i < dec.length && taken < 3; i++) {
+      var rec = dec[i].rec, p = dec[i].p;
+      if (!p) continue;
+      if (p.key > todayKey) continue;
+      if (src.filter && !src.filter(rec)) continue;
+      if (newest === null || p.key > newest) newest = p.key;
+      merged.push({ p: p, kind: src.kind, href: src.href, rec: rec, src: src });
+      taken++;
+    }
+    var newestLabel = newest !== null ? oeFmtKey(newest) : '—';
+    var age = newest !== null ? oeAgeDays(newest) : null;
+    chips += '<a class="oe-src-chip' + (age !== null && age > 14 ? ' is-stale' : '') + '" href="' + oeEsc(src.href) + '">' +
+             oeEsc(src.kind) + ' ' + oeEsc(newestLabel) + '</a>';
+  }
+
+  var chipsEl = document.getElementById('oeRecSources');
+  if (chipsEl) chipsEl.innerHTML = chips;
+  var noteEl = document.getElementById('oeRecNote');
+  if (noteEl) noteEl.textContent = anyMissing ? 'Some sources are still loading.' : 'Newest item from each source.';
+
+  merged.sort(function (a, b) { return b.p.key - a.p.key; });
+  if (merged.length > 10) merged = merged.slice(0, 10);
+
+  var rows = '';
+  for (var m = 0; m < merged.length; m++) {
+    var it = merged[m];
+    var url = it.src.url ? oeUrlSafe(it.rec[it.src.url]) : '';
+    rows += '<li class="oe-rec-item">';
+    rows += '<span class="oe-rec-date">' + oeEsc(oeFmtDate(it.p)) + '</span>';
+    rows += '<span class="oe-rec-main">';
+    rows += '<span class="oe-rec-kind">' + oeEsc(it.kind) + '</span>';
+    if (url) rows += '<a class="oe-rec-title" href="' + oeEsc(url) + '" target="_blank" rel="noopener">' + oeEsc(it.rec[it.src.title] || '') + '</a>';
+    else rows += '<a class="oe-rec-title" href="' + oeEsc(it.href) + '">' + oeEsc(it.rec[it.src.title] || '') + '</a>';
+    rows += '<div class="oe-rec-meta">' + oeEsc(it.rec[it.src.meta] || '') + '</div>';
+    rows += '</span>';
+    rows += '<a class="oe-rec-go" href="' + oeEsc(it.href) + '">open →</a>';
+    rows += '</li>';
+  }
+
+  host.setAttribute('data-region', 'latest-across-site');
+  host.setAttribute('data-source', 'merged');
+  host.setAttribute('data-count', String(merged.length));
+  host.setAttribute('data-state', merged.length ? 'ok' : 'empty');
+  host.innerHTML = merged.length
+    ? rows
+    : '<li class="oe-empty">No dated records available yet — open <a href="timeline">Timeline</a> or <a href="publications">Publications</a>.</li>';
+}
+
+function oeSignalsNote() {
+  var el = document.getElementById('oeSignalsNote');
+  if (!el || typeof signalsData === 'undefined' || !signalsData || !signalsData.length) return;
+  var k = oeLatestKey(signalsData, 'date');
+  if (k === null) return;
+  var age = oeAgeDays(k);
+  var label = oeFmtKey(k);
+  el.textContent = 'Ranked by materiality, not recency — newest signal ' + label +
+                   ' (' + oeAgeLabel(age) + ').';
+  if (age !== null && age > 14) el.classList.add('is-stale');
+}
+
+function oeFreshLine() {
+  var el = document.getElementById('oeFreshLine');
+  if (!el) return;
+  var wn = (typeof whatsNewData !== 'undefined' && whatsNewData) ? whatsNewData : null;
+  var k = wn ? oeLatestKey(wn, 'date') : null;
+  if (k === null) { el.textContent = 'Data date unknown'; return; }
+  var p = oeParseDate(
+    Math.floor(k / 10000) + '-' +
+    String(Math.floor((k % 10000) / 100)).padStart(2, '0') + '-' +
+    String(k % 100).padStart(2, '0'));
+  el.textContent = 'Data through ' + oeFmtDate(p) + ' · ' + oeAgeLabel(oeAgeDays(k));
+}
+
 function buildPageCharts() {
   charts.forEach(c => { try { c.destroy(); } catch(e){} });
   charts = [];
-  // Series come from data/metrics.js, which scripts/sync_site.js regenerates
-  // from metrics.csv. The inline arrays are fallbacks for a missing build.
   var S = (typeof siteMetrics !== 'undefined' && siteMetrics.series) ? siteMetrics.series : {};
   function series(name, fallbackLabels, fallbackValues) {
     var s = S[name];
@@ -249,37 +664,64 @@ function buildPageCharts() {
   var cons = series('consultations',
     ['Jul 2024','Jan 2025','Jul 2025','Oct 2025','Dec 2025','Jan 2026','May 2026'],
     [358000, 3000000, 8500000, 16500000, 18000000, 20000000, 42000000]);
-  try {
-    charts.push(makeChart('chartConsultations', cons.labels, cons.values, 'Monthly Consultations'));
-  } catch(e) { console.error("[OE-CHART] chartConsultations failed:", e.message); }
+  try { charts.push(makeChart('chartConsultations', cons.labels, cons.values, 'Monthly Consultations')); }
+  catch(e) { console.error("[OE-CHART] chartConsultations failed:", e.message); }
   var phys = series('physicians',
     ['Jul 2024','Jul 2025','Oct 2025','Dec 2025','Jan 2026','May 2026'],
     [358000, 430000, 600000, 760000, 760000, 1120000]);
-  try {
-    charts.push(makeChart('chartPhysicians', phys.labels, phys.values, 'Registered Physicians'));
-  } catch(e) { console.error("[OE-CHART] chartPhysicians failed:", e.message); }
-  var val = series('valuation_b',
-    ['Feb 2025','Jul 2025','Oct 2025','Jan 2026'],
-    [1, 3.5, 6, 15]);
-  try {
-    charts.push(makeChart('chartValuation', val.labels, val.values, 'Valuation ($B)'));
-  } catch(e) { console.error("[OE-CHART] chartValuation failed:", e.message); }
-  var rev = series('revenue_m',
-    ['Dec 2024','Jun 2025','Oct 2025','Nov 2025','Jan 2026'],
-    [7.9, 50, 100, 150, 300]);
-  try {
-    charts.push(makeChart('chartRevenue', rev.labels, rev.values, 'Annualized Revenue ($M)'));
-  } catch(e) { console.error("[OE-CHART] chartRevenue failed:", e.message); }
+  try { charts.push(makeChart('chartPhysicians', phys.labels, phys.values, 'Registered Physicians')); }
+  catch(e) { console.error("[OE-CHART] chartPhysicians failed:", e.message); }
+  var val = series('valuation_b', ['Feb 2025','Jul 2025','Oct 2025','Jan 2026'], [1, 3.5, 6, 15]);
+  try { charts.push(makeChart('chartValuation', val.labels, val.values, 'Valuation ($B)')); }
+  catch(e) { console.error("[OE-CHART] chartValuation failed:", e.message); }
+  var rev = series('revenue_m', ['Dec 2024','Jun 2025','Oct 2025','Nov 2025','Jan 2026'], [7.9, 50, 100, 150, 300]);
+  try { charts.push(makeChart('chartRevenue', rev.labels, rev.values, 'Annualized Revenue ($M)')); }
+  catch(e) { console.error("[OE-CHART] chartRevenue failed:", e.message); }
   var fund = series('funding_m',
     ['Series A\nFeb 2025','Series B\nJul 2025','Series C\nOct 2025','Series D\nJan 2026'],
     [75, 285, 485, 1000]);
-  try {
-    charts.push(makeChart('chartFunding', fund.labels, fund.values, 'Cumulative Funding ($M)'));
-  } catch(e) { console.error("[OE-CHART] chartFunding failed:", e.message); }
+  try { charts.push(makeChart('chartFunding', fund.labels, fund.values, 'Cumulative Funding ($M)')); }
+  catch(e) { console.error("[OE-CHART] chartFunding failed:", e.message); }
 }
+
+// Lazily pull the data files the recency strip and directory need, three at a
+// time, after first paint. Nothing a render guard checks is deferred.
+function oeHydrate() {
+  var files = [];
+  for (var i = 0; i < OE_REGISTRY.length; i++) {
+    for (var f = 0; f < OE_REGISTRY[i].files.length; f++) {
+      var file = OE_REGISTRY[i].files[f];
+      if (files.indexOf(file) === -1) files.push(file);
+    }
+  }
+  var idx = 0, active = 0;
+  function pump() {
+    while (active < 3 && idx < files.length) {
+      (function (src) {
+        active++;
+        oeLoadScript(src).then(function () {
+          active--;
+          oeRenderRecency();
+          oeRenderDirectory();
+          pump();
+        });
+      })(files[idx++]);
+    }
+  }
+  pump();
+}
+
 window.addEventListener('load', function() {
+  // Synchronous, so the render guard sees the same output the browser does.
   renderWhatsNew();
+  oeRenderKpis();
+  oeRenderRecency();
+  oeRenderDirectory();
+  oeSignalsNote();
+  oeFreshLine();
   buildPageCharts();
+  // Deferred: only the extra data files behind the strip and the directory.
+  oeIdle(oeHydrate);
 });
 </script>
 </body>

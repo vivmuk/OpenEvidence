@@ -1,0 +1,316 @@
+/* =====================================================================
+   HOME DASHBOARD — index.html only.
+   Palette and typography are FROZEN: every colour below is an existing
+   --oe-* token or the existing #2EC440 "green section" hue already used by
+   .whats-new and .new-badge. No new hue, no new font family.
+   ===================================================================== */
+
+/* ---------- 1. Latest updates band (top slot) ------------------------ */
+.oe-latest {
+  background: linear-gradient(135deg, rgba(46,196,64,.08), rgba(46,196,64,.03));
+  border: 1px solid rgba(46,196,64,.25);
+  border-radius: var(--oe-radius-lg);
+  padding: 20px 24px 22px;
+  margin: 0 0 32px;
+  position: relative;
+  overflow: hidden;
+}
+.oe-latest::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, transparent, #2EC440, transparent);
+}
+.oe-latest-head {
+  display: flex; flex-wrap: wrap; align-items: baseline;
+  justify-content: space-between; gap: 12px; margin-bottom: 4px;
+}
+.oe-latest-head h2 {
+  font-family: var(--oe-font); font-size: 24px; font-weight: 400;
+  margin: 0; color: #2EC440; letter-spacing: -0.01em;
+}
+.oe-latest-count {
+  font-size: 12px; color: var(--oe-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.oe-latest-sub {
+  font-size: 12px; color: var(--oe-text-muted); margin: 0 0 16px;
+}
+
+/* Date groups inside the band. */
+.oe-day { margin-top: 18px; }
+.oe-day:first-of-type { margin-top: 6px; }
+.oe-day-label {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 11px; font-weight: 700; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--oe-text-muted);
+  margin-bottom: 10px; padding-left: 10px;
+  border-left: 3px solid transparent;
+}
+.oe-day.is-newest .oe-day-label {
+  color: #2EC440; border-left-color: #2EC440;
+}
+.oe-day-tag {
+  font-size: 9px; font-weight: 700; letter-spacing: .1em;
+  padding: 2px 6px; border-radius: 4px;
+  background: rgba(46,196,64,.15); color: #2EC440;
+  border: 1px solid rgba(46,196,64,.3);
+}
+
+/* The guarded container keeps the .wn-item class names the render guard
+   counts, so the card markup is unchanged in shape. */
+.oe-latest .wn-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 12px;
+}
+.oe-latest .wn-item {
+  background: rgba(46,196,64,.05);
+  border-radius: var(--oe-radius);
+  padding: 14px 16px;
+  border-left: 3px solid #2EC440;
+  transition: transform var(--oe-dur-1) var(--oe-ease),
+              background-color var(--oe-dur-1) var(--oe-ease);
+}
+.oe-latest .wn-item:hover {
+  transform: translateY(-1px);
+  background: rgba(46,196,64,.09);
+}
+.oe-latest .wn-item .wn-cat {
+  font-size: 11px; font-weight: 600; text-transform: uppercase;
+  color: #2EC440; margin-bottom: 4px; letter-spacing: .5px;
+}
+.oe-latest .wn-item .wn-title {
+  font-size: 14px; font-weight: 600; margin-bottom: 3px; line-height: 1.35;
+  text-wrap: pretty;
+}
+.oe-latest .wn-item .wn-desc {
+  font-size: 12px; color: var(--oe-text-dim); line-height: 1.5;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ---------- 2. KPI row --------------------------------------------- */
+.oe-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
+  gap: 12px; margin: 0 0 32px;
+}
+.oe-kpi {
+  background: var(--oe-dark-card);
+  border: 1px solid var(--oe-dark-border);
+  border-radius: var(--oe-radius-lg);
+  padding: 16px 18px;
+  transition: border-color var(--oe-dur-1) var(--oe-ease),
+              transform var(--oe-dur-1) var(--oe-ease);
+}
+.oe-kpi:hover { border-color: var(--oe-orange); transform: translateY(-1px); }
+.oe-kpi .v {
+  font-family: var(--oe-font); font-size: 28px; font-weight: 400;
+  color: var(--oe-orange); line-height: 1.15;
+  font-variant-numeric: tabular-nums; letter-spacing: -0.015em;
+}
+.oe-kpi .l {
+  font-size: 11px; color: var(--oe-text-muted);
+  text-transform: uppercase; letter-spacing: .5px; margin-top: 4px;
+}
+.oe-kpi .d { font-size: 11px; color: var(--oe-text-dim); margin-top: 3px; }
+.oe-kpi.is-unknown .v { color: var(--oe-text-muted); }
+
+/* ---------- 3. Latest across the site ------------------------------- */
+.oe-recency {
+  background: var(--oe-dark-card);
+  border: 1px solid var(--oe-dark-border);
+  border-radius: var(--oe-radius-lg);
+  padding: 20px 24px; margin: 0 0 32px;
+}
+.oe-sec-head {
+  display: flex; flex-wrap: wrap; align-items: baseline;
+  justify-content: space-between; gap: 10px; margin-bottom: 4px;
+}
+.oe-sec-head h2 {
+  font-family: var(--oe-font); font-size: 22px; font-weight: 400; margin: 0;
+}
+.oe-sec-head h2 .accent { color: var(--oe-orange); font-style: italic; }
+.oe-sec-note { font-size: 12px; color: var(--oe-text-muted); }
+.oe-recency-sources {
+  display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px;
+}
+.oe-src-chip {
+  font-size: 11px; padding: 3px 8px; border-radius: var(--oe-radius);
+  background: var(--oe-chip-bg); color: var(--oe-text-dim);
+  text-decoration: none; white-space: nowrap;
+}
+.oe-src-chip:hover { color: var(--oe-orange); }
+.oe-src-chip.is-stale { opacity: .65; }
+.oe-src-chip.is-missing { color: var(--oe-text-muted); font-style: italic; }
+
+.oe-rec-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.oe-rec-item {
+  display: grid; grid-template-columns: 92px 1fr auto; gap: 12px;
+  align-items: baseline; padding: 9px 10px; border-radius: var(--oe-radius);
+  transition: background-color var(--oe-dur-1) var(--oe-ease);
+}
+.oe-rec-item:hover { background: var(--oe-dark-soft); }
+.oe-rec-date {
+  font-size: 11px; color: var(--oe-text-muted);
+  font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.oe-rec-main { min-width: 0; }
+.oe-rec-kind {
+  font-size: 10px; font-weight: 700; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--oe-orange); margin-right: 6px;
+}
+.oe-rec-title {
+  font-size: 13px; font-weight: 600; color: var(--oe-text);
+  text-decoration: none;
+}
+.oe-rec-title:hover { color: var(--oe-orange); text-decoration: underline; }
+.oe-rec-meta {
+  font-size: 11px; color: var(--oe-text-muted); margin-top: 2px;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.oe-rec-go { font-size: 12px; color: var(--oe-text-muted); text-decoration: none; }
+.oe-rec-go:hover { color: var(--oe-orange); }
+
+/* ---------- 4. Page directory --------------------------------------- */
+.oe-dir { margin: 0 0 32px; }
+.oe-dir-group { margin-top: 20px; }
+.oe-dir-group:first-of-type { margin-top: 8px; }
+.oe-dir-group > h3 {
+  font-size: 11px; font-weight: 700; letter-spacing: .09em;
+  text-transform: uppercase; color: var(--oe-text-muted);
+  margin: 0 0 10px; padding-bottom: 6px;
+  border-bottom: 1px solid var(--oe-dark-border);
+}
+/* Container query: the tile grid responds to its own width, not the viewport. */
+.oe-dir-grid { container-type: inline-size; display: grid; gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+@container (max-width: 460px) {
+  .oe-dir-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.oe-dir-tile {
+  display: block; text-decoration: none;
+  background: var(--oe-dark-card);
+  border: 1px solid var(--oe-dark-border);
+  border-radius: var(--oe-radius-lg);
+  padding: 14px 16px;
+  transition: border-color var(--oe-dur-1) var(--oe-ease),
+              transform var(--oe-dur-1) var(--oe-ease),
+              box-shadow var(--oe-dur-1) var(--oe-ease);
+}
+.oe-dir-tile:hover {
+  border-color: var(--oe-orange);
+  transform: translateY(-2px);
+  box-shadow: var(--oe-shadow-lg);
+}
+.oe-dir-name {
+  font-size: 14px; font-weight: 600; color: var(--oe-text);
+  display: flex; align-items: center; gap: 6px;
+}
+.oe-dir-tile:hover .oe-dir-name { color: var(--oe-orange); }
+.oe-dir-count {
+  font-family: var(--oe-font); font-size: 22px; color: var(--oe-orange);
+  margin-top: 6px; line-height: 1.1; font-variant-numeric: tabular-nums;
+}
+.oe-dir-count.is-pending { color: var(--oe-text-muted); font-size: 14px; }
+.oe-dir-meta {
+  font-size: 11px; color: var(--oe-text-muted); margin-top: 4px;
+  display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+}
+.oe-dir-new { color: #2EC440; font-weight: 600; }
+.oe-dir-ref {
+  font-size: 10px; padding: 2px 6px; border-radius: 4px;
+  background: var(--oe-chip-bg); color: var(--oe-text-dim);
+}
+
+/* ---------- 5. Demoted Top Signals + archive ------------------------ */
+.oe-fold {
+  background: var(--oe-dark-card);
+  border: 1px solid var(--oe-dark-border);
+  border-radius: var(--oe-radius-lg);
+  padding: 4px 20px; margin: 0 0 24px;
+}
+.oe-fold > summary {
+  cursor: pointer; padding: 14px 0; list-style: none;
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px;
+}
+.oe-fold > summary::-webkit-details-marker { display: none; }
+.oe-fold > summary::before {
+  content: '▸'; color: var(--oe-text-muted); font-size: 12px;
+  transition: transform var(--oe-dur-1) var(--oe-ease);
+}
+.oe-fold[open] > summary::before { transform: rotate(90deg); }
+.oe-fold-title {
+  font-family: var(--oe-font); font-size: 20px; font-weight: 400;
+}
+.oe-fold-title .accent { color: var(--oe-orange); font-style: italic; }
+.oe-fold-note { font-size: 12px; color: var(--oe-text-muted); }
+.oe-fold-note.is-stale { color: #E0A83C; }
+.oe-fold-body { padding-bottom: 16px; }
+
+.oe-archive { margin: 0 0 48px; }
+.oe-archive-month { margin-top: 18px; }
+.oe-archive-month > h3 {
+  font-size: 11px; font-weight: 700; letter-spacing: .09em;
+  text-transform: uppercase; color: var(--oe-text-muted);
+  margin: 0 0 8px; padding-bottom: 5px;
+  border-bottom: 1px solid var(--oe-dark-border);
+  position: sticky; top: 0; background: var(--oe-dark); z-index: 5;
+}
+.oe-archive-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.oe-archive-item {
+  display: grid; grid-template-columns: 100px 1fr; gap: 12px;
+  padding: 8px 10px; border-radius: var(--oe-radius);
+  background: var(--oe-dark-card);
+  border: 1px solid var(--oe-dark-border);
+}
+.oe-archive-date {
+  font-size: 11px; color: var(--oe-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.oe-archive-cat {
+  font-size: 10px; font-weight: 700; letter-spacing: .08em;
+  text-transform: uppercase; color: #2EC440;
+}
+.oe-archive-title { font-size: 13px; font-weight: 600; margin-top: 2px; }
+.oe-archive-desc {
+  font-size: 12px; color: var(--oe-text-dim); margin-top: 2px; line-height: 1.5;
+}
+
+/* ---------- 6. Empty / error states --------------------------------- */
+.oe-empty {
+  font-size: 13px; color: var(--oe-text-muted);
+  padding: 18px 4px; text-align: center;
+}
+.oe-empty code {
+  font-family: var(--oe-font-mono); font-size: 12px;
+  background: var(--oe-chip-bg); padding: 1px 5px; border-radius: 4px;
+}
+
+/* ---------- 7. Compact hero ----------------------------------------- */
+.oe-hero { padding: 36px 0 24px; }
+.oe-hero h1 {
+  font-family: var(--oe-font); font-size: clamp(32px, 4.2vw, 46px);
+  font-weight: 400; letter-spacing: -1px; margin: 0 0 10px;
+}
+.oe-hero h1 .accent { color: var(--oe-orange); font-style: italic; }
+.oe-hero p { font-size: 15px; color: var(--oe-text-dim); margin: 0 0 6px; max-width: 70ch; }
+.oe-hero .oe-fresh {
+  font-size: 12px; color: var(--oe-text-muted); margin-top: 10px;
+  display: flex; align-items: center; gap: 7px;
+}
+
+/* ---------- 8. Responsive ------------------------------------------- */
+@media (max-width: 900px) {
+  .oe-rec-item { grid-template-columns: 78px 1fr; }
+  .oe-rec-go { display: none; }
+  .oe-archive-item { grid-template-columns: 1fr; gap: 2px; }
+}
+@media (max-width: 640px) {
+  .oe-latest { padding: 16px 16px 18px; margin-bottom: 24px; }
+  .oe-latest-head h2 { font-size: 20px; }
+  .oe-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .oe-kpi { padding: 12px 14px; }
+  .oe-kpi .v { font-size: 22px; }
+  .oe-recency { padding: 16px; }
+  .oe-hero { padding: 24px 0 18px; }
+}

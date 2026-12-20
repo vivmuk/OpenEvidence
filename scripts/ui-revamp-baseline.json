@@ -1,0 +1,268 @@
+{
+ "taken_at": "2026-12-20T12:09:28.627720+00:00",
+ "git_head": "851f85e396926f21af55ea227f1233a42e2c37f3",
+ "branch": "ui-revamp-2026-12",
+ "files": {
+  "abridge.json": {
+   "bytes": 134028,
+   "sha256": "aa905b796e7d482b"
+  },
+  "abridgePartners.js": {
+   "bytes": 12276,
+   "sha256": "0b84e9497d41faea"
+  },
+  "abridgeProducts.js": {
+   "bytes": 9271,
+   "sha256": "0c5f74b0481ffd90"
+  },
+  "abridgeResearch.js": {
+   "bytes": 6774,
+   "sha256": "3a634743bef77c5f"
+  },
+  "abridgeSources.js": {
+   "bytes": 18328,
+   "sha256": "37e3664506dc283f"
+  },
+  "abridgeTimeline.js": {
+   "bytes": 71136,
+   "sha256": "70b0c1f72526c792"
+  },
+  "benchmarks.js": {
+   "bytes": 13152,
+   "sha256": "ee8104b3bbc83a40"
+  },
+  "benchmarks.json": {
+   "bytes": 514703,
+   "sha256": "22b48c150df88992"
+  },
+  "benchmarks.json.bak": {
+   "bytes": 470724,
+   "sha256": "ca8b276819da262f"
+  },
+  "cds_platforms_global.md": {
+   "bytes": 57888,
+   "sha256": "bb39c36534fb00a6"
+  },
+  "chatCorpus.js": {
+   "bytes": 3010310,
+   "sha256": "b01a5db34b6ae232"
+  },
+  "chatVectors.js": {
+   "bytes": 2015516,
+   "sha256": "5c41b5b37e67742b"
+  },
+  "competitors.csv": {
+   "bytes": 33813,
+   "sha256": "4995ff8eb35f6911"
+  },
+  "competitors.js": {
+   "bytes": 43659,
+   "sha256": "949c88f1b776de3f"
+  },
+  "competitorsLong.js": {
+   "bytes": 56337,
+   "sha256": "dea14bf47c56e2e7"
+  },
+  "dxTimeline.js": {
+   "bytes": 2670,
+   "sha256": "00824f05b040bbc8"
+  },
+  "emergingTrends.js": {
+   "bytes": 92196,
+   "sha256": "8d1d64a392307785"
+  },
+  "feature-details.js": {
+   "bytes": 18333,
+   "sha256": "98d03ee31a5e6b14"
+  },
+  "future.js": {
+   "bytes": 2836,
+   "sha256": "2a74ce7aeabd3a93"
+  },
+  "globalMatrix.js": {
+   "bytes": 18071,
+   "sha256": "15aa676c5c66d2b1"
+  },
+  "globalRegions.js": {
+   "bytes": 3316,
+   "sha256": "d2ed475b431d0f00"
+  },
+  "globalTimeline.js": {
+   "bytes": 183179,
+   "sha256": "221bfd6d08bce7a1"
+  },
+  "global_landscape.csv": {
+   "bytes": 86296,
+   "sha256": "b1c01443589167fd"
+  },
+  "matrix-changes.js": {
+   "bytes": 6850,
+   "sha256": "2d682f0bbf66ed25"
+  },
+  "matrix-history.json": {
+   "bytes": 196198,
+   "sha256": "2fa38a59efd2b806"
+  },
+  "metrics.csv": {
+   "bytes": 10539,
+   "sha256": "e58a113c9971ec3c"
+  },
+  "metrics.js": {
+   "bytes": 4995,
+   "sha256": "f7d2c4a5a732f712"
+  },
+  "modelStack.js": {
+   "bytes": 124392,
+   "sha256": "4174ca7b63c4655f"
+  },
+  "models.json": {
+   "bytes": 125708,
+   "sha256": "ba52b3e43ae45742"
+  },
+  "oeFeatures.js": {
+   "bytes": 19124,
+   "sha256": "1ae5142705af505c"
+  },
+  "partners.js": {
+   "bytes": 14533,
+   "sha256": "9baf0807e9c6c096"
+  },
+  "partnerships.csv": {
+   "bytes": 21102,
+   "sha256": "76704b86fd76e332"
+  },
+  "pha.json": {
+   "bytes": 322249,
+   "sha256": "9de048f88ec4661e"
+  },
+  "phaFreeTier.js": {
+   "bytes": 21331,
+   "sha256": "daee5182873fa439"
+  },
+  "phaPlayers.js": {
+   "bytes": 26593,
+   "sha256": "d1ef7f8afd502794"
+  },
+  "phaResearch.js": {
+   "bytes": 89565,
+   "sha256": "2b64eaf0f4fff3a5"
+  },
+  "phaSources.js": {
+   "bytes": 32916,
+   "sha256": "18bcf6517c68f4f7"
+  },
+  "phaTimeline.js": {
+   "bytes": 122892,
+   "sha256": "a5335351f1307669"
+  },
+  "pharma.js": {
+   "bytes": 3396,
+   "sha256": "628cdf39b86f6f70"
+  },
+  "products.js": {
+   "bytes": 6680,
+   "sha256": "d4c73f2741fbe806"
+  },
+  "publications.js": {
+   "bytes": 71092,
+   "sha256": "a0ddcf09aba6e17e"
+  },
+  "publishers.js": {
+   "bytes": 17208,
+   "sha256": "eea2ca91796ab83a"
+  },
+  "regulatory.js": {
+   "bytes": 39227,
+   "sha256": "277b4464f47e7db5"
+  },
+  "research.json": {
+   "bytes": 1434831,
+   "sha256": "7d729f8fcc665e0f"
+  },
+  "research.json.bak": {
+   "bytes": 1356755,
+   "sha256": "d0ff2653f127f61c"
+  },
+  "scoreboard.js": {
+   "bytes": 22665,
+   "sha256": "8e523060b6baec9c"
+  },
+  "sctPublished.js": {
+   "bytes": 313,
+   "sha256": "09b708425578f80e"
+  },
+  "sctResults.js": {
+   "bytes": 819,
+   "sha256": "dbcd3a7a6d5da031"
+  },
+  "search-index.js": {
+   "bytes": 352079,
+   "sha256": "888630f8bdae1486"
+  },
+  "search_results_20261104.json": {
+   "bytes": 258202,
+   "sha256": "d235bf225631d301"
+  },
+  "search_results_20261107.json": {
+   "bytes": 298269,
+   "sha256": "0a5c86313ef5c9a2"
+  },
+  "search_results_20261124.json": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c"
+  },
+  "search_sweep_20261110.json": {
+   "bytes": 171502,
+   "sha256": "a3f90abf2f7a4552"
+  },
+  "signals.js": {
+   "bytes": 39075,
+   "sha256": "d685d4acbc42b390"
+  },
+  "sources.js": {
+   "bytes": 9710,
+   "sha256": "c2d2404f71d67ed4"
+  },
+  "timeline.csv": {
+   "bytes": 108879,
+   "sha256": "1360cebb41591c71"
+  },
+  "timeline.js": {
+   "bytes": 248539,
+   "sha256": "4622bec0426fc5a9"
+  },
+  "watchlist.json": {
+   "bytes": 12968,
+   "sha256": "c11f71e9fb65f4fa"
+  },
+  "whatsNew.js": {
+   "bytes": 23865,
+   "sha256": "f3ecc81b97edf898"
+  }
+ },
+ "rough_counts": {
+  "research.json": 1017,
+  "benchmarks.json": 481,
+  "pha.json": "dict[7] keys",
+  "abridge.json": "dict[9] keys",
+  "models.json": "dict[6] keys",
+  "matrix-history.json": "dict[1] keys",
+  "watchlist.json": "dict[6] keys",
+  "timeline.js": 253,
+  "publications.js": 159,
+  "competitors.js": 34,
+  "competitorsLong.js": 0,
+  "partners.js": 66,
+  "globalTimeline.js": 330,
+  "emergingTrends.js": 9,
+  "regulatory.js": 76,
+  "modelStack.js": 190,
+  "whatsNew.js": 31,
+  "phaTimeline.js": 156,
+  "phaResearch.js": 85,
+  "abridgeTimeline.js": 97,
+  "signals.js": 60,
+  "search-index.js": 1
+ },
+ "total_bytes": 12489875
+}

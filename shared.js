@@ -664,3 +664,307 @@ document.addEventListener('keydown', function (ev) {
 });
 
 document.addEventListener('DOMContentLoaded', initRegionCoverage);
+
+/* =====================================================================
+   UI REVAMP 2026-12 — SHARED HELPERS
+   Additive only. Nothing above this block is modified, so every existing
+   renderer and all 7 render guards keep working unchanged.
+   ===================================================================== */
+
+// Base URL for lazily injected assets. Relative paths only: the GitHub Pages
+// fallback is served from /OpenEvidence/, so a root-relative path 404s there.
+var OE_BASE = (function () {
+  try {
+    var s = document.currentScript;
+    if (!s) s = document.querySelector('script[src$="shared.js"]');
+    if (s && s.src) return s.src.replace(/shared\.js(\?.*)?$/, '');
+  } catch (e) {}
+  return '';
+})();
+
+// HTML escape. Every data field is passed through this before it reaches
+// innerHTML. The render guards capture innerHTML, so the write path stays
+// innerHTML rather than switching to textContent.
+function oeEsc(s) {
+  if (s === null || s === undefined) return '';
+  return String(s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+// Only allow http(s), mailto and site-relative links into an href.
+function oeUrlSafe(u) {
+  if (!u) return '';
+  var s = String(u).trim();
+  if (/^(https?:|mailto:)/i.test(s)) return s;
+  if (/^(\.\.?\/|[A-Za-z0-9_-]+\.html)/.test(s)) return s;
+  return '';
+}
+
+// Timezone-free date parser. Returns {key, y, m, d, precision} or null.
+// Date.parse is deliberately NOT used: "2026 Dec 14" is accepted by V8 but
+// not reliably by Firefox or Safari, and ISO strings parse as UTC while
+// "Dec 19, 2026" parses as local time, which shifts days by one.
+var OE_MONTHS = { jan:1, feb:2, mar:3, apr:4, may:5, jun:6, jul:7, aug:8, sep:9, oct:10, nov:11, dec:12 };
+function oeDaysInMonth(y, m) {
+  return new Date(y, m, 0).getDate();
+}
+function oeParseDate(str) {
+  if (str === null || str === undefined) return null;
+  var s = String(str).trim();
+  if (!s) return null;
+  var y, m, d, precision = 'day', mm;
+
+  mm = s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
+  if (mm) { y = +mm[1]; m = +mm[2]; d = +mm[3]; }
+
+  if (y === undefined) {
+    mm = s.match(/^([A-Za-z]{3,9})\.?\s+(\d{1,2}),?\s+(\d{4})$/);
+    if (mm) {
+      m = OE_MONTHS[mm[1].slice(0, 3).toLowerCase()];
+      d = +mm[2]; y = +mm[3];
+      if (!m) return null;
+    }
+  }
+
+  if (y === undefined) {
+    mm = s.match(/^(\d{4})\s+([A-Za-z]{3,9})\.?\s+(\d{1,2})$/);
+    if (mm) {
+      m = OE_MONTHS[mm[2].slice(0, 3).toLowerCase()];
+      y = +mm[1]; d = +mm[3];
+      if (!m) return null;
+    }
+  }
+
+  if (y === undefined) {
+    mm = s.match(/^(\d{4})\s+([A-Za-z]{3,9})$/);
+    if (mm) {
+      m = OE_MONTHS[mm[2].slice(0, 3).toLowerCase()];
+      y = +mm[1]; d = 0; precision = 'month';
+      if (!m) return null;
+    }
+  }
+
+  // "2026-10" — modelStack.js uses this shape for asOf.
+  if (y === undefined) {
+    mm = s.match(/^(\d{4})-(\d{1,2})$/);
+    if (mm) { y = +mm[1]; m = +mm[2]; d = 0; precision = 'month'; }
+  }
+
+  // "Dec, 2026" / "Aug 2026" — month precision, no day. publications.js uses
+  // this shape for 8 records, which previously parsed to null and lost their date.
+  if (y === undefined) {
+    mm = s.match(/^([A-Za-z]{3,9})\.?,?\s+(\d{4})$/);
+    if (mm) {
+      m = OE_MONTHS[mm[1].slice(0, 3).toLowerCase()];
+      y = +mm[2]; d = 0; precision = 'month';
+      if (!m) return null;
+    }
+  }
+
+  if (y === undefined) {
+    mm = s.match(/^(\d{4})$/);
+    if (mm) { y = +mm[1]; m = 0; d = 0; precision = 'year'; }
+  }
+
+  if (y === undefined) return null;
+  if (m < 0 || m > 12) return null;
+  if (precision === 'day') {
+    if (d < 1 || d > oeDaysInMonth(y, m)) return null;
+  }
+  return { key: y * 10000 + m * 100 + d, y: y, m: m, d: d, precision: precision };
+}
+
+var OE_MONTH_NAMES = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+// Format straight from the integer sort key. Rebuilding an ISO string and
+// re-parsing it lost month- and year-precision dates (key 20270400 rebuilt as
+// "2027-04-00", which fails day validation and rendered an empty label).
+function oeFmtKey(key) {
+  if (key === null || key === undefined) return '';
+  var y = Math.floor(key / 10000);
+  var m = Math.floor((key % 10000) / 100);
+  var d = key % 100;
+  if (!m) return String(y);
+  if (!d) return OE_MONTH_NAMES[m - 1] + ' ' + y;
+  return OE_MONTH_NAMES[m - 1] + ' ' + d + ', ' + y;
+}
+
+function oeFmtDate(p) {
+  if (!p) return '';
+  if (p.precision === 'year') return String(p.y);
+  if (p.precision === 'month') return OE_MONTH_NAMES[p.m - 1] + ' ' + p.y;
+  return OE_MONTH_NAMES[p.m - 1] + ' ' + p.d + ', ' + p.y;
+}
+
+// Non-mutating recency sort. Never calls arr.sort() on the global itself:
+// the chat widget and Cmd+K read the same arrays and must not see a
+// reordered source. Undated records are kept and placed last, never dropped.
+function oeSortByRecency(arr, getDate) {
+  if (!arr || !arr.length) return [];
+  var dec = [];
+  for (var i = 0; i < arr.length; i++) {
+    var rec = arr[i];
+    if (!rec) continue;
+    dec.push({ rec: rec, p: oeParseDate(getDate ? getDate(rec) : rec.date), i: i });
+  }
+  dec.sort(function (a, b) {
+    var ak = a.p ? a.p.key : -1;
+    var bk = b.p ? b.p.key : -1;
+    if (ak !== bk) return bk - ak;
+    return a.i - b.i;
+  });
+  return dec;
+}
+
+// Resolve a data global by name. window[name] is NOT sufficient: a classic
+// script that declares `const PUBLISHERS` puts it in the global lexical
+// scope, not on window, so window.PUBLISHERS is undefined.
+function oeGlobal(name) {
+  try { return (0, eval)('typeof ' + name + ' !== "undefined" ? ' + name + ' : undefined'); }
+  catch (e) { return undefined; }
+}
+
+// Highest date key across an array, ignoring nulls and future dates.
+function oeLatestKey(arr, field) {
+  var best = null;
+  if (!arr || !arr.length) return null;
+  var today = oeTodayKey();
+  for (var i = 0; i < arr.length; i++) {
+    var rec = arr[i];
+    if (!rec) continue;
+    var p = oeParseDate(field ? rec[field] : rec.date);
+    if (!p) continue;
+    if (p.key > today) continue;
+    if (best === null || p.key > best) best = p.key;
+  }
+  return best;
+}
+
+function oeTodayKey() {
+  var n = new Date();
+  return n.getFullYear() * 10000 + (n.getMonth() + 1) * 100 + n.getDate();
+}
+
+function oeKeyToDate(key) {
+  if (key === null || key === undefined) return null;
+  var y = Math.floor(key / 10000);
+  var m = Math.floor((key % 10000) / 100);
+  var d = key % 100;
+  return new Date(y, (m || 1) - 1, d || 1);
+}
+
+function oeAgeDays(key) {
+  var d = oeKeyToDate(key);
+  if (!d) return null;
+  var n = new Date();
+  var today = new Date(n.getFullYear(), n.getMonth(), n.getDate());
+  return Math.round((today - d) / 86400000);
+}
+
+function oeAgeLabel(days) {
+  if (days === null || days === undefined) return '';
+  if (days <= 0) return 'today';
+  if (days === 1) return '1 day ago';
+  return days + ' days ago';
+}
+
+// Region writer. Sets the attributes the render guard asserts on, then writes
+// innerHTML. The container node itself is never replaced or re-parented.
+function oeRenderRegion(el, items, rowFn, opts) {
+  opts = opts || {};
+  if (!el) return 0;
+  var list = items || [];
+  var n = 0;
+  var html = '';
+  try {
+    for (var i = 0; i < list.length; i++) {
+      var out = rowFn(list[i], i);
+      if (out) { html += out; n++; }
+    }
+  } catch (e) {
+    el.setAttribute('data-state', 'error');
+    el.setAttribute('data-count', '0');
+    el.innerHTML = '<div class="oe-empty">This section could not be rendered.</div>';
+    return 0;
+  }
+  el.setAttribute('data-region', opts.region || '');
+  el.setAttribute('data-source', opts.source || '');
+  el.setAttribute('data-count', String(n));
+  if (!n) {
+    el.setAttribute('data-state', opts.missing ? 'error' : 'empty');
+    el.innerHTML = '<div class="oe-empty">' + (opts.empty || 'Nothing recorded yet.') + '</div>';
+    return 0;
+  }
+  el.setAttribute('data-state', 'ok');
+  el.innerHTML = html;
+  return n;
+}
+
+// Wrap a DOM mutation in a view transition when the browser supports one.
+function oeSwap(fn) {
+  try {
+    if (document.startViewTransition) {
+      return document.startViewTransition(fn);
+    }
+  } catch (e) {}
+  return fn();
+}
+
+// Speculation Rules can prerender this page. Anything with side effects must
+// wait for activation, or it fires invisibly in a background document.
+function oeWhenActivated(fn) {
+  try {
+    if (document.prerendering) {
+      document.addEventListener('prerenderingchange', fn, { once: true });
+      return;
+    }
+  } catch (e) {}
+  fn();
+}
+
+// Deduped lazy script load, resolved against OE_BASE so it works under a
+// subpath. Never re-injects a file the page already loaded.
+var OE_LOADED = {};
+function oeLoadScript(src) {
+  if (OE_LOADED[src]) return OE_LOADED[src];
+  OE_LOADED[src] = new Promise(function (resolve) {
+    try {
+      if (document.querySelector('script[src="' + src + '"]')) { resolve(false); return; }
+      var s = document.createElement('script');
+      s.src = OE_BASE + src;
+      s.async = true;
+      s.onload = function () { resolve(true); };
+      s.onerror = function () { resolve(false); };
+      document.head.appendChild(s);
+    } catch (e) { resolve(false); }
+  });
+  return OE_LOADED[src];
+}
+
+function oeIdle(fn) {
+  try {
+    if (window.requestIdleCallback) { window.requestIdleCallback(fn, { timeout: 2000 }); return; }
+  } catch (e) {}
+  setTimeout(fn, 300);
+}
+
+// In-page search highlight without string concatenation.
+function oeMark(text, needle) {
+  var out = document.createDocumentFragment();
+  var s = String(text || '');
+  if (!needle) { out.appendChild(document.createTextNode(s)); return out; }
+  var lower = s.toLowerCase(), n = String(needle).toLowerCase();
+  var i = 0, at;
+  while ((at = lower.indexOf(n, i)) !== -1) {
+    if (at > i) out.appendChild(document.createTextNode(s.slice(i, at)));
+    var m = document.createElement('mark');
+    m.textContent = s.slice(at, at + n.length);
+    out.appendChild(m);
+    i = at + n.length;
+  }
+  if (i < s.length) out.appendChild(document.createTextNode(s.slice(i)));
+  return out;
+}
