@@ -87,5 +87,13 @@ var abridgeResearchData = [
     finding:"Epic, once an Abridge partner and shareholder, is now building native AI charting that competes directly with third-party scribes. Abridge told hospital customers its integrations would remain intact.",
     caveat:"Reporting based on unnamed insiders; strategic risk, not a product evaluation.",
     url:"https://www.businessinsider.com/inside-messiest-relationship-in-healthcare-ai-abridge-epic-2025-9"
+  },
+  {
+    title:"Mayo Clinic AI Nurse Scribe Built With Abridge: Design Shown, Results Missing",
+    type:"Independent analysis",
+    date:"Dec 19, 2026",
+    finding:"Mayo Clinic reports an AI scribe for nurses across seven units, co-designed with Abridge around nurses' own workflows. The design grew out of nursing work rather than a top-down IT project, which is credible. However, no before-and-after outcome data has been published yet.",
+    caveat:"Independent analysis by Agora Intelligence, not a peer-reviewed study. Results are preliminary; the deployment is a case in progress, not a confirmed success.",
+    url:"https://agora-intelligence.com/en/blog/mayo-clinic-abridge-nurse-ai-scribe-seven-units/"
   }
 ];

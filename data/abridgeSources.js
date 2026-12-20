@@ -103,5 +103,10 @@ var abridgeSourcesData = [
   {name:"JAMIA - OHSU Abridge vs Nabla comparative evaluation (Nov 24, 2026)",url:"https://doi.org/10.1093/jamia/ocag192"},
   {name:"Clinical AI Weekly - Abridge vs Nabla head-to-head analysis (Nov 30, 2026)",url:"https://www.clinicalaiweekly.com/blog/abridge-vs-nabla-head-to-head-100-clinicians"},
   {name:"JAMIA - WashU/BJC longitudinal ambient AI scribe study (2026)",url:"https://pubmed.ncbi.nlm.nih.gov/42893542/"},
-  {name:"EBSCO Clinical Decisions / LinkedIn - DynaMed added to Abridge Assistant (Dec 15, 2026)",url:"https://www.linkedin.com/posts/ebsco-cd_dynamed-abridge-clinicaldecisionsupport-activity-7538663359039074304-SY6Z"}
+  {name:"EBSCO Clinical Decisions / LinkedIn - DynaMed added to Abridge Assistant (Dec 15, 2026)",url:"https://www.linkedin.com/posts/ebsco-cd_dynamed-abridge-clinicaldecisionsupport-activity-7538663359039074304-SY6Z"},
+  {name:"Abridge - Wiley/Cochrane content partnership (Nov 16, 2026)",url:"https://www.abridge.com/press-release/abridge-wiley-cochrane-partnership"},
+  {name:"Abridge - NACHC community health center partnership (Nov 13, 2026)",url:"https://www.abridge.com/press-release/abridge-national-association-community-health-centers"},
+  {name:"Abridge - Jefferson Health partnership via SeedOps (Dec 9, 2026)",url:"https://www.seedops.co/activities/abridgehq/partnered-with-jefferson-health-to-support-clinician-wellbeing-and-documentation-load-for-5-234-provisioned-clinicians-and-more-than-283-000-ambulatory-encounte-9410588"},
+  {name:"Abridge - MemorialCare Visit Dx case study (Dec 2, 2026)",url:"https://www.abridge.com/blog/visit-dx-at-memorialcare"},
+  {name:"Agora Intelligence - Mayo Clinic AI nurse scribe analysis (Dec 19, 2026)",url:"https://agora-intelligence.com/en/blog/mayo-clinic-abridge-nurse-ai-scribe-seven-units/"}
 ];

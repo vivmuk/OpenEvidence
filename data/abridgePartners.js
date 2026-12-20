@@ -64,5 +64,6 @@ var abridgePartnersData = [
   {name:"Wiley / Cochrane",type:"Content · Cochrane Database of Systematic Reviews, Cochrane Clinical Answers",date:"Nov 16, 2026",url:"https://www.abridge.com/press-release/abridge-wiley-cochrane-partnership",new:false},
   {name:"MemorialCare",type:"Health system · 4 hospitals, 200+ sites, LA/Orange County, Visit Dx",date:"Dec 2, 2026",url:"https://www.abridge.com/blog/visit-dx-at-memorialcare"},
   {name:"Adventist Health",type:"Health system · skipped pilot, clinician self-nomination model",date:"Nov 29, 2026",url:"https://case-studies.ai/case-studies/document-intelligence/DI-085-ambient-clinical-documentation-adventist-health/",new:false},
+  {name:"Jefferson Health",type:"Health system · 5,234 provisioned clinicians, 283K+ ambulatory encounters",date:"Dec 9, 2026",url:"https://www.seedops.co/activities/abridgehq/partnered-with-jefferson-health-to-support-clinician-wellbeing-and-documentation-load-for-5-234-provisioned-clinicians-and-more-than-283-000-ambulatory-encounte-9410588",new:false},
   {name:"EBSCO Clinical Decisions / DynaMed",type:"Content · DynaMed clinical decision support content for Abridge Assistant",date:"Dec 15, 2026",url:"https://www.linkedin.com/posts/ebsco-cd_dynamed-abridge-clinicaldecisionsupport-activity-7538663359039074304-SY6Z",new:false}
 ];

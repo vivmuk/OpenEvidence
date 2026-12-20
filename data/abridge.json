@@ -86,7 +86,7 @@
       "name": "Abridge Assistant",
       "status": "live",
       "date": "Oct 13, 2026",
-      "desc": "The AI assistant for healthcare. Clinicians ask questions and delegate tasks in natural language; Assistant pulls context from the chart, the clinical conversation, and licensed evidence (UpToDate, NEJM, JAMA Network, ADA, AAFP, Neurology, JCO, Cochrane, DynaMed), citing sources and opening calculators pre-filled with chart values. Runs inside the EHR and on mobile, under health-system security and governance. As of the September release, every clinician at all 300+ partner health systems has access, whether or not they use Abridge for documentation. Unifies and supersedes the prior Context-Aware Clinical Decision Support and Clinician Intelligence Agent capabilities. August 2026 release added AMA PRA Category 1 CME credits for eligible questions, voice input (Speak to Abridge AI), Voiceprint personalization, medical calculators pre-filled from chart context, pre-visit/pre-admission/pre-round summaries, and inline CPT Level of Service with evidence. September 2026 release added inpatient cues, inline diagnosis organization, expanded specialty support, and admin/CDI controls. October 2026 blog post detailed specialty-aware pre-visit summaries across outpatient, inpatient, and ED settings, with personalization via Abridge Assistant coming in a future release. October 2026 release added Visit Topics (chronic-condition tracking with Medicare Advantage HCC gap detection), In-Visit Orders (orders staged in Epic's Heard in Visit Recording module as discussed), patient visit summary editing via Assistant (reading level, plain language, tone, length), chart-informed inpatient H&P and progress notes citing chart sources inline, outpatient CDI queries and cues via the Query Engine, inpatient diagnosis write-back at note signature, and an Evaluation Dashboard for governance teams. November 2026 added Visit Dx enhancements (diagnosis organization under problem headers, search-and-replace, specificity modifiers) and Local Pathways (institution-specific care guidance surfaced alongside published evidence, with links to source documents). November 2026 release added an Impact Dashboard in the Enterprise Portal (adoption, engagement, utilization by setting and specialty), endocrinology note type (medication doses, insulin pump settings, CGM metrics), pre-visit summary persistence alongside the note, procedure/radiology/pathology results in pre-visit summaries, pre-round and pre-admission summaries in Epic Haiku, reduced Assistant prior-note window from 10 years to 18 months, user labels/tags for adoption reporting, and updated weekly export fields for Visit Diagnosis and CDI Query Engine activity. Maine Health and Children's Hospital of Philadelphia cited as using pre-visit summaries. UC Irvine Health and Dayton Children's Hospital cited as Local Pathways design partners. At Abridge's annual customer event The Conversation in San Diego, Rao demoed an agentic AI assistant that coordinates work across fragmented systems - entering registry data, calling pharmacies, navigating payer portals for prior auths, and scheduling follow-ups - live in early environments with select partners.",
+      "desc": "The AI assistant for healthcare. Clinicians ask questions and delegate tasks in natural language; Assistant pulls context from the chart, the clinical conversation, and licensed evidence (UpToDate, NEJM, JAMA Network, ADA, AAFP, Neurology, JCO, Cochrane, DynaMed, Wiley), citing sources and opening calculators pre-filled with chart values. Runs inside the EHR and on mobile, under health-system security and governance. As of the September release, every clinician at all 300+ partner health systems has access, whether or not they use Abridge for documentation. Unifies and supersedes the prior Context-Aware Clinical Decision Support and Clinician Intelligence Agent capabilities. August 2026 release added AMA PRA Category 1 CME credits for eligible questions, voice input (Speak to Abridge AI), Voiceprint personalization, medical calculators pre-filled from chart context, pre-visit/pre-admission/pre-round summaries, and inline CPT Level of Service with evidence. September 2026 release added inpatient cues, inline diagnosis organization, expanded specialty support, and admin/CDI controls. October 2026 blog post detailed specialty-aware pre-visit summaries across outpatient, inpatient, and ED settings, with personalization via Abridge Assistant coming in a future release. October 2026 release added Visit Topics (chronic-condition tracking with Medicare Advantage HCC gap detection), In-Visit Orders (orders staged in Epic's Heard in Visit Recording module as discussed), patient visit summary editing via Assistant (reading level, plain language, tone, length), chart-informed inpatient H&P and progress notes citing chart sources inline, outpatient CDI queries and cues via the Query Engine, inpatient diagnosis write-back at note signature, and an Evaluation Dashboard for governance teams. November 2026 added Visit Dx enhancements (diagnosis organization under problem headers, search-and-replace, specificity modifiers) and Local Pathways (institution-specific care guidance surfaced alongside published evidence, with links to source documents). November 2026 release added an Impact Dashboard in the Enterprise Portal (adoption, engagement, utilization by setting and specialty), endocrinology note type (medication doses, insulin pump settings, CGM metrics), pre-visit summary persistence alongside the note, procedure/radiology/pathology results in pre-visit summaries, pre-round and pre-admission summaries in Epic Haiku, reduced Assistant prior-note window from 10 years to 18 months, user labels/tags for adoption reporting, and updated weekly export fields for Visit Diagnosis and CDI Query Engine activity. Maine Health and Children's Hospital of Philadelphia cited as using pre-visit summaries. UC Irvine Health and Dayton Children's Hospital cited as Local Pathways design partners. At Abridge's annual customer event The Conversation in San Diego, Rao demoed an agentic AI assistant that coordinates work across fragmented systems - entering registry data, calling pharmacies, navigating payer portals for prior auths, and scheduling follow-ups - live in early environments with select partners.",
       "url": "https://www.abridge.com/platform/assistant"
     },
     {
@@ -588,6 +588,13 @@
       "new": false
     },
     {
+      "name": "Jefferson Health",
+      "type": "Health system · 5,234 provisioned clinicians, 283K+ ambulatory encounters",
+      "date": "Dec 9, 2026",
+      "url": "https://www.seedops.co/activities/abridgehq/partnered-with-jefferson-health-to-support-clinician-wellbeing-and-documentation-load-for-5-234-provisioned-clinicians-and-more-than-283-000-ambulatory-encounte-9410588",
+      "new": false
+    },
+    {
       "name": "EBSCO Clinical Decisions / DynaMed",
       "type": "Content · DynaMed clinical decision support content for Abridge Assistant",
       "date": "Dec 15, 2026",
@@ -683,9 +690,62 @@
       "finding": "Epic, once an Abridge partner and shareholder, is now building native AI charting that competes directly with third-party scribes. Abridge told hospital customers its integrations would remain intact.",
       "caveat": "Reporting based on unnamed insiders; strategic risk, not a product evaluation.",
       "url": "https://www.businessinsider.com/inside-messiest-relationship-in-healthcare-ai-abridge-epic-2025-9"
+    },
+    {
+      "title": "Mayo Clinic AI Nurse Scribe Built With Abridge: Design Shown, Results Missing",
+      "type": "Independent analysis",
+      "date": "Dec 19, 2026",
+      "finding": "Mayo Clinic reports an AI scribe for nurses across seven units, co-designed with Abridge around nurses' own workflows. The design grew out of nursing work rather than a top-down IT project, which is credible. However, no before-and-after outcome data has been published yet.",
+      "caveat": "Independent analysis by Agora Intelligence, not a peer-reviewed study. Results are preliminary; the deployment is a case in progress, not a confirmed success.",
+      "url": "https://agora-intelligence.com/en/blog/mayo-clinic-abridge-nurse-ai-scribe-seven-units/"
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-19",
+      "cat": "Research",
+      "title": "Mayo Clinic Reports AI Nurse Scribe Built With Abridge Across Seven Units",
+      "desc": "Mayo Clinic has deployed an AI scribe for nurses across seven units, co-designed with Abridge around nurses' own workflows. An independent analysis notes the design is credible and grew out of nursing work, but before-and-after outcome data is not yet available, making it a case in progress rather than a confirmed success.",
+      "src": "Agora Intelligence",
+      "url": "https://agora-intelligence.com/en/blog/mayo-clinic-abridge-nurse-ai-scribe-seven-units/",
+      "new": true
+    },
+    {
+      "date": "2026-12-09",
+      "cat": "Partnership",
+      "title": "Jefferson Health Partners With Abridge for 5,234 Clinicians",
+      "desc": "Jefferson Health deployed Abridge to support clinician wellbeing and reduce documentation load across 5,234 provisioned clinicians and more than 283,000 ambulatory encounters. Becker's reported ambient AI is buying back clinician time in the deployment, including in surgical settings.",
+      "src": "SeedOps / Becker's Hospital Review",
+      "url": "https://www.seedops.co/activities/abridgehq/partnered-with-jefferson-health-to-support-clinician-wellbeing-and-documentation-load-for-5-234-provisioned-clinicians-and-more-than-283-000-ambulatory-encounte-9410588",
+      "new": true
+    },
+    {
+      "date": "2026-12-02",
+      "cat": "Product",
+      "title": "MemorialCare Reports Visit Dx Integration Reducing Clicks and Cognitive Load",
+      "desc": "MemorialCare, a nonprofit integrated health system with four hospitals and 200+ sites in Los Angeles and Orange County, shared results from integrating Abridge's Visit Dx capability. CMIO Dr. Vinh Nguyen reported decreased clicks, stress, and cognitive load for clinicians and coders, with more concordant notes.",
+      "src": "Abridge",
+      "url": "https://www.abridge.com/blog/visit-dx-at-memorialcare",
+      "new": true
+    },
+    {
+      "date": "2026-11-16",
+      "cat": "Partnership",
+      "title": "Wiley and Abridge Partner to Bring Clinical Guideline Evidence Into Abridge Assistant",
+      "desc": "Abridge and Wiley announced a partnership to bring the evidence that informs clinical guidelines worldwide into the Abridge Assistant. Wiley joins existing evidence sources including UpToDate, NEJM, JAMA Network, Cochrane, DynaMed, ADA, AAFP, Neurology, and JCO.",
+      "src": "Abridge",
+      "url": "https://www.abridge.com/press-release/abridge-wiley-cochrane-partnership",
+      "new": true
+    },
+    {
+      "date": "2026-11-13",
+      "cat": "Partnership",
+      "title": "Abridge and NACHC Make Abridge Assistant Available to 108,000 Community Health Center Clinicians",
+      "desc": "Abridge and the National Association of Community Health Centers announced that 108,000 clinicians at NACHC member centers are eligible for the Abridge Assistant at no cost. The offer removes a price barrier to evidence-based clinical decision support for community and rural health centers.",
+      "src": "Abridge / Business Wire",
+      "url": "https://www.abridge.com/press-release/abridge-national-association-community-health-centers",
+      "new": true
+    },
     {
       "date": "2026-12-16",
       "cat": "Research",
@@ -1954,7 +2014,27 @@
     {
       "name": "EBSCO Clinical Decisions / LinkedIn - DynaMed added to Abridge Assistant (Dec 15, 2026)",
       "url": "https://www.linkedin.com/posts/ebsco-cd_dynamed-abridge-clinicaldecisionsupport-activity-7538663359039074304-SY6Z"
+    },
+    {
+      "name": "Abridge - Wiley/Cochrane content partnership (Nov 16, 2026)",
+      "url": "https://www.abridge.com/press-release/abridge-wiley-cochrane-partnership"
+    },
+    {
+      "name": "Abridge - NACHC community health center partnership (Nov 13, 2026)",
+      "url": "https://www.abridge.com/press-release/abridge-national-association-community-health-centers"
+    },
+    {
+      "name": "Abridge - Jefferson Health partnership via SeedOps (Dec 9, 2026)",
+      "url": "https://www.seedops.co/activities/abridgehq/partnered-with-jefferson-health-to-support-clinician-wellbeing-and-documentation-load-for-5-234-provisioned-clinicians-and-more-than-283-000-ambulatory-encounte-9410588"
+    },
+    {
+      "name": "Abridge - MemorialCare Visit Dx case study (Dec 2, 2026)",
+      "url": "https://www.abridge.com/blog/visit-dx-at-memorialcare"
+    },
+    {
+      "name": "Agora Intelligence - Mayo Clinic AI nurse scribe analysis (Dec 19, 2026)",
+      "url": "https://agora-intelligence.com/en/blog/mayo-clinic-abridge-nurse-ai-scribe-seven-units/"
     }
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }
