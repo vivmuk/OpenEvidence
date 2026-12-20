@@ -62,7 +62,7 @@
 <section id="publications">
   <div class="container">
     <h1 class="page-title">Publications <span class="accent">Journal Club</span></h1>
-    <p class="section-sub">Every paper the tracker has captured, read the way a journal club reads it: what the tool was, how it was used in the study, and what the authors concluded. Summaries are reproduced from the tracker record — nothing here is inferred or written for effect.</p>
+    <p class="section-sub">Every paper the tracker has captured, read the way a journal club reads it: what the tool was, how it was used in the study, and what the authors concluded. Summaries are reproduced from the tracker record - nothing here is inferred or written for effect.</p>
 
     <div class="jc-cov" id="pubCoverage"></div>
 
@@ -188,7 +188,7 @@ window.addEventListener('load', function() {
       h += '<section class="jc-sec"><h5>Findings &amp; conclusions</h5>';
       if (sp.has && sp.concl) h += '<p>' + esc(sp.concl) + '</p>';
       else if (sp.has && sp.allUsage) h += '<p>The captured summary is entirely the usage description above; no separate result or conclusion was recorded.</p>';
-      else h += '<p class="jc-missing">Not captured — open the PubMed record for the abstract.</p>';
+      else h += '<p class="jc-missing">Not captured - open the PubMed record for the abstract.</p>';
       h += '</section>';
 
       h += '<div class="jc-links">';
@@ -274,7 +274,7 @@ window.addEventListener('load', function() {
       if (el) el.textContent = counts[k];
     });
 
-    // coverage strip — honest about how much of this is actually summarised
+    // coverage strip - honest about how much of this is actually summarised
     var withSum = 0;
     pubs.forEach(function (p) { if (p && summaryOf(p)) withSum++; });
     var cov = document.getElementById('pubCoverage');

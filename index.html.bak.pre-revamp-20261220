@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenEvidence Insights - Dashboard</title>
+<meta name="description" content="Comprehensive tracking of OpenEvidence platform: partnerships, products, funding, adoption metrics, competitor landscape, and tech stack.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="shared.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<div class="sidebar-overlay" id="sidebarOverlay" role="presentation" aria-hidden="true" onclick="toggleSidebar()"></div>
+<div class="sidebar" id="sidebar">
+  <div class="brand"><span class="brand-dot"></span> OpenEvidence Insights</div>
+  <div class="nav-links">
+    <a href="./" class="active">📊 Overview</a>
+    <a href="timeline">📅 Timeline</a>
+    <a href="funding">💰 Funding</a>
+    <a href="products">🚀 Products</a>
+    <a href="features">🧩 Features</a>
+    <a href="competitors">⚔️ Competitors</a>
+    <a href="partnerships">🤝 Partnerships</a>
+    <a href="publishers">🗞️ Publishers</a>
+    <a href="tech">⚙️ Tech Stack</a>
+    <a href="models">🧬 Model Stack</a>
+    <a href="pharma">💊 Pharma</a>
+    <a href="benchmarks">🔬 Benchmarks</a>
+    <a href="sct">🧪 SCT Benchmark</a>
+    <a href="publications">📄 Publications</a>
+    <a href="doximity">🩺 Doximity Ask</a>
+    <a href="abridge">🌉 Abridge</a>
+    <a href="personal-health-agents">🫀 Personal Health Agents</a>
+    <a href="global">🌍 Global Landscape</a>
+    <a href="future">🔮 Future</a>
+    <a href="sources">📚 Sources</a>
+  </div>
+  <div class="sidebar-footer">
+    <button class="theme-toggle" aria-pressed="false" onclick="toggleTheme()">☀ Light Mode</button>
+    <div class="updated-info">Updated: Dec 15, 2026</div>
+  </div>
+</div>
+<div class="main-content">
+  <button id="hamburger" class="hamburger" aria-label="Open navigation menu" aria-expanded="false" onclick="toggleSidebar()">☰</button>
+
+  <div class="hero container">
+    <h1>Open<span class="accent">Evidence</span> Insights</h1>
+    <p>Comprehensive tracking of the fastest-growing medical AI platform in history.</p>
+    <p>Partnerships, products, funding, adoption metrics, competitor landscape & tech stack.</p>
+    <p class="updated">Last updated: December 15, 2026</p>
+  </div>
+
+  <!-- TOP SIGNALS (materiality-ranked, from data/signals.js) -->
+  <div class="container">
+    <section class="signal-feed" id="signalFeed" data-limit="8"></section>
+  </div>
+
+  <!-- WHATS NEW BANNER (data-driven from data/whatsNew.js) -->
+  <div class="container">
+    <div class="whats-new" id="whatsNew">
+      <button class="wn-dismiss" aria-label="Dismiss updates panel" onclick="document.getElementById('whatsNew').style.display='none'">✕</button>
+      <div id="whatsNewContent"></div>
+    </div>
+  </div>
+
+  <!-- STATS GRID -->
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-card" data-stat="valuation">
+        <div class="value">$15B</div>
+        <div class="label">Valuation</div>
+        <div class="sub">Sep 2026 · <a href="https://www.forbes.com/sites/saibala/2026/09/30/openevidence-confirms-it-has-raised-an-additional-250-million-at-a-15-billion-valuation/" target="_blank">Forbes</a></div>
+      </div>
+      <div class="stat-card" data-stat="physician_adoption">
+        <div class="value">65%</div>
+        <div class="label">US Physicians</div>
+        <div class="sub">~650K clinicians · <a href="https://www.ajmc.com/view/oneoncology-partners-with-openevidence-to-give-physicians-access-within-clinical-workflows" target="_blank">AJMC</a></div>
+      </div>
+      <div class="stat-card" data-stat="consultations">
+        <div class="value">42M</div>
+        <div class="label">Monthly Consultations</div>
+        <div class="sub">Aug 2026 · <a href="https://x.com/NeoAIForecast/status/2102712078985482436" target="_blank">x.com</a></div>
+      </div>
+      <div class="stat-card" data-stat="revenue">
+        <div class="value">$300M</div>
+        <div class="label">Annualized Revenue</div>
+        <div class="sub">Sep 2026 · <a href="https://sacra.com/c/openevidence/" target="_blank">Sacra</a></div>
+      </div>
+      <div class="stat-card" data-stat="total_funding">
+        <div class="value">$1B</div>
+        <div class="label">Total Funding</div>
+        <div class="sub">Cumulative · <a href="https://sacra.com/c/openevidence/" target="_blank">Sacra</a></div>
+      </div>
+      <div class="stat-card">
+        <div class="value">10K+</div>
+        <div class="label">Hospitals</div>
+        <div class="sub">Nationwide · <a href="https://www.prnewswire.com/news-releases/openevidence-the-fastest-growing-application-for-physicians-in-history-announces-210-million-round-at-3-5-billion-valuation-302505806.html" target="_blank">PRNewswire</a></div>
+      </div>
+      <div class="stat-card">
+        <div class="value" data-count="partners">57</div>
+        <div class="label">Partners Tracked</div>
+        <div class="sub"><a href="https://www.openevidence.com" target="_blank">OpenEvidence.com</a></div>
+      </div>
+      <div class="stat-card">
+        <div class="value">123</div>
+        <div class="label">Employees</div>
+        <div class="sub"><a href="https://www.linkedin.com/company/openevidence/" target="_blank">LinkedIn</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LATEST USAGE (published in the Oct 2026 pharma platform panel) -->
+  <div class="container">
+    <section id="usage">
+      <h2>Latest <span class="accent">Usage</span></h2>
+      <p class="section-sub">Clinician engagement and query volume as published in OpenEvidence's October 2026 pharma platform panel. Data as of October 14, 2026. Counts are reproduced as published; the percentage-of-base labels on the source slide did not reconcile with the counts, so they are omitted.</p>
+      <div class="stats-grid">
+        <div class="stat-card" data-stat="clinicians_weekly">
+          <div class="value">690K</div>
+          <div class="label">Weekly Active Clinicians</div>
+          <div class="sub">Oct 2026</div>
+        </div>
+        <div class="stat-card" data-stat="clinicians_monthly">
+          <div class="value">866K</div>
+          <div class="label">Monthly Active Clinicians</div>
+          <div class="sub">Oct 2026</div>
+        </div>
+        <div class="stat-card" data-stat="queries_24h">
+          <div class="value">1.9M</div>
+          <div class="label">Queries / Last 24h</div>
+          <div class="sub">Oct 2026</div>
+        </div>
+        <div class="stat-card" data-stat="queries_7d">
+          <div class="value">12M</div>
+          <div class="label">Queries / Last 7 Days</div>
+          <div class="sub">Oct 2026</div>
+        </div>
+        <div class="stat-card" data-stat="queries_30d">
+          <div class="value">46.5M</div>
+          <div class="label">Queries / Last 30 Days</div>
+          <div class="sub">Oct 2026</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- METRICS / CHARTS -->
+  <section id="metrics">
+    <div class="container">
+      <h2>Adoption <span class="accent">Metrics</span></h2>
+      <p class="section-sub">Physician growth, consultation volume, revenue trajectory, and valuation - sourced from Sacra, PRNewswire, Forbes, and Wikipedia.</p>
+      <div class="charts-grid">
+        <div class="chart-container">
+          <h3>Monthly Consultations Over Time</h3>
+          <p class="chart-sub"><span data-series-sub="consultations">From 358K/month (Jul 2024) to 42M/month (Aug 2026)</span> · <a href="https://sacra.com/c/openevidence/" target="_blank">Sacra</a></p>
+          <div class="chart-wrapper"><canvas id="chartConsultations"></canvas></div>
+        </div>
+        <div class="chart-container">
+          <h3>Registered Physicians Over Time</h3>
+          <p class="chart-sub"><span data-series-sub="physicians">From 358K to 1.12M registered physicians</span> · <a href="https://sacra.com/c/openevidence/" target="_blank">Sacra</a></p>
+          <div class="chart-wrapper"><canvas id="chartPhysicians"></canvas></div>
+        </div>
+        <div class="chart-container">
+          <h3>Valuation Growth ($B)</h3>
+          <p class="chart-sub"><span data-series-sub="valuation_b">$1B → $15B</span> · <a href="https://www.forbes.com/sites/saibala/2026/09/30/openevidence-confirms-it-has-raised-an-additional-250-million-at-a-15-billion-valuation/" target="_blank">Forbes</a></p>
+          <div class="chart-wrapper"><canvas id="chartValuation"></canvas></div>
+        </div>
+        <div class="chart-container">
+          <h3>Annualized Revenue ($M)</h3>
+          <p class="chart-sub"><span data-series-sub="revenue_m">$7.9M → $300M annualized</span> · <a href="https://sacra.com/c/openevidence/" target="_blank">Sacra</a></p>
+          <div class="chart-wrapper"><canvas id="chartRevenue"></canvas></div>
+        </div>
+        <div class="chart-container" style="grid-column: 1 / -1;">
+          <h3>Total Funding Raised ($M)</h3>
+          <p class="chart-sub"><span data-series-sub="funding_m">Cumulative funding across 4 rounds</span> · <a href="https://sacra.com/c/openevidence/" target="_blank">Sacra</a></p>
+          <div class="chart-wrapper"><canvas id="chartFunding"></canvas></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script src="data/signals.js"></script>
+<script src="data/metrics.js"></script>
+<script src="shared.js"></script>
+<script src="chat.js" defer></script>
+<script src="data/whatsNew.js"></script>
+<script>
+function renderWhatsNew() {
+  var el = document.getElementById('whatsNewContent');
+  if (!el || typeof whatsNewData === 'undefined' || !whatsNewData.length) return;
+  var html = '';
+
+  // Normalise whatever shape data/whatsNew.js is in to a list of batches.
+  //
+  // The file has been written two ways: a flat array of
+  // {date, category, title, desc} entries (what the tracker jobs write) and
+  // an older array of {date, updated, items:[...]} batches. The renderer
+  // only understood the batch shape, so when a tracker rewrote the file in
+  // the flat shape the panel threw on batch.items.forEach and rendered
+  // EMPTY - the What's New modal on the homepage was silently blank while
+  // the data looked fine. Handle both, and group flat entries by date so the
+  // heading still reads like a batch.
+  var batches = [];
+  whatsNewData.forEach(function(entry) {
+    if (!entry) return;
+    if (entry.items && entry.items.length) {
+      batches.push({ date: entry.date, updated: entry.updated, items: entry.items });
+      return;
+    }
+    var item = { cat: entry.category || entry.cat || '',
+                 title: entry.title || '', desc: entry.desc || '' };
+    var last = batches[batches.length - 1];
+    if (last && !last.updated && last.date === entry.date) {
+      last.items.push(item);
+    } else {
+      batches.push({ date: entry.date, updated: null, items: [item] });
+    }
+  });
+
+  batches.forEach(function(batch) {
+    html += '<h3>✦ What\'s New - ' + batch.date + '</h3>';
+    if (batch.updated) {
+      html += '<div class="wn-date">Updated ' + batch.date + ' · ' + batch.updated + '</div>';
+    }
+    html += '<div class="wn-grid">';
+    batch.items.forEach(function(item) {
+      html += '<div class="wn-item">';
+      html += '<div class="wn-cat">' + item.cat + '</div>';
+      html += '<div class="wn-title">' + item.title + '</div>';
+      html += '<div class="wn-desc">' + item.desc + '</div>';
+      html += '</div>';
+    });
+    html += '</div>';
+  });
+  el.innerHTML = html;
+}
+function buildPageCharts() {
+  charts.forEach(c => { try { c.destroy(); } catch(e){} });
+  charts = [];
+  // Series come from data/metrics.js, which scripts/sync_site.js regenerates
+  // from metrics.csv. The inline arrays are fallbacks for a missing build.
+  var S = (typeof siteMetrics !== 'undefined' && siteMetrics.series) ? siteMetrics.series : {};
+  function series(name, fallbackLabels, fallbackValues) {
+    var s = S[name];
+    if (s && s.values && s.values.length) return { labels: s.labels, values: s.values };
+    return { labels: fallbackLabels, values: fallbackValues };
+  }
+  var cons = series('consultations',
+    ['Jul 2024','Jan 2025','Jul 2025','Oct 2025','Dec 2025','Jan 2026','May 2026'],
+    [358000, 3000000, 8500000, 16500000, 18000000, 20000000, 42000000]);
+  try {
+    charts.push(makeChart('chartConsultations', cons.labels, cons.values, 'Monthly Consultations'));
+  } catch(e) { console.error("[OE-CHART] chartConsultations failed:", e.message); }
+  var phys = series('physicians',
+    ['Jul 2024','Jul 2025','Oct 2025','Dec 2025','Jan 2026','May 2026'],
+    [358000, 430000, 600000, 760000, 760000, 1120000]);
+  try {
+    charts.push(makeChart('chartPhysicians', phys.labels, phys.values, 'Registered Physicians'));
+  } catch(e) { console.error("[OE-CHART] chartPhysicians failed:", e.message); }
+  var val = series('valuation_b',
+    ['Feb 2025','Jul 2025','Oct 2025','Jan 2026'],
+    [1, 3.5, 6, 15]);
+  try {
+    charts.push(makeChart('chartValuation', val.labels, val.values, 'Valuation ($B)'));
+  } catch(e) { console.error("[OE-CHART] chartValuation failed:", e.message); }
+  var rev = series('revenue_m',
+    ['Dec 2024','Jun 2025','Oct 2025','Nov 2025','Jan 2026'],
+    [7.9, 50, 100, 150, 300]);
+  try {
+    charts.push(makeChart('chartRevenue', rev.labels, rev.values, 'Annualized Revenue ($M)'));
+  } catch(e) { console.error("[OE-CHART] chartRevenue failed:", e.message); }
+  var fund = series('funding_m',
+    ['Series A\nFeb 2025','Series B\nJul 2025','Series C\nOct 2025','Series D\nJan 2026'],
+    [75, 285, 485, 1000]);
+  try {
+    charts.push(makeChart('chartFunding', fund.labels, fund.values, 'Cumulative Funding ($M)'));
+  } catch(e) { console.error("[OE-CHART] chartFunding failed:", e.message); }
+}
+window.addEventListener('load', function() {
+  renderWhatsNew();
+  buildPageCharts();
+});
+</script>
+</body>
+</html>

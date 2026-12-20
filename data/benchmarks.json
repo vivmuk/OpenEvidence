@@ -10778,5 +10778,170 @@
     ],
     "date_added": "2026-12-19",
     "id": "pubmed-43211619"
+  },
+  {
+    "id": "pmid:43217260",
+    "pmid": "43217260",
+    "doi": "10.1177/20552076261499991",
+    "title": "A guideline-adherent hierarchical multi-agent system for precision management of coronary artery disease: A retrospective proof-of-concept evaluation.",
+    "journal": "Digit Health",
+    "pub_date": "2026-11-29",
+    "summary": "Hierarchical multi-agent LLM system for CAD management aligned with 50 clinical guidelines. 50 complex cases, 4 foundation models (Doubao, GLM, DeepSeek, GPT-4o). Doubao-backend achieved highest utility (4.35/5), significantly outperforming GPT-4o (3.64/5, p<0.001). Multi-agent system had superior stability (CV 15.6%) and no critical violations vs GPT-4o deficiencies in completeness and contraindication awareness.",
+    "benchmark_details": "4 foundation models compared on 50 CAD cases by senior cardiologists across consistency, interpretability, completeness, efficiency. Doubao 4.35 vs GPT-4o 3.64 (p<0.001).",
+    "keywords": [
+      "multi-agent system",
+      "clinical decision support",
+      "coronary artery disease",
+      "guideline adherence",
+      "RAG",
+      "LLM benchmark"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43217237",
+    "pmid": "43217237",
+    "doi": "10.1177/20552076261508364",
+    "title": "Performance of GPT-5 and DeepSeek in clinical problems concerning jaundice based on text-based data.",
+    "journal": "Digit Health",
+    "pub_date": "2026-11-11",
+    "summary": "GPT-5 vs DeepSeek on 100 jaundice cases across classification, diagnosis, treatment. No significant difference between models. Both declined from classification to treatment tasks (accuracy Friedman chi2 22.97/23.32, p<0.001). Classification outperformed treatment by 0.36-0.41 points.",
+    "benchmark_details": "100 jaundice cases, 3 task types (classification/diagnosis/treatment), 3 repeated runs. No significant inter-model differences. Both declined on complex tasks.",
+    "keywords": [
+      "GPT-5",
+      "DeepSeek",
+      "jaundice",
+      "LLM benchmark",
+      "clinical reasoning"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43217138",
+    "pmid": "43217138",
+    "doi": "10.1177/20552076261506548",
+    "title": "Agreement and repeatability of general-purpose large language model recommendations for pediatric IOL power and target refraction.",
+    "journal": "Digit Health",
+    "pub_date": "2026-11-04",
+    "summary": "4 LLMs (ChatGPT 5.6 Sol, Gemini 3.0 Pro, DeepSeek V4, Doubao) for pediatric IOL planning. 51 eyes/37 children. Mean absolute target error 0.63-0.93D, 25.5-54.9% within +/-0.50D. IOL power error 2.53-4.92D, 5.9-31.4% within +/-1.00D. Repeatability 45.1-98.0% for target, 0-33.3% for IOL power. Not reliable for independent pediatric IOL planning.",
+    "benchmark_details": "4 LLMs on 51 eyes, IOL power and target refraction. Accuracy and repeatability assessed across 3 runs. All models insufficient for independent clinical use.",
+    "keywords": [
+      "LLM",
+      "IOL",
+      "pediatric",
+      "ophthalmology",
+      "repeatability",
+      "benchmark"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43216470",
+    "pmid": "43216470",
+    "doi": "10.1016/j.jocn.2026.112467",
+    "title": "Evaluating large language models for clinical EEG interpretation: A comparative analysis with neurologists.",
+    "journal": "J Clin Neurosci",
+    "pub_date": "2026-12-19",
+    "summary": "4 LLMs evaluated on 80 EEG recordings (40 normal, 40 abnormal) vs expert neurologists. Gemini highest agreement (specificity 100%, sensitivity 72.5%). GPT-4o high specificity but low sensitivity. Claude and Grok overdiagnosis tendencies. LLMs show promise but require clinician oversight.",
+    "benchmark_details": "4 LLMs on 80 EEG recordings vs neurologists. Sensitivity/specificity/accuracy. Gemini best (100% specificity, 72.5% sensitivity).",
+    "keywords": [
+      "LLM",
+      "EEG",
+      "neurology",
+      "benchmark",
+      "clinical interpretation"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43216220",
+    "pmid": "43216220",
+    "doi": "10.1111/jebm.70225",
+    "title": "Generative Artificial Intelligence in Clinical Practice Guideline Appraisal: Large Language Model Performance Versus Human AGREE II Ratings.",
+    "journal": "J Evid Based Med",
+    "pub_date": "2026-12-18",
+    "summary": "LLM performance vs human AGREE II ratings for clinical practice guideline appraisal. (Abstract not available - ahead of print.)",
+    "benchmark_details": "LLM vs human AGREE II ratings for clinical guideline quality appraisal.",
+    "keywords": [
+      "LLM",
+      "guideline appraisal",
+      "AGREE II",
+      "benchmark",
+      "evidence-based medicine"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43214211",
+    "pmid": "43214211",
+    "doi": "10.1177/20552076261490211",
+    "title": "Evaluation of large language model-based chatbots in hearing aid consultations: A comparative study of experts and non-experts.",
+    "journal": "Digit Health",
+    "pub_date": "2026-09-26",
+    "summary": "3 LLMs (ChatGPT, HyperCLOVA X, MaumAI) evaluated on 33 hearing aid consultation items. 20 experts and 33 non-experts rated. ChatGPT preferred by both groups. Low consistency (Kendall's W < 0.07). Experts prioritized clinical precision, non-experts preferred empathy/readability. Need for domain-specific sLLM.",
+    "benchmark_details": "3 LLMs on 33 hearing aid items, 20 experts + 33 non-experts. ChatGPT preferred. Kendall's W < 0.07 consistency.",
+    "keywords": [
+      "LLM",
+      "hearing aid",
+      "auditory",
+      "comparative",
+      "expert evaluation"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43214181",
+    "pmid": "43214181",
+    "doi": "10.1177/20552076261484732",
+    "title": "Performance and clinical utility of a large language model for automated comorbidity identification from hospital discharge summaries.",
+    "journal": "Digit Health",
+    "pub_date": "2026-12-12",
+    "summary": "Self-hosted LLM for comorbidity identification from 100 discharge summaries (CKD patients). 2000 patient-comorbidity pairs. LLM accuracy 99.3%, precision 96.2%, recall 98.4%, F1 97.3% vs discordance-adjudicated reference. LLM supported in 69.6% of discordant pairs. 80% reduction in label-generation time (32 vs 160 min).",
+    "benchmark_details": "Self-hosted LLM on 100 discharge summaries, 20 comorbidities. F1 97.3%, accuracy 99.3%. 69.6% adjudication support. 80% time reduction.",
+    "keywords": [
+      "LLM",
+      "comorbidity identification",
+      "discharge summaries",
+      "clinical utility",
+      "NLP"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43214141",
+    "pmid": "43214141",
+    "doi": "10.1177/20552076261492798",
+    "title": "Multilingual reliability of AI-generated health information on frozen shoulder: A comparative study of three Chinese large language models.",
+    "journal": "Digit Health",
+    "pub_date": "2026-09-26",
+    "summary": "3 Chinese LLMs (DeepSeek, DouBao, Kimi) evaluated on 16 frozen shoulder questions in Chinese and English. Inter-rater kappa 0.449 (unweighted) / 0.604 (weighted). Chinese responses higher accuracy. DeepSeek significantly better in Chinese (p<0.001). 6.25% inaccurate responses. Cross-language consistency model-dependent.",
+    "benchmark_details": "3 Chinese LLMs on 16 frozen shoulder questions, bilingual (Chinese/English). Inter-rater kappa 0.449-0.604. 6.25% inaccuracy.",
+    "keywords": [
+      "LLM",
+      "frozen shoulder",
+      "multilingual",
+      "reliability",
+      "Chinese LLM"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43213915",
+    "pmid": "43213915",
+    "doi": "10.3389/fdgth.2026.1974245",
+    "title": "Explainable automated ICD-10-AM and ACHI code assignment using Australian coding standards.",
+    "journal": "Front Digit Health",
+    "pub_date": "2026-12-04",
+    "summary": "Transformer-based multi-label model for ICD-10-AM/ACHI coding from discharge summaries with ACS-guided RAG explanation. F1 0.5125 (ICD-10-AM) / 0.5553 (ACHI). ACS-guided stage increased principal-diagnosis exact-match from 43.29% to 58.61%. Predictions with evidence support 64.30% vs 47.49% without.",
+    "benchmark_details": "Transformer model on 3846 test episodes. ICD-10-AM F1 0.5125, ACHI F1 0.5553. ACS-guided stage improved exact-match from 43.29% to 58.61%.",
+    "keywords": [
+      "ICD-10",
+      "automated coding",
+      "explainable AI",
+      "RAG",
+      "clinical coding",
+      "Australian coding standards"
+    ],
+    "added_date": "2026-12-20"
   }
 ]

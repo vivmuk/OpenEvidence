@@ -195,7 +195,7 @@ var hcpAppsData = [
     "category": "reference",
     "evidence": [
      {
-      "q": "In 2026, the hospital marked another technological milestone by becoming the first in Indonesia – and in the Southeast Asia region – to adopt UpToDate® clinical decision support (CDS) with UpToDate® Expert AI, a generative AI-powered layer on top of the rigorously reviewed UpToDate clinical interpre",
+      "q": "In 2026, the hospital marked another technological milestone by becoming the first in Indonesia - and in the Southeast Asia region - to adopt UpToDate® clinical decision support (CDS) with UpToDate® Expert AI, a generative AI-powered layer on top of the rigorously reviewed UpToDate clinical interpre",
       "url": "https://www.wolterskluwer.com/en/expert-insights/indonesian-hospital-accelerates-digitalization-by-leveraging-genai",
       "date": "2026-08-26",
       "conf": "reported"
@@ -320,7 +320,7 @@ var hcpAppsData = [
     "category": "EHR",
     "evidence": [
      {
-      "q": "Oracle Health Launches AI Clinical Capabilities in the UAE Oracle Health AI Agents help doctors spend less time charting and more time with patients Dubai, United Arab Emirates—Dec 10, 2026 Oracle Health today announced the availability of Oracle Health AI Agents clinical note capabilities in",
+      "q": "Oracle Health Launches AI Clinical Capabilities in the UAE Oracle Health AI Agents help doctors spend less time charting and more time with patients Dubai, United Arab Emirates - Dec 10, 2026 Oracle Health today announced the availability of Oracle Health AI Agents clinical note capabilities in",
       "url": "https://www.oracle.com/news/announcement/oracle-health-launches-ai-clinical-capabilities-in-the-uae-2026-12-10/",
       "date": "2026-12-10",
       "conf": "documented"

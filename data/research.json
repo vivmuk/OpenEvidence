@@ -27175,5 +27175,287 @@
     ],
     "date_added": "2026-12-19",
     "id": "pubmed-43211617"
+  },
+  {
+    "id": "pmid:43217260",
+    "pmid": "43217260",
+    "doi": "10.1177/20552076261499991",
+    "title": "A guideline-adherent hierarchical multi-agent system for precision management of coronary artery disease: A retrospective proof-of-concept evaluation.",
+    "authors": "Jin G, Liu L, Wu Q, Piao Z, Mu R, Dong C, Zhang S, Zhao W",
+    "journal": "Digit Health",
+    "pub_date": "2026-11-29",
+    "source": "PubMed",
+    "category": "clinical_ai_cdss",
+    "summary": "Hierarchical multi-agent LLM system for CAD management aligned with 50 clinical guidelines. 50 complex cases, 4 foundation models (Doubao, GLM, DeepSeek, GPT-4o). Doubao-backend achieved highest utility (4.35/5), significantly outperforming GPT-4o (3.64/5, p<0.001). Multi-agent system had superior stability (CV 15.6%) and no critical violations vs GPT-4o deficiencies in completeness and contraindication awareness.",
+    "keywords": [
+      "multi-agent system",
+      "clinical decision support",
+      "coronary artery disease",
+      "guideline adherence",
+      "RAG",
+      "LLM benchmark"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43217244",
+    "pmid": "43217244",
+    "doi": "10.1177/20552076261505141",
+    "title": "Clinical decision support systems and digital decision support technologies in hemodialysis care: A scoping review.",
+    "authors": "Song H, Huang L, Yao S, Dong Y, Xu X, Chen L, Fang Y, Ma G, Shen X, Shen H",
+    "journal": "Digit Health",
+    "pub_date": "2026-11-06",
+    "source": "PubMed",
+    "category": "cdss_review",
+    "summary": "Scoping review of CDSS in maintenance hemodialysis. 23 studies, 5 application areas: treatment/medication adjustment, clinical risk stratification, intradialytic safety monitoring, education/information support, patient information management. Knowledge-based rules, predictive models, monitoring technologies. Benefits inconsistent, evaluation methods heterogeneous.",
+    "keywords": [
+      "CDSS",
+      "hemodialysis",
+      "scoping review",
+      "clinical decision support"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43217237",
+    "pmid": "43217237",
+    "doi": "10.1177/20552076261508364",
+    "title": "Performance of GPT-5 and DeepSeek in clinical problems concerning jaundice based on text-based data.",
+    "authors": "Li D, Yang X, Li Q, Du C, Wang S, Lv H, Gu W, Wei J, Wang G",
+    "journal": "Digit Health",
+    "pub_date": "2026-11-11",
+    "source": "PubMed",
+    "category": "llm_clinical_benchmark",
+    "summary": "GPT-5 vs DeepSeek on 100 jaundice cases across classification, diagnosis, treatment. No significant difference between models. Both declined from classification to treatment tasks (accuracy Friedman chi2 22.97/23.32, p<0.001). Classification outperformed treatment by 0.36-0.41 points.",
+    "keywords": [
+      "GPT-5",
+      "DeepSeek",
+      "jaundice",
+      "LLM benchmark",
+      "clinical reasoning"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43217197",
+    "pmid": "43217197",
+    "doi": "10.1177/20552076261497162",
+    "title": "Patient-facing large language model assistants for chronic constipation education: A comparative study of expert evaluation, readability, and patient acceptability.",
+    "authors": "Gu Y, Qiang S, Xu Z, Zhang H, Peng X, Yu H, Xu M",
+    "journal": "Digit Health",
+    "pub_date": "2026-10-24",
+    "source": "PubMed",
+    "category": "llm_patient_education",
+    "summary": "4 LLM assistants (ChatGPT-4o, DeepSeek V3, Qwen3, MedGo V1) for chronic constipation education. 15 questions, 2 scenarios, 6 expert domains. Qwen3 highest domain specificity and actionability. DeepSeek V3 highest patient acceptability (4.22). No single model consistently outperformed others.",
+    "keywords": [
+      "LLM",
+      "patient education",
+      "constipation",
+      "comparative study",
+      "readability"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43217163",
+    "pmid": "43217163",
+    "doi": "10.1177/20552076261495459",
+    "title": "Usability and acceptability of an LLM-Enabled collaborative care app for home-based depression support: A multi-stakeholder mixed-methods study.",
+    "authors": "Chen Y, Li Y, Xiong Y, Ji S, Ding X, Deng Y, Yang F",
+    "journal": "Digit Health",
+    "pub_date": "2026-10-08",
+    "source": "PubMed",
+    "category": "llm_clinical_support",
+    "summary": "CloudEcho LLM app for home-based depression support. 30 participants (10 patients, 10 caregivers, 10 clinical experts). Mean SUS 77.50 (patients 83.25, caregivers 79.25, experts 70.00). Patients valued low-burden expression, caregivers care coordination, experts emphasized privacy/safety boundaries. LLM as bounded intermediary, not autonomous agent.",
+    "keywords": [
+      "LLM",
+      "depression",
+      "usability",
+      "mixed-methods",
+      "collaborative care"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43217138",
+    "pmid": "43217138",
+    "doi": "10.1177/20552076261506548",
+    "title": "Agreement and repeatability of general-purpose large language model recommendations for pediatric IOL power and target refraction.",
+    "authors": "Bai L, Lin X, Wang X, Zhao X, Yang Y, Wang A, Yang J",
+    "journal": "Digit Health",
+    "pub_date": "2026-11-04",
+    "source": "PubMed",
+    "category": "llm_clinical_benchmark",
+    "summary": "4 LLMs (ChatGPT 5.6 Sol, Gemini 3.0 Pro, DeepSeek V4, Doubao) for pediatric IOL planning. 51 eyes/37 children. Mean absolute target error 0.63-0.93D, 25.5-54.9% within +/-0.50D. IOL power error 2.53-4.92D, 5.9-31.4% within +/-1.00D. Repeatability 45.1-98.0% for target, 0-33.3% for IOL power. Not reliable for independent pediatric IOL planning.",
+    "keywords": [
+      "LLM",
+      "IOL",
+      "pediatric",
+      "ophthalmology",
+      "repeatability",
+      "benchmark"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43217124",
+    "pmid": "43217124",
+    "doi": "10.1177/20552076261501761",
+    "title": "Artificial intelligence in pharmacogenomics: From data integration to clinical decision support.",
+    "authors": "Fang X, Ji PY, Mei C, Zhu XX, Gong WJ, Wu SL",
+    "journal": "Digit Health",
+    "pub_date": "2026-10-26",
+    "source": "PubMed",
+    "category": "ai_cdss_review",
+    "summary": "Narrative review of AI in pharmacogenomics. Covers ML, DL, graph neural networks, LLMs for drug efficacy/toxicity prediction and genotype-guided clinical decision-making. Positions CPIC, DPWG, PharmGKB, PharmCAT as operational infrastructure. Barriers: data scarcity, bias, interpretability, clinical integration, star-allele calling, phenoconversion, EHR integration, alert fatigue.",
+    "keywords": [
+      "pharmacogenomics",
+      "AI",
+      "clinical decision support",
+      "review",
+      "precision medicine"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43216470",
+    "pmid": "43216470",
+    "doi": "10.1016/j.jocn.2026.112467",
+    "title": "Evaluating large language models for clinical EEG interpretation: A comparative analysis with neurologists.",
+    "authors": "Barut H, Kamişli Ö, Metin G",
+    "journal": "J Clin Neurosci",
+    "pub_date": "2026-12-19",
+    "source": "PubMed",
+    "category": "llm_clinical_benchmark",
+    "summary": "4 LLMs evaluated on 80 EEG recordings (40 normal, 40 abnormal) vs expert neurologists. Gemini highest agreement (specificity 100%, sensitivity 72.5%). GPT-4o high specificity but low sensitivity. Claude and Grok overdiagnosis tendencies. LLMs show promise but require clinician oversight.",
+    "keywords": [
+      "LLM",
+      "EEG",
+      "neurology",
+      "benchmark",
+      "clinical interpretation"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43216220",
+    "pmid": "43216220",
+    "doi": "10.1111/jebm.70225",
+    "title": "Generative Artificial Intelligence in Clinical Practice Guideline Appraisal: Large Language Model Performance Versus Human AGREE II Ratings.",
+    "authors": "Kim JK, Misseri R, Koyle MA, Lorenzo AJ, Rickard M, Chua ME",
+    "journal": "J Evid Based Med",
+    "pub_date": "2026-12-18",
+    "source": "PubMed",
+    "category": "llm_clinical_benchmark",
+    "summary": "LLM performance vs human AGREE II ratings for clinical practice guideline appraisal. (Abstract not available - ahead of print.)",
+    "keywords": [
+      "LLM",
+      "guideline appraisal",
+      "AGREE II",
+      "benchmark",
+      "evidence-based medicine"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43214303",
+    "pmid": "43214303",
+    "doi": "10.5492/wjccm.125980",
+    "title": "Artificial intelligence in neurocritical care medical rounds.",
+    "authors": "Salazar-Ruíz S, Barrios-Martínez DD, Cárdenas-Bohórquez L",
+    "journal": "World J Crit Care Med",
+    "pub_date": "2026-12-09",
+    "source": "PubMed",
+    "category": "ai_clinical_review",
+    "summary": "Review of AI in neurocritical care medical rounds. ML, DL, NLP applications transforming rounds into real-time data-driven CDSS. Describes structured documentation template and AI-augmented progress note protocol implemented in neurocritical care unit at Hospital Universitario San Vicente Fundación.",
+    "keywords": [
+      "AI",
+      "neurocritical care",
+      "medical rounds",
+      "CDSS",
+      "clinical decision support"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43214211",
+    "pmid": "43214211",
+    "doi": "10.1177/20552076261490211",
+    "title": "Evaluation of large language model-based chatbots in hearing aid consultations: A comparative study of experts and non-experts.",
+    "authors": "Byun Y, Lee D, Kwak C, Yoon CY, Seo YJ",
+    "journal": "Digit Health",
+    "pub_date": "2026-09-26",
+    "source": "PubMed",
+    "category": "llm_clinical_benchmark",
+    "summary": "3 LLMs (ChatGPT, HyperCLOVA X, MaumAI) evaluated on 33 hearing aid consultation items. 20 experts and 33 non-experts rated. ChatGPT preferred by both groups. Low consistency (Kendall's W < 0.07). Experts prioritized clinical precision, non-experts preferred empathy/readability. Need for domain-specific sLLM.",
+    "keywords": [
+      "LLM",
+      "hearing aid",
+      "auditory",
+      "comparative",
+      "expert evaluation"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43214181",
+    "pmid": "43214181",
+    "doi": "10.1177/20552076261484732",
+    "title": "Performance and clinical utility of a large language model for automated comorbidity identification from hospital discharge summaries.",
+    "authors": "Chu YC, Ho Y, Lien CY, Hsu CY, Kuo CT, Tarng DC, Lin KH, Chen TH",
+    "journal": "Digit Health",
+    "pub_date": "2026-12-12",
+    "source": "PubMed",
+    "category": "llm_clinical_application",
+    "summary": "Self-hosted LLM for comorbidity identification from 100 discharge summaries (CKD patients). 2000 patient-comorbidity pairs. LLM accuracy 99.3%, precision 96.2%, recall 98.4%, F1 97.3% vs discordance-adjudicated reference. LLM supported in 69.6% of discordant pairs. 80% reduction in label-generation time (32 vs 160 min).",
+    "keywords": [
+      "LLM",
+      "comorbidity identification",
+      "discharge summaries",
+      "clinical utility",
+      "NLP"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43214141",
+    "pmid": "43214141",
+    "doi": "10.1177/20552076261492798",
+    "title": "Multilingual reliability of AI-generated health information on frozen shoulder: A comparative study of three Chinese large language models.",
+    "authors": "Wang X, Liu M, Xu W, Cai C",
+    "journal": "Digit Health",
+    "pub_date": "2026-09-26",
+    "source": "PubMed",
+    "category": "llm_clinical_benchmark",
+    "summary": "3 Chinese LLMs (DeepSeek, DouBao, Kimi) evaluated on 16 frozen shoulder questions in Chinese and English. Inter-rater kappa 0.449 (unweighted) / 0.604 (weighted). Chinese responses higher accuracy. DeepSeek significantly better in Chinese (p<0.001). 6.25% inaccurate responses. Cross-language consistency model-dependent.",
+    "keywords": [
+      "LLM",
+      "frozen shoulder",
+      "multilingual",
+      "reliability",
+      "Chinese LLM"
+    ],
+    "added_date": "2026-12-20"
+  },
+  {
+    "id": "pmid:43213915",
+    "pmid": "43213915",
+    "doi": "10.3389/fdgth.2026.1974245",
+    "title": "Explainable automated ICD-10-AM and ACHI code assignment using Australian coding standards.",
+    "authors": "Kaur R, Obst O, Ginige JA",
+    "journal": "Front Digit Health",
+    "pub_date": "2026-12-04",
+    "source": "PubMed",
+    "category": "ai_clinical_coding",
+    "summary": "Transformer-based multi-label model for ICD-10-AM/ACHI coding from discharge summaries with ACS-guided RAG explanation. F1 0.5125 (ICD-10-AM) / 0.5553 (ACHI). ACS-guided stage increased principal-diagnosis exact-match from 43.29% to 58.61%. Predictions with evidence support 64.30% vs 47.49% without.",
+    "keywords": [
+      "ICD-10",
+      "automated coding",
+      "explainable AI",
+      "RAG",
+      "clinical coding",
+      "Australian coding standards"
+    ],
+    "added_date": "2026-12-20"
   }
 ]

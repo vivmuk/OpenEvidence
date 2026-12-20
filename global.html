@@ -53,7 +53,7 @@
       <div class="oe-map-head">
         <h3>Where <span class="accent">OpenEvidence</span> is available</h3>
       </div>
-      <p class="oe-map-note">Each shaded country is one we found dated, sourced evidence for. Click a country to read the claim and its source. This shows <strong>availability and documented deployments</strong> — it is not a usage ranking, and the public record does not support one.</p>
+      <p class="oe-map-note">Each shaded country is one we found dated, sourced evidence for. Click a country to read the claim and its source. This shows <strong>availability and documented deployments</strong> - it is not a usage ranking, and the public record does not support one.</p>
       <div class="oe-map-stage" id="oeMapStage">
         <svg class="oe-map-svg" id="oeMapSvg" viewBox="0 0 960 480" role="img" aria-label="World map showing OpenEvidence availability by country"></svg>
       </div>
@@ -428,7 +428,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     if (typeof topojson === 'undefined') {
-      if (statusEl) statusEl.textContent = 'Map library unavailable — see the deployment list below.';
+      if (statusEl) statusEl.textContent = 'Map library unavailable - see the deployment list below.';
       renderDeployments();
       return;
     }
@@ -436,7 +436,7 @@ document.addEventListener('DOMContentLoaded', function () {
       .then(function (r) { return r.json(); })
       .then(draw)
       .catch(function () {
-        if (statusEl) statusEl.textContent = 'Map geometry unavailable — see the deployment list below.';
+        if (statusEl) statusEl.textContent = 'Map geometry unavailable - see the deployment list below.';
         renderDeployments();
       });
   } catch (e) { console.error('[OE] map failed:', e.message); }

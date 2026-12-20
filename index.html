@@ -77,13 +77,13 @@
       <p class="oe-fresh"><span class="freshness-dot"></span><span id="oeFreshLine">Deriving data date…</span></p>
     </div>
 
-    <!-- 1. LATEST UPDATES — the top slot. Recency-ranked, grouped by day. -->
+    <!-- 1. LATEST UPDATES - the top slot. Recency-ranked, grouped by day. -->
     <section class="oe-latest" id="whatsNew" aria-labelledby="oeLatestH">
       <div class="oe-latest-head">
         <h2 id="oeLatestH">Latest updates</h2>
         <span class="oe-latest-count" id="oeLatestCount"></span>
       </div>
-      <p class="oe-latest-sub">Newest first, straight from the tracker runs. Everything below is derived from the data files — no date here is typed in by hand.</p>
+      <p class="oe-latest-sub">Newest first, straight from the tracker runs. Everything below is derived from the data files - no date here is typed in by hand.</p>
       <div id="whatsNewContent" data-region="latest-updates" data-source="whatsNewData"></div>
     </section>
 
@@ -102,7 +102,7 @@
       <ul class="oe-rec-list" id="oeRecList" data-region="latest-across-site" data-source="merged"></ul>
     </section>
 
-    <!-- 4. DIRECTORY — every page, with a live record count -->
+    <!-- 4. DIRECTORY - every page, with a live record count -->
     <section class="oe-dir" aria-labelledby="oeDirH">
       <div class="oe-sec-head">
         <h2 id="oeDirH">Every <span class="accent">page</span></h2>
@@ -144,7 +144,7 @@
       </div>
     </section>
 
-    <!-- 6. TOP SIGNALS — demoted below the fold, kept, and honest about age -->
+    <!-- 6. TOP SIGNALS - demoted below the fold, kept, and honest about age -->
     <details class="oe-fold" id="oeSignalsFold">
       <summary>
         <span class="oe-fold-title">Top <span class="accent">Signals</span></span>
@@ -155,7 +155,7 @@
       </div>
     </details>
 
-    <!-- 7. UPDATES ARCHIVE — every whatsNew record renders here -->
+    <!-- 7. UPDATES ARCHIVE - every whatsNew record renders here -->
     <section class="oe-archive" id="oeArchiveWrap" aria-labelledby="oeArchH">
       <div class="oe-sec-head">
         <h2 id="oeArchH">Updates <span class="accent">archive</span></h2>
@@ -270,7 +270,7 @@ function renderWhatsNew() {
   if (typeof whatsNewData === 'undefined' || !whatsNewData || !whatsNewData.length) {
     setAttr(host, 'data-state', 'error');
     setAttr(host, 'data-count', '0');
-    host.innerHTML = '<div class="oe-empty">Latest updates unavailable — <code>data/whatsNew.js</code> did not load.</div>';
+    host.innerHTML = '<div class="oe-empty">Latest updates unavailable - <code>data/whatsNew.js</code> did not load.</div>';
     return;
   }
 
@@ -374,7 +374,7 @@ function renderWhatsNew() {
       for (var ai = 0; ai < months[mi].items.length; ai++) {
         var ar = months[mi].items[ai];
         ahtml += '<li class="oe-archive-item">';
-        ahtml += '<span class="oe-archive-date">' + esc(ar.p ? fmt(ar.p) : '—') + '</span>';
+        ahtml += '<span class="oe-archive-date">' + esc(ar.p ? fmt(ar.p) : ' - ') + '</span>';
         ahtml += '<span><span class="oe-archive-cat">' + esc(ar.cat) + '</span>';
         ahtml += '<div class="oe-archive-title">' + esc(ar.title) + '</div>';
         ahtml += '<div class="oe-archive-desc">' + esc(ar.desc) + '</div></span>';
@@ -394,7 +394,7 @@ function renderWhatsNew() {
 
 /* ---------------------------------------------------------------------
    Page registry: one entry per page. `globals` are the REAL names audited
-   from data/*.js — publishers is `const PUBLISHERS`, not publishersData.
+   from data/*.js - publishers is `const PUBLISHERS`, not publishersData.
    --------------------------------------------------------------------- */
 var OE_REGISTRY = [
   { group: 'Overview', name: 'Overview', href: './', globals: ['whatsNewData'], files: ['data/whatsNew.js'], dateField: 'date' },
@@ -504,7 +504,7 @@ function oeRenderKpis() {
 
   tiles.push({
     label: 'Latest update',
-    value: newestKey !== null ? oeFmtKey(newestKey) : '—',
+    value: newestKey !== null ? oeFmtKey(newestKey) : ' - ',
     delta: newestKey !== null ? oeAgeLabel(oeAgeDays(newestKey)) : 'source not loaded',
     unknown: newestKey === null
   });
@@ -520,18 +520,18 @@ function oeRenderKpis() {
       if (d && d.getTime() >= floor && d.getTime() <= newestDate.getTime()) in7++;
     }
   }
-  tiles.push({ label: 'Updates, 7 days', value: newestKey !== null ? String(in7) : '—',
+  tiles.push({ label: 'Updates, 7 days', value: newestKey !== null ? String(in7) : ' - ',
                delta: wn.length + ' tracked in total', unknown: newestKey === null });
 
   tiles.push({ label: 'Tracked pages', value: String(OE_REGISTRY.length), delta: 'all linked below', unknown: false });
 
   var sig = (typeof signalsData !== 'undefined' && signalsData) ? signalsData : null;
-  tiles.push({ label: 'Signals ranked', value: sig ? String(sig.length) : '—',
+  tiles.push({ label: 'Signals ranked', value: sig ? String(sig.length) : ' - ',
                delta: sig ? 'materiality order' : 'source not loaded', unknown: !sig });
 
   var met = (typeof siteMetrics !== 'undefined' && siteMetrics && siteMetrics.latest) ? siteMetrics.latest : null;
   var val = met && met.valuation ? met.valuation.display : null;
-  tiles.push({ label: 'Valuation', value: val || '—',
+  tiles.push({ label: 'Valuation', value: val || ' - ',
                delta: met && met.valuation && met.valuation.month ? met.valuation.month : 'source not loaded',
                unknown: !val });
 
@@ -574,7 +574,7 @@ function oeRenderRecency() {
     var arr = oeGlobal(src.global);
     if (arr === undefined || arr === null) {
       anyMissing = true;
-      chips += '<a class="oe-src-chip is-missing" href="' + oeEsc(src.href) + '">' + oeEsc(src.kind) + ' — unavailable</a>';
+      chips += '<a class="oe-src-chip is-missing" href="' + oeEsc(src.href) + '">' + oeEsc(src.kind) + ' - unavailable</a>';
       continue;
     }
     var list = Array.isArray(arr) ? arr : [];
@@ -590,7 +590,7 @@ function oeRenderRecency() {
       merged.push({ p: p, kind: src.kind, href: src.href, rec: rec, src: src });
       taken++;
     }
-    var newestLabel = newest !== null ? oeFmtKey(newest) : '—';
+    var newestLabel = newest !== null ? oeFmtKey(newest) : ' - ';
     var age = newest !== null ? oeAgeDays(newest) : null;
     chips += '<a class="oe-src-chip' + (age !== null && age > 14 ? ' is-stale' : '') + '" href="' + oeEsc(src.href) + '">' +
              oeEsc(src.kind) + ' ' + oeEsc(newestLabel) + '</a>';
@@ -626,7 +626,7 @@ function oeRenderRecency() {
   host.setAttribute('data-state', merged.length ? 'ok' : 'empty');
   host.innerHTML = merged.length
     ? rows
-    : '<li class="oe-empty">No dated records available yet — open <a href="timeline">Timeline</a> or <a href="publications">Publications</a>.</li>';
+    : '<li class="oe-empty">No dated records available yet - open <a href="timeline">Timeline</a> or <a href="publications">Publications</a>.</li>';
 }
 
 function oeSignalsNote() {
@@ -636,7 +636,7 @@ function oeSignalsNote() {
   if (k === null) return;
   var age = oeAgeDays(k);
   var label = oeFmtKey(k);
-  el.textContent = 'Ranked by materiality, not recency — newest signal ' + label +
+  el.textContent = 'Ranked by materiality, not recency - newest signal ' + label +
                    ' (' + oeAgeLabel(age) + ').';
   if (age !== null && age > 14) el.classList.add('is-stale');
 }
