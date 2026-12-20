@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenEvidence Insights - What Clinicians Use, by Country</title>
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('oe-theme');
+    if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {}
+})();
+</script>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="pubs.css">
+<script type="speculationrules">
+{ "prerender": [{ "where": { "selector_matches": ".nav-links a" }, "eagerness": "moderate" }] }
+</script>
+</head>
+<body>
+<div class="sidebar-overlay" id="sidebarOverlay" role="presentation" aria-hidden="true" onclick="toggleSidebar()"></div>
+<div class="sidebar oe-sidebar" id="sidebar">
+  <div class="brand"><span class="brand-dot"></span> OpenEvidence Insights</div>
+  <div class="nav-links">
+    <a href="./">📊 Overview</a>
+    <a href="timeline">📅 Timeline</a>
+    <a href="funding">💰 Funding</a>
+    <a href="products">🚀 Products</a>
+    <a href="features">🧩 Features</a>
+    <a href="competitors">⚔️ Competitors</a>
+    <a href="partnerships">🤝 Partnerships</a>
+    <a href="publishers">🗞️ Publishers</a>
+    <a href="tech">⚙️ Tech Stack</a>
+    <a href="models">🧬 Model Stack</a>
+    <a href="pharma">💊 Pharma</a>
+    <a href="benchmarks">🔬 Benchmarks</a>
+    <a href="sct">🧪 SCT Benchmark</a>
+    <a href="publications">📄 Publications</a>
+    <a href="hcp-apps" class="active">🩺 Clinician Apps</a>
+    <a href="doximity">🩺 Doximity Ask</a>
+    <a href="abridge">🌉 Abridge</a>
+    <a href="personal-health-agents">🫀 Personal Health Agents</a>
+    <a href="global">🌍 Global Landscape</a>
+    <a href="future">🔮 Future</a>
+    <a href="sources">📚 Sources</a>
+  </div>
+  <div class="sidebar-footer">
+    <button class="theme-toggle" aria-pressed="false" onclick="toggleTheme()">☀ Light Mode</button>
+    <div class="updated-info">Data date unknown</div>
+  </div>
+</div>
+<div class="main-content oe-main">
+  <button id="hamburger" class="hamburger" aria-label="Open navigation menu" aria-expanded="false" onclick="toggleSidebar()">☰</button>
+  <div class="oe-progress" aria-hidden="true"></div>
+
+<section id="hcpApps">
+  <div class="container">
+    <h1 class="page-title">What clinicians <span class="accent">actually use</span>, by country</h1>
+    <p class="section-sub">Fifty countries, each showing which clinical apps we can find evidence of healthcare professionals using. Every claim carries its source, its date and a verbatim quote, so you can check it. <strong>This is not a usage ranking and must not be read as market share</strong> — the public record does not support one.</p>
+
+    <div class="jc-cov" id="appCoverage"></div>
+
+    <div class="jc-tabs" id="appFilters" role="tablist" aria-label="Filter countries">
+      <button type="button" class="jc-tab" role="tab" aria-selected="true" data-f="all">All countries <span class="jc-n" id="cntAll">0</span></button>
+      <button type="button" class="jc-tab" role="tab" aria-selected="false" data-f="sourced">With evidence <span class="jc-n" id="cntSourced">0</span></button>
+      <button type="button" class="jc-tab" role="tab" aria-selected="false" data-f="none">No public data <span class="jc-n" id="cntNone">0</span></button>
+    </div>
+    <p class="jc-tabnote" id="appNote"></p>
+
+    <div class="jc-list" id="appList"></div>
+  </div>
+</section>
+</div>
+
+<script src="data/metrics.js"></script>
+<script src="shared.js"></script>
+<script src="chat.js" defer></script>
+<script src="data/whatsNew.js"></script>
+<script src="data/hcpApps.js"></script>
+<script>
+window.addEventListener('load', function () {
+  try {
+    var esc = function (s) {
+      if (s === null || s === undefined) return '';
+      return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+                      .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+    };
+    var data = (typeof hcpAppsData !== 'undefined' && hcpAppsData) ? hcpAppsData : [];
+    var filter = 'all';
+
+    function card(c) {
+      var h = '<article class="jc-card ' + (c.status === 'sourced' ? 'is-oe' : 'is-other') + '">';
+      h += '<div class="jc-cite">';
+      h += '<div class="jc-badges">';
+      h += '<span class="oe-eval-tag">' + esc(c.region) + '</span>';
+      if (c.status === 'sourced') h += '<span class="oe-highlight-tag">' + c.apps.length + ' app' + (c.apps.length > 1 ? 's' : '') + ' with evidence</span>';
+      else h += '<span class="oe-eval-tag">No public data</span>';
+      h += '</div>';
+      h += '<h4 class="jc-title">' + esc(c.flag) + ' ' + esc(c.name) + '</h4>';
+      h += '</div>';
+
+      if (c.status !== 'sourced') {
+        h += '<section class="jc-sec jc-missing"><h5>Evidence</h5>';
+        h += '<p>We searched for named apps in use here and found nothing publishable. That is a fact about the public record, not a claim that clinicians use nothing.</p>';
+        h += '</section></article>';
+        return h;
+      }
+
+      for (var i = 0; i < c.apps.length; i++) {
+        var a = c.apps[i];
+        h += '<section class="jc-sec jc-usage"><h5>' + esc(a.app) + ' · ' + esc(a.category) + '</h5>';
+        if (a.weak) {
+          h += '<p class="jc-missing"><strong>Weak evidence.</strong> ' + esc(a.weak) + '</p>';
+        }
+        for (var e = 0; e < a.evidence.length; e++) {
+          var ev = a.evidence[e];
+          h += '<p>“' + esc(ev.q) + '”</p>';
+          h += '<div class="jc-links">';
+          if (ev.url) h += '<a href="' + esc(ev.url) + '" target="_blank" rel="noopener">Source →</a>';
+          h += '<span class="jc-plain">' + esc(ev.date || 'no date') + ' · ' + esc(ev.conf) + '</span>';
+          h += '</div>';
+        }
+        h += '</section>';
+      }
+      h += '</article>';
+      return h;
+    }
+
+    function render() {
+      var rows = data.filter(function (c) {
+        if (filter === 'sourced') return c.status === 'sourced';
+        if (filter === 'none') return c.status !== 'sourced';
+        return true;
+      });
+      var host = document.getElementById('appList');
+      if (!host) return;
+      host.setAttribute('data-region', 'hcp-apps');
+      host.setAttribute('data-source', 'hcpAppsData');
+      host.setAttribute('data-state', rows.length ? 'ok' : 'empty');
+      host.setAttribute('data-count', String(rows.length));
+      host.innerHTML = rows.length ? rows.map(card).join('')
+        : '<div class="oe-empty">No countries in this view.</div>';
+    }
+
+    var sourced = data.filter(function (c) { return c.status === 'sourced'; });
+    var evTotal = 0;
+    sourced.forEach(function (c) { c.apps.forEach(function (a) { evTotal += a.evidence.length; }); });
+    var set = function (id, v) { var el = document.getElementById(id); if (el) el.textContent = v; };
+    set('cntAll', data.length); set('cntSourced', sourced.length); set('cntNone', data.length - sourced.length);
+
+    var cov = document.getElementById('appCoverage');
+    if (cov) {
+      cov.innerHTML =
+        '<span class="jc-cov-chip">' + data.length + ' countries</span>' +
+        '<span class="jc-cov-chip">' + sourced.length + ' with sourced evidence</span>' +
+        '<span class="jc-cov-chip is-warn">' + (data.length - sourced.length) + ' with no public data</span>' +
+        '<span class="jc-cov-chip">' + evTotal + ' evidence items</span>';
+    }
+
+    var notes = {
+      all: 'All fifty countries. Those without evidence are shown rather than hidden.',
+      sourced: 'Countries where we found a sentence naming the country, a specific app and an adoption claim.',
+      none: 'Countries we searched and found nothing publishable for. Shown so the gap is visible.'
+    };
+    var note = document.getElementById('appNote');
+    if (note) note.textContent = notes.all;
+
+    render();
+
+    var bar = document.getElementById('appFilters');
+    if (bar) {
+      bar.addEventListener('click', function (ev) {
+        var btn = ev.target.closest ? ev.target.closest('.jc-tab') : null;
+        if (!btn) return;
+        filter = btn.getAttribute('data-f') || 'all';
+        var all = bar.querySelectorAll('.jc-tab');
+        for (var i = 0; i < all.length; i++) all[i].setAttribute('aria-selected', 'false');
+        btn.setAttribute('aria-selected', 'true');
+        if (note) note.textContent = notes[filter] || '';
+        if (typeof oeSwap === 'function') { oeSwap(render); } else { render(); }
+      });
+    }
+  } catch (e) { console.error('[OE] hcp apps render failed:', e.message); }
+});
+</script>
+</body>
+</html>
