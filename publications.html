@@ -3,14 +3,30 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Publications - OpenEvidence Insights</title>
-<meta name="description" content="Published research papers referencing OpenEvidence.">
+<title>OpenEvidence Insights - Publications Journal Club</title>
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('oe-theme');
+    if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {}
+})();
+</script>
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="pubs.css">
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": { "selector_matches": ".nav-links a" },
+    "eagerness": "moderate"
+  }]
+}
+</script>
 </head>
 <body>
 <div class="sidebar-overlay" id="sidebarOverlay" role="presentation" aria-hidden="true" onclick="toggleSidebar()"></div>
-<div class="sidebar" id="sidebar">
+<div class="sidebar oe-sidebar" id="sidebar">
   <div class="brand"><span class="brand-dot"></span> OpenEvidence Insights</div>
   <div class="nav-links">
     <a href="./">📊 Overview</a>
@@ -36,51 +52,78 @@
   </div>
   <div class="sidebar-footer">
     <button class="theme-toggle" aria-pressed="false" onclick="toggleTheme()">☀ Light Mode</button>
-    <div class="updated-info">Updated: Sep 29, 2026</div>
+    <div class="updated-info">Data date unknown</div>
   </div>
 </div>
-<div class="main-content">
+<div class="main-content oe-main">
   <button id="hamburger" class="hamburger" aria-label="Open navigation menu" aria-expanded="false" onclick="toggleSidebar()">☰</button>
+  <div class="oe-progress" aria-hidden="true"></div>
+
 <section id="publications">
   <div class="container">
-    <h1 class="page-title">PubMed <span class="accent">Publications</span></h1>
-    <p class="section-sub"><span data-count="publications">60</span> papers mentioning OpenEvidence on PubMed. Latest publications from the past week. Updated daily via PubMed API.</p>
-    <div class="pub-filters" id="pubFilters" role="group" aria-label="Filter publications by how OpenEvidence appears">
-      <button type="button" class="pub-filter is-active" data-tier="all">All <span id="pubCountAll">0</span></button>
-      <button type="button" class="pub-filter" data-tier="highlight"><span class="dot dot-highlight"></span>OpenEvidence studies <span id="pubCountHighlight">0</span></button>
-      <button type="button" class="pub-filter" data-tier="evaluated"><span class="dot dot-evaluated"></span>OE evaluated <span id="pubCountEvaluated">0</span></button>
-      <button type="button" class="pub-filter" data-tier="other">Other clinical AI <span id="pubCountOther">0</span></button>
+    <h1 class="page-title">Publications <span class="accent">Journal Club</span></h1>
+    <p class="section-sub">Every paper the tracker has captured, read the way a journal club reads it: what the tool was, how it was used in the study, and what the authors concluded. Summaries are reproduced from the tracker record — nothing here is inferred or written for effect.</p>
+
+    <div class="jc-cov" id="pubCoverage"></div>
+
+    <div class="jc-tabs" id="pubFilters" role="tablist" aria-label="Filter publications by tool area">
+      <button type="button" class="jc-tab" role="tab" aria-selected="true" data-tier="all">All <span class="jc-n" id="pubCountAll">0</span></button>
+      <button type="button" class="jc-tab" role="tab" aria-selected="false" data-tier="oe">OpenEvidence <span class="jc-n" id="pubCountOe">0</span></button>
+      <button type="button" class="jc-tab" role="tab" aria-selected="false" data-tier="ambient">Abridge &amp; ambient listening <span class="jc-n" id="pubCountAmbient">0</span></button>
+      <button type="button" class="jc-tab" role="tab" aria-selected="false" data-tier="other">Other clinical decision support <span class="jc-n" id="pubCountOther">0</span></button>
     </div>
-    <div id="pubList"></div>
-    <p style="margin-top:16px;font-size:13px;color:var(--oe-text-muted);">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/?term=OpenEvidence&sort=date" target="_blank" rel="noopener" style="color:var(--oe-orange);">PubMed - OpenEvidence search →</a></p>
+    <p class="jc-tabnote" id="pubTabNote"></p>
+
+    <div class="jc-list" id="pubList"></div>
+
+    <p style="margin-top:24px;font-size:13px;color:var(--oe-text-muted);">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/?term=OpenEvidence&sort=date" target="_blank" rel="noopener" style="color:var(--oe-orange);">PubMed - OpenEvidence search →</a> · Abridge entries come from the Abridge tracker's research file.</p>
   </div>
 </section>
 </div>
+
 <script src="data/metrics.js"></script>
 <script src="shared.js"></script>
 <script src="chat.js" defer></script>
 <script src="data/whatsNew.js"></script>
 <script src="data/publications.js"></script>
+<script src="data/abridgeResearch.js"></script>
 <script>
 
 window.addEventListener('load', function() {
   try {
-    // A couple of entries were appended in the search-index shape
-    // ({t, l, s, h}) rather than the publication shape, which rendered them
-    // as blank cards. Normalise both.
-    //
-    // The tier is computed at RENDER time, not stored in the data file, so
-    // every entry the daily PubMed job appends is classified the moment it
-    // lands. Two tiers, because the page mixes three kinds of paper:
-    //   highlight - OpenEvidence is in the TITLE, so the paper studies IT
-    //   evaluated - OpenEvidence is in the findings, so it was benchmarked
-    //   other    - a general clinical-AI paper the sweep picked up
+    // The render guard extracts the inline blocks that mention pubList and runs
+    // them without shared.js, so this block is self-contained: no oeEsc, no
+    // oeParseDate. Only oeNewBadge / oeIsNew are pre-stubbed by the guard.
+    var esc = function (s) {
+      if (s === null || s === undefined) return '';
+      return String(s)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    };
+    var setAttr = function (el, k, v) {
+      if (el && typeof el.setAttribute === 'function') {
+        try { el.setAttribute(k, v); } catch (e) {}
+      }
+    };
+
     var OE_RE = /open\s?evidence/i;
+    var AMB_RE = /\bambient\b|\bscribe\b|\bdictation\b|\bdocumentation assistant\b/i;
+    var BOILER_RE = /returned by pubmed openevidence search\.?/i;
+
+    // Tier is computed at RENDER time, never stored, so every entry the daily
+    // PubMed job appends is classified the moment it lands.
+    function summaryOf(p) {
+      return (p.findings || p.finding || p.desc || '').trim();
+    }
     function oeTier(p) {
       var title = p.title || p.l || '';
       if (OE_RE.test(title)) return 'highlight';
-      if (OE_RE.test(p.findings || '') || OE_RE.test(p.desc || '')) return 'evaluated';
+      if (OE_RE.test(summaryOf(p))) return 'evaluated';
       return 'other';
+    }
+    function isAmbient(p) {
+      var s = (p.title || p.l || '') + ' ' + summaryOf(p) + ' ' + (p.journal || p.s || '');
+      return AMB_RE.test(s);
     }
     function oeTag(p) {
       var t = oeTier(p);
@@ -92,43 +135,188 @@ window.addEventListener('load', function() {
       }
       return '';
     }
+
+    // Split a captured summary into "how the tool was used" and "what was
+    // concluded". Sentences naming OpenEvidence describe the intervention;
+    // the rest carry the result. Nothing is invented and nothing is dropped.
+    function splitSummary(p) {
+      var raw = summaryOf(p);
+      if (!raw) return { usage: '', concl: '', has: false };
+      var cleaned = raw.replace(BOILER_RE, '').replace(/\s{2,}/g, ' ').trim();
+      if (!cleaned) return { usage: '', concl: '', has: false };
+      var sents = cleaned.split(/(?<=[.!?])\s+/).filter(function (x) { return x.trim().length > 0; });
+      var usage = [], concl = [];
+      sents.forEach(function (s) {
+        if (OE_RE.test(s)) usage.push(s.trim()); else concl.push(s.trim());
+      });
+      return { usage: usage.join(' '), concl: concl.join(' '), has: true, allUsage: usage.length > 0 && concl.length === 0 };
+    }
+
+    function pubCard(p) {
+      var title = p.title || p.l || '';
+      var journal = p.journal || p.s || '';
+      var url = p.url || p.h || '';
+      var tier = oeTier(p);
+      var sp = splitSummary(p);
+      var cls = tier !== 'other' ? 'is-oe' : (isAmbient(p) ? 'is-ambient' : 'is-other');
+      var h = '<article class="jc-card ' + cls + '">';
+      h += '<div class="jc-cite">';
+      h += '<div class="jc-badges">' + oeTag(p) + ' ' + oeNewBadge(p);
+      if (p.type) h += ' <span class="oe-eval-tag">' + esc(p.type) + '</span>';
+      if (isAmbient(p)) h += ' <span class="oe-eval-tag">Ambient listening</span>';
+      h += '</div>';
+      h += '<h4 class="jc-title">';
+      if (url) h += '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(title) + '</a>';
+      else h += esc(title);
+      h += '</h4>';
+      h += '<p class="jc-meta">';
+      if (journal) h += '<span class="jc-journal">' + esc(journal) + '</span>';
+      if (p.authors) h += ' <span class="jc-sep">·</span> ' + esc(p.authors);
+      if (p.date) h += ' <span class="jc-sep">·</span> ' + esc(p.date);
+      if (p.pmid) h += ' <span class="jc-sep">·</span> <span class="jc-id">PMID ' + esc(p.pmid) + '</span>';
+      h += '</p></div>';
+
+      // --- how OpenEvidence was used ---
+      h += '<section class="jc-sec jc-usage"><h5>How OpenEvidence was used</h5>';
+      if (sp.has && sp.usage) h += '<p>' + esc(sp.usage) + '</p>';
+      else if (tier === 'highlight') h += '<p>OpenEvidence is the subject of this study, named in the title. The captured summary does not describe the method.</p>';
+      else if (sp.has) h += '<p>The captured summary does not describe how OpenEvidence was used in this study.</p>';
+      else h += '<p class="jc-missing">Not captured in the tracker record.</p>';
+      h += '</section>';
+
+      // --- conclusions ---
+      h += '<section class="jc-sec"><h5>Findings &amp; conclusions</h5>';
+      if (sp.has && sp.concl) h += '<p>' + esc(sp.concl) + '</p>';
+      else if (sp.has && sp.allUsage) h += '<p>The captured summary is entirely the usage description above; no separate result or conclusion was recorded.</p>';
+      else h += '<p class="jc-missing">Not captured — open the PubMed record for the abstract.</p>';
+      h += '</section>';
+
+      h += '<div class="jc-links">';
+      if (url) h += '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + (p.pmid ? 'PubMed ' + esc(p.pmid) : 'Source') + ' →</a>';
+      if (p.doi) {
+        var doi = String(p.doi);
+        var doiUrl = /^https?:\/\//i.test(doi) ? doi : 'https://doi.org/' + doi;
+        h += '<a href="' + esc(doiUrl) + '" target="_blank" rel="noopener">DOI →</a>';
+      }
+      if (!url && !p.doi) h += '<span class="jc-plain">No link recorded</span>';
+      h += '</div></article>';
+      return h;
+    }
+
+    function abridgeCard(r) {
+      var h = '<article class="jc-card is-ambient">';
+      h += '<div class="jc-cite">';
+      h += '<div class="jc-badges"><span class="oe-eval-tag">Abridge research</span></div>';
+      h += '<h4 class="jc-title">';
+      if (r.url) h += '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.title || '') + '</a>';
+      else h += esc(r.title || '');
+      h += '</h4>';
+      h += '<p class="jc-meta">';
+      if (r.type) h += '<span class="jc-journal">' + esc(r.type) + '</span>';
+      if (r.date) h += ' <span class="jc-sep">·</span> ' + esc(r.date);
+      h += '</p></div>';
+      h += '<section class="jc-sec jc-usage"><h5>Study design</h5><p>' + esc(r.type || 'Not recorded') + '</p></section>';
+      h += '<section class="jc-sec"><h5>Findings &amp; conclusions</h5>';
+      h += r.finding ? '<p>' + esc(r.finding) + '</p>' : '<p class="jc-missing">Not captured.</p>';
+      h += '</section>';
+      if (r.caveat) {
+        h += '<section class="jc-sec jc-caveat"><h5>Caveats</h5><p>' + esc(r.caveat) + '</p></section>';
+      }
+      h += '<div class="jc-links">';
+      if (r.url) h += '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">Source →</a>';
+      else h += '<span class="jc-plain">No link recorded</span>';
+      h += '</div></article>';
+      return h;
+    }
+
+    var pubs = (typeof publicationsData !== 'undefined' && publicationsData) ? publicationsData : [];
+    var abr = (typeof abridgeResearchData !== 'undefined' && abridgeResearchData) ? abridgeResearchData : [];
+
+    function matches(tier, p) {
+      var t = oeTier(p), amb = isAmbient(p);
+      if (tier === 'all') return true;
+      if (tier === 'oe') return t !== 'other';
+      if (tier === 'ambient') return amb;
+      if (tier === 'other') return t === 'other' && !amb;
+      return true;
+    }
+
     var pubTier = 'all';
     function renderPubs() {
-      var rows = publicationsData.filter(function(p) {
-        return pubTier === 'all' || oeTier(p) === pubTier;
-      });
-      document.getElementById('pubList').innerHTML = rows.map(function(p) {
-        var title = p.title || p.l || '';
-        var journal = p.journal || p.s || '';
-        var url = p.url || p.h || '';
-        return `
-      <div class="feature-card">
-        <div class="icon">📄</div>
-        <div class="content">
-          <h4>${title} ${oeNewBadge(p)} ${oeTag(p)}</h4>
-          <p><strong>${journal}</strong> · ${p.authors || ''} · ${p.date || ''}</p>
-          <div class="src-link"><a href="${url || '#'}" target="_blank" rel="noopener">${p.pmid ? 'PubMed ' + p.pmid : 'Source'} →</a></div>
-        </div>
-      </div>`;
-      }).join('');
+      var rows = pubs.filter(function (p) { return p && matches(pubTier, p); });
+      var html = rows.map(pubCard).join('');
+      var n = rows.length;
+      if (pubTier === 'all' || pubTier === 'ambient') {
+        html += abr.map(abridgeCard).join('');
+        n += abr.length;
+      }
+      var host = document.getElementById('pubList');
+      if (!host) return;
+      setAttr(host, 'data-region', 'publications');
+      setAttr(host, 'data-source', 'publicationsData+abridgeResearchData');
+      setAttr(host, 'data-state', n ? 'ok' : 'empty');
+      setAttr(host, 'data-count', String(n));
+      host.innerHTML = n ? html : '<div class="oe-empty">No records in this tab.</div>';
     }
-    var counts = { all: publicationsData.length, highlight: 0, evaluated: 0, other: 0 };
-    publicationsData.forEach(function(p) { counts[oeTier(p)]++; });
-    ['all', 'highlight', 'evaluated', 'other'].forEach(function(t) {
-      var el = document.getElementById('pubCount' + t.charAt(0).toUpperCase() + t.slice(1));
-      if (el) el.textContent = counts[t];
+
+    // counts
+    var counts = { all: pubs.length + abr.length, oe: 0, ambient: abr.length, other: 0 };
+    pubs.forEach(function (p) {
+      if (!p) return;
+      var t = oeTier(p), amb = isAmbient(p);
+      if (t !== 'other') counts.oe++;
+      if (amb) counts.ambient++;
+      if (t === 'other' && !amb) counts.other++;
     });
+    var idMap = { all: 'pubCountAll', oe: 'pubCountOe', ambient: 'pubCountAmbient', other: 'pubCountOther' };
+    Object.keys(idMap).forEach(function (k) {
+      var el = document.getElementById(idMap[k]);
+      if (el) el.textContent = counts[k];
+    });
+
+    // coverage strip — honest about how much of this is actually summarised
+    var withSum = 0;
+    pubs.forEach(function (p) { if (p && summaryOf(p)) withSum++; });
+    var cov = document.getElementById('pubCoverage');
+    if (cov) {
+      var ch = '<span class="jc-cov-chip">' + pubs.length + ' PubMed records</span>';
+      ch += '<span class="jc-cov-chip">' + withSum + ' with a captured summary</span>';
+      if (pubs.length - withSum > 0) {
+        ch += '<span class="jc-cov-chip is-warn">' + (pubs.length - withSum) + ' with no summary yet</span>';
+      }
+      ch += '<span class="jc-cov-chip">' + abr.length + ' Abridge research records</span>';
+      cov.innerHTML = ch;
+    }
+
+    var notes = {
+      all: 'Everything the tracker holds. PubMed records first, then the Abridge research file.',
+      oe: 'Papers where OpenEvidence is the subject or was evaluated against something else.',
+      ambient: 'Abridge research plus ambient-listening and scribe papers. Abridge entries come from the Abridge tracker, not PubMed.',
+      other: 'General clinical decision support papers the sweep picked up that do not involve OpenEvidence or ambient documentation.'
+    };
+    var noteEl = document.getElementById('pubTabNote');
+    if (noteEl) noteEl.textContent = notes.all;
+
     renderPubs();
+
     var filterBar = document.getElementById('pubFilters');
     if (filterBar) {
-      filterBar.addEventListener('click', function(ev) {
-        var btn = ev.target.closest ? ev.target.closest('.pub-filter') : null;
+      filterBar.addEventListener('click', function (ev) {
+        var btn = ev.target.closest ? ev.target.closest('.jc-tab') : null;
         if (!btn) return;
         pubTier = btn.getAttribute('data-tier') || 'all';
-        var all = filterBar.querySelectorAll('.pub-filter');
-        for (var i = 0; i < all.length; i++) all[i].classList.remove('is-active');
-        btn.classList.add('is-active');
-        renderPubs();
+        var all = filterBar.querySelectorAll('.jc-tab');
+        for (var i = 0; i < all.length; i++) {
+          if (all[i].setAttribute) all[i].setAttribute('aria-selected', 'false');
+        }
+        if (btn.setAttribute) btn.setAttribute('aria-selected', 'true');
+        if (noteEl) noteEl.textContent = notes[pubTier] || '';
+        var host = document.getElementById('pubList');
+        var run = function () { renderPubs(); };
+        if (typeof oeSwap === 'function') { oeSwap(run); } else { run(); }
+        if (host && host.scrollIntoView) {
+          try { host.scrollIntoView({ block: 'nearest' }); } catch (e) {}
+        }
       });
     }
   } catch(e) { console.error("[OE] publications render failed:", e.message); }

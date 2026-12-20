@@ -1,0 +1,145 @@
+/* =====================================================================
+   PUBLICATIONS — JOURNAL CLUB
+   Palette and typography are FROZEN: every colour is an existing --oe-*
+   token or the existing #2EC440 "green section" hue. No new hue, no new
+   font family.
+   ===================================================================== */
+
+/* ---------- tabs ---------------------------------------------------- */
+.jc-tabs {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 24px 0 8px;
+  border-bottom: 1px solid var(--oe-dark-border);
+  padding-bottom: 12px;
+}
+.jc-tab {
+  appearance: none; cursor: pointer;
+  background: var(--oe-dark-card);
+  border: 1px solid var(--oe-dark-border);
+  border-radius: var(--oe-radius);
+  color: var(--oe-text-dim);
+  font-family: var(--oe-font-sans); font-size: 13px; font-weight: 600;
+  padding: 8px 14px;
+  display: inline-flex; align-items: center; gap: 8px;
+  transition: border-color var(--oe-dur-1) var(--oe-ease),
+              color var(--oe-dur-1) var(--oe-ease),
+              background-color var(--oe-dur-1) var(--oe-ease);
+}
+.jc-tab:hover { border-color: var(--oe-orange); color: var(--oe-orange); }
+.jc-tab[aria-selected="true"] {
+  border-color: var(--oe-orange);
+  color: var(--oe-orange);
+  background: var(--oe-orange-50);
+}
+.jc-tab .jc-n {
+  font-family: var(--oe-font-mono); font-size: 11px;
+  color: var(--oe-text-muted); font-variant-numeric: tabular-nums;
+}
+.jc-tab[aria-selected="true"] .jc-n { color: var(--oe-orange); }
+
+.jc-tabnote {
+  font-size: 12px; color: var(--oe-text-muted);
+  margin: 0 0 20px; max-width: 78ch;
+}
+
+/* ---------- journal club card --------------------------------------- */
+.jc-list { display: grid; gap: 14px; }
+
+.jc-card {
+  background: var(--oe-dark-card);
+  border: 1px solid var(--oe-dark-border);
+  border-left: 3px solid var(--oe-dark-border);
+  border-radius: var(--oe-radius-lg);
+  padding: 18px 20px;
+  transition: border-color var(--oe-dur-1) var(--oe-ease);
+}
+.jc-card:hover { border-color: var(--oe-orange); }
+.jc-card.is-oe { border-left-color: #2EC440; }
+.jc-card.is-ambient { border-left-color: var(--oe-orange); }
+.jc-card.is-other { border-left-color: var(--oe-dark-border); }
+
+/* citation block */
+.jc-cite { margin-bottom: 12px; }
+.jc-badges {
+  display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+  margin-bottom: 8px;
+}
+.jc-title {
+  font-family: var(--oe-font-sans);
+  font-size: 16px; font-weight: 600; line-height: 1.4;
+  margin: 0 0 6px; text-wrap: pretty;
+}
+.jc-title a { color: var(--oe-text); text-decoration: none; }
+.jc-title a:hover { color: var(--oe-orange); text-decoration: underline; }
+.jc-meta {
+  font-size: 12px; color: var(--oe-text-muted); margin: 0;
+  display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline;
+}
+.jc-meta .jc-journal { color: var(--oe-text-dim); font-weight: 600; }
+.jc-meta .jc-sep { opacity: .5; }
+.jc-meta .jc-id {
+  font-family: var(--oe-font-mono); font-size: 11px;
+}
+
+/* labelled sections — the journal-club spine */
+.jc-sec { margin-top: 12px; }
+.jc-sec > h5 {
+  font-size: 10px; font-weight: 700; letter-spacing: .09em;
+  text-transform: uppercase; color: var(--oe-text-muted);
+  margin: 0 0 5px;
+}
+.jc-sec > p {
+  font-size: 13px; line-height: 1.6; color: var(--oe-text-dim);
+  margin: 0; text-wrap: pretty;
+}
+
+/* the "how OpenEvidence was used" callout is the thing the page exists for */
+.jc-usage {
+  background: linear-gradient(135deg, rgba(46,196,64,.08), rgba(46,196,64,.03));
+  border: 1px solid rgba(46,196,64,.25);
+  border-radius: var(--oe-radius);
+  padding: 12px 14px;
+}
+.jc-usage > h5 { color: #2EC440; }
+.jc-usage > p { color: var(--oe-text); }
+
+.jc-caveat {
+  border-left: 2px solid var(--oe-orange);
+  padding-left: 12px;
+}
+.jc-caveat > h5 { color: var(--oe-orange); }
+
+.jc-missing > p { color: var(--oe-text-muted); font-style: italic; }
+
+/* footer links */
+.jc-links {
+  display: flex; flex-wrap: wrap; gap: 14px;
+  margin-top: 14px; padding-top: 10px;
+  border-top: 1px solid var(--oe-dark-border);
+  font-size: 12px;
+}
+.jc-links a { color: var(--oe-orange); text-decoration: none; }
+.jc-links a:hover { text-decoration: underline; }
+.jc-links .jc-plain { color: var(--oe-text-muted); }
+
+/* coverage strip */
+.jc-cov {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 0 0 18px;
+}
+.jc-cov-chip {
+  font-size: 11px; padding: 4px 9px; border-radius: var(--oe-radius);
+  background: var(--oe-chip-bg); color: var(--oe-text-dim);
+}
+.jc-cov-chip.is-warn { color: #E0A83C; }
+
+@media (max-width: 640px) {
+  .jc-card { padding: 14px 15px; }
+  .jc-title { font-size: 15px; }
+  .jc-tab { padding: 7px 11px; font-size: 12px; }
+}
+
+@media print {
+  .jc-card { break-inside: avoid; page-break-inside: avoid; }
+  .jc-tabs { display: none; }
+}
