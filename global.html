@@ -7,6 +7,7 @@
 <meta name="description" content="Global clinical AI decision support landscape by region.">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="global-map.css">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 </head>
 <body>
@@ -46,6 +47,28 @@
   <div class="container">
     <h1 class="page-title">Global <span class="accent">Clinical AI Landscape</span></h1>
     <p class="section-sub">Tracking clinical AI applications across major world markets - adoption, regulation, funding, and emerging trends. Updated weekly.</p>
+
+    <!-- AVAILABILITY MAP -->
+    <div class="oe-map-wrap" id="oeMapWrap">
+      <div class="oe-map-head">
+        <h3>Where <span class="accent">OpenEvidence</span> is available</h3>
+      </div>
+      <p class="oe-map-note">Each shaded country is one we found dated, sourced evidence for. Click a country to read the claim and its source. This shows <strong>availability and documented deployments</strong> — it is not a usage ranking, and the public record does not support one.</p>
+      <div class="oe-map-stage" id="oeMapStage">
+        <svg class="oe-map-svg" id="oeMapSvg" viewBox="0 0 960 480" role="img" aria-label="World map showing OpenEvidence availability by country"></svg>
+      </div>
+      <div class="oe-map-legend">
+        <span><i class="oe-map-swatch s-live"></i>Live</span>
+        <span><i class="oe-map-swatch s-blocked"></i>Blocked</span>
+        <span><i class="oe-map-swatch s-unavailable"></i>Unavailable</span>
+        <span><i class="oe-map-swatch s-programme"></i>LMIC programme</span>
+        <span><i class="oe-map-swatch s-none"></i>Searched, no public data</span>
+        <span><i class="oe-map-swatch s-other"></i>Not searched</span>
+      </div>
+      <p class="oe-map-status" id="oeMapStatus">Loading map…</p>
+      <div class="oe-map-detail" id="oeMapDetail"></div>
+      <div class="oe-map-dep" id="oeMapDep"></div>
+    </div>
 
     <!-- REGION OVERVIEW -->
     <h3 style="font-family:var(--oe-font);font-size:24px;font-weight:400;margin:32px 0 8px;">Regional Overview</h3>
@@ -93,14 +116,6 @@
     <h3 style="font-family:var(--oe-font);font-size:24px;font-weight:400;margin:48px 0 8px;">Emerging Clinical AI Tools</h3>
     <p style="font-size:13px;color:var(--oe-text-muted);margin-bottom:16px;">New chatbots and AI platforms that healthcare professionals are using for clinical decisions. Updated weekly. Click source links for more info.</p>
 
-    <!-- EMERGING CLINICAL AI TOOLS -->
-    <h3 style="font-family:var(--oe-font);font-size:24px;font-weight:400;margin:48px 0 8px;">Emerging Clinical AI Tools</h3>
-    <p style="font-size:13px;color:var(--oe-text-muted);margin-bottom:16px;">New chatbots and AI platforms that healthcare professionals are using for clinical decisions. Updated weekly. Click source links for more info.</p>
-
-    <!-- EMERGING CLINICAL AI TOOLS -->
-    <h3 style="font-family:var(--oe-font);font-size:24px;font-weight:400;margin:48px 0 8px;">Emerging Clinical AI Tools</h3>
-    <p style="font-size:13px;color:var(--oe-text-muted);margin-bottom:16px;">New chatbots and AI platforms that healthcare professionals are using for clinical decisions. Updated weekly. Click source links for more info.</p>
-
     <!-- EMERGING TRENDS -->
     <h3 style="font-family:var(--oe-font);font-size:24px;font-weight:400;margin:48px 0 8px;">Emerging Trends</h3>
     <p style="font-size:13px;color:var(--oe-text-muted);margin-bottom:16px;">Key trajectories shaping the global clinical AI landscape in 2025-2026.</p>
@@ -134,6 +149,8 @@
 <script src="data/regulatory.js"></script>
 <script src="data/emergingTrends.js"></script>
 <script src="data/globalMatrix.js"></script>
+<script src="data/countryMap.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
 <script>
 
 function renderGlobalTimeline(filter) {
@@ -275,6 +292,155 @@ window.addEventListener('load', function() {
   buildPageCharts();
 });
 
+</script>
+
+<script>
+/* AVAILABILITY MAP
+   Uses document.addEventListener, NOT window.addEventListener('load'): the
+   render guard captures the last window load listener into ctx.__load and calls
+   it, so registering another one here would replace the page's real renderer
+   and the guarded containers would come out empty. */
+document.addEventListener('DOMContentLoaded', function () {
+  try {
+    var esc = function (s) {
+      if (s === null || s === undefined) return '';
+      return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+                      .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+    };
+    var W = 960, H = 480;
+    var svg = document.getElementById('oeMapSvg');
+    var statusEl = document.getElementById('oeMapStatus');
+    var detailEl = document.getElementById('oeMapDetail');
+    var depEl = document.getElementById('oeMapDep');
+    if (!svg) return;
+
+    var data = (typeof countryMapData !== 'undefined' && countryMapData) ? countryMapData : [];
+    var nodata = (typeof countryMapNoData !== 'undefined' && countryMapNoData) ? countryMapNoData : [];
+    var byIso = {};
+    data.forEach(function (c) { if (c && c.iso) byIso[String(c.iso)] = c; });
+    var noDataIso = {};
+    nodata.forEach(function (c) { if (c && c.iso) noDataIso[String(c.iso)] = c; });
+
+    // equirectangular: simple, honest, and needs no projection library
+    function px(lon, lat) { return [ (lon + 180) / 360 * W, (90 - lat) / 180 * H ]; }
+    function ringPath(ring) {
+      var d = '';
+      for (var i = 0; i < ring.length; i++) {
+        var pt = px(ring[i][0], ring[i][1]);
+        d += (i === 0 ? 'M' : 'L') + pt[0].toFixed(1) + ' ' + pt[1].toFixed(1);
+      }
+      return d + 'Z';
+    }
+    function geomPath(g) {
+      if (!g) return '';
+      if (g.type === 'Polygon') return g.coordinates.map(ringPath).join('');
+      if (g.type === 'MultiPolygon') {
+        return g.coordinates.map(function (poly) { return poly.map(ringPath).join(''); }).join('');
+      }
+      return '';
+    }
+
+    function showDetail(c) {
+      if (!detailEl) return;
+      if (!c) { detailEl.innerHTML = ''; return; }
+      var h = '<h4>' + esc(c.name) + '</h4>';
+      if (c.note) h += '<p class="oe-map-dnote">' + esc(c.note) + '</p>';
+      (c.claims || []).forEach(function (cl) {
+        h += '<div class="oe-map-claim">';
+        h += '<div class="oe-map-clabel">' + esc(cl.label) + '</div>';
+        h += '<p>&ldquo;' + esc(cl.q) + '&rdquo;</p>';
+        if (cl.weak) h += '<p class="oe-map-weak">' + esc(cl.weak) + '</p>';
+        h += '<div class="oe-map-cmeta">';
+        if (cl.src) h += '<a href="' + esc(cl.src) + '" target="_blank" rel="noopener">Source &rarr;</a>';
+        h += '<span>' + esc(cl.date || 'no date') + '</span>';
+        h += '<span>' + esc(cl.conf || 'reported') + '</span>';
+        h += '</div></div>';
+      });
+      detailEl.innerHTML = h;
+    }
+
+    function renderDeployments() {
+      if (!depEl) return;
+      var items = [];
+      data.forEach(function (c) {
+        (c.claims || []).forEach(function (cl) {
+          items.push({ country: c.name, label: cl.label, q: cl.q, src: cl.src, date: cl.date, conf: cl.conf, weak: cl.weak });
+        });
+      });
+      if (!items.length) { depEl.innerHTML = ''; return; }
+      var h = '<h4>Documented deployments and availability claims (' + items.length + ')</h4>';
+      h += '<ul class="oe-map-deplist">';
+      items.forEach(function (it) {
+        h += '<li class="oe-map-depitem">';
+        h += '<span class="oe-map-dc">' + esc(it.country) + '<br><span style="font-weight:400;color:var(--oe-text-muted);">' + esc(it.label) + '</span></span>';
+        h += '<span class="oe-map-db">&ldquo;' + esc(it.q) + '&rdquo; ';
+        if (it.src) h += '<a href="' + esc(it.src) + '" target="_blank" rel="noopener">source &rarr;</a> ';
+        h += '<span style="color:var(--oe-text-muted);">' + esc(it.date || 'no date') + ' &middot; ' + esc(it.conf || 'reported') + '</span>';
+        if (it.weak) h += '<br><span class="oe-map-weak">' + esc(it.weak) + '</span>';
+        h += '</span></li>';
+      });
+      h += '</ul>';
+      depEl.innerHTML = h;
+    }
+
+    function draw(world) {
+      var feats = [];
+      try {
+        feats = topojson.feature(world, world.objects.countries).features;
+      } catch (e) {
+        if (statusEl) statusEl.textContent = 'Map data could not be decoded.';
+        return;
+      }
+      var parts = [];
+      feats.forEach(function (f) {
+        var id = String(f.id === undefined || f.id === null ? '' : f.id);
+        var c = byIso[id];
+        var nd = noDataIso[id];
+        var cls = 'land';
+        var status = '';
+        if (c) { cls += ' is-data s-' + c.oe; status = c.oe; }
+        else if (nd) { cls += ' s-none'; }
+        var d = geomPath(f.geometry);
+        if (!d) return;
+        parts.push('<path class="' + cls + '" d="' + d + '"' +
+          (c ? ' data-iso="' + esc(id) + '" tabindex="0" role="button" aria-label="' + esc(c.name) + ': ' + esc(status) + '"' : '') +
+          '><title>' + esc((f.properties && f.properties.name) || (c && c.name) || (nd && nd.name) || '') + '</title></path>');
+      });
+      svg.innerHTML = parts.join('');
+
+      var wired = svg.querySelectorAll('path.is-data');
+      for (var i = 0; i < wired.length; i++) {
+        (function (el) {
+          var iso = el.getAttribute('data-iso');
+          var c = byIso[iso];
+          el.addEventListener('click', function () { showDetail(c); });
+          el.addEventListener('keydown', function (ev) {
+            if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); showDetail(c); }
+          });
+        })(wired[i]);
+      }
+
+      if (statusEl) {
+        statusEl.textContent = data.length + ' countries with sourced evidence, ' +
+          nodata.length + ' searched with no public data. Click a shaded country for the claim and its source.';
+      }
+      renderDeployments();
+    }
+
+    if (typeof topojson === 'undefined') {
+      if (statusEl) statusEl.textContent = 'Map library unavailable — see the deployment list below.';
+      renderDeployments();
+      return;
+    }
+    fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json')
+      .then(function (r) { return r.json(); })
+      .then(draw)
+      .catch(function () {
+        if (statusEl) statusEl.textContent = 'Map geometry unavailable — see the deployment list below.';
+        renderDeployments();
+      });
+  } catch (e) { console.error('[OE] map failed:', e.message); }
+});
 </script>
 </body>
 </html>
