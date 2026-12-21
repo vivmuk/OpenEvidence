@@ -189,27 +189,82 @@ function oeNewBadge(entry) {
   return oeIsNew(entry) ? '<span class="new-badge">NEW</span>' : '';
 }
 
-function renderFreshness() {
-  if (typeof whatsNewData === 'undefined' || !whatsNewData.length) return;
-  var newest = whatsNewData[0];
-  var d = parseWhatsNewDate(newest.date);
-  if (!d) return;
+// === FRESHNESS (PER PAGE) =============================================
+// The sidebar used to show whatsNewData[0] on EVERY page, so a tab whose own
+// data stopped in August still read "Data current to Dec 19". That is why
+// per-page staleness stayed invisible for months.
+//
+// Now each page's date is derived from the data globals THAT PAGE actually
+// loads, excluding the two site-wide files (whatsNewData, siteMetrics) which
+// would otherwise mask it. No per-page markup is needed: the globals are
+// detected from what the page loaded. Falls back to whatsNewData when a page
+// has no dated data of its own.
+var OE_FRESH_GLOBALS = [
+  'timelineData', 'publicationsData', 'partnersData', 'globalTimelineData',
+  'competitorsData', 'competitorsLongData', 'productsData', 'oeFeaturesData',
+  'modelStackData', 'benchmarksData', 'pharmaData', 'futureData', 'sourcesData',
+  'signalsData', 'abridgeTimelineData', 'abridgePartnersData', 'abridgeProductsData',
+  'abridgeResearchData', 'abridgeSourcesData', 'phaTimelineData', 'phaPlayersData',
+  'phaResearchData', 'phaSourcesData', 'phaFreeTierData', 'globalMatrixData',
+  'globalRegionsData', 'emergingTrendsData', 'regulatoryData', 'matrixChangesData',
+  'dxTimelineData', 'scoreboardData', 'hcpAppsData', 'countryMapData',
+  'sctPublishedData', 'sctResultsData', 'PUBLISHERS'
+];
+var OE_FRESH_DATE_FIELDS = ['date', 'firstSeen', 'asOf', 'published', 'updated', 'announced', 'since', 'launched'];
 
-  var days = Math.max(0, Math.floor((Date.now() - d.getTime()) / 86400000));
+function oePageFreshness() {
+  var today = oeTodayKey();
+  var best = null, bestSrc = '';
+  for (var g = 0; g < OE_FRESH_GLOBALS.length; g++) {
+    var arr = oeGlobal(OE_FRESH_GLOBALS[g]);
+    if (!arr) continue;
+    var list = Array.isArray(arr) ? arr : (arr.items || arr.data || []);
+    for (var i = 0; i < list.length; i++) {
+      var rec = list[i];
+      if (!rec) continue;
+      for (var f = 0; f < OE_FRESH_DATE_FIELDS.length; f++) {
+        var raw = rec[OE_FRESH_DATE_FIELDS[f]];
+        if (raw === undefined || raw === null || raw === '') continue;
+        var pd = oeParseDate(raw);
+        if (!pd) continue;
+        if (pd.key > today) continue;            // forward-dated never counts as fresh
+        if (best === null || pd.key > best) { best = pd.key; bestSrc = OE_FRESH_GLOBALS[g]; }
+        break;
+      }
+    }
+  }
+  return { key: best, source: bestSrc };
+}
+
+function renderFreshness() {
+  var pf = oePageFreshness();
+  var key = pf.key;
+  var label = '';
+
+  if (key !== null) {
+    label = oeFmtKey(key);
+  } else if (typeof whatsNewData !== 'undefined' && whatsNewData && whatsNewData.length) {
+    // No dated data of its own: fall back to the site-wide feed.
+    var pd = oeParseDate(whatsNewData[0].date);
+    if (pd) { key = pd.key; label = oeFmtKey(key); }
+  }
+  if (key === null) return;
+
+  var days = Math.max(0, oeAgeDays(key) || 0);
   var state = days <= 2 ? 'fresh' : (days <= 7 ? 'aging' : 'stale');
   var ago = days === 0 ? 'today' : (days === 1 ? '1 day ago' : days + ' days ago');
 
-  document.querySelectorAll('.updated-info').forEach(function (el) {
-    el.classList.remove('fresh', 'aging', 'stale');
-    el.classList.add('freshness', state);
-    el.setAttribute('title', 'Newest tracked entry: ' + newest.date);
-    el.innerHTML = '<span class="freshness-dot"></span>Data current to ' +
-      newest.date + ' · ' + ago;
-  });
+  var nodes = document.querySelectorAll('.updated-info');
+  for (var i = 0; i < nodes.length; i++) {
+    var el = nodes[i];
+    if (el.classList && el.classList.remove) { el.classList.remove('fresh', 'aging', 'stale'); }
+    if (el.classList && el.classList.add) { el.classList.add('freshness', state); }
+    if (el.setAttribute) { el.setAttribute('title', 'Newest entry in this page\'s own data: ' + label); }
+    el.innerHTML = '<span class="freshness-dot"></span>Data through ' + label + ' · ' + ago;
+  }
 
-  // Hero "Last updated" line: add a matching status chip if the page has one.
   var hero = document.querySelector('.hero .updated');
-  if (hero) hero.setAttribute('data-freshness', state);
+  if (hero && hero.setAttribute) hero.setAttribute('data-freshness', state);
 }
 
 document.addEventListener('DOMContentLoaded', renderFreshness);
