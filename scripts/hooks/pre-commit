@@ -245,6 +245,33 @@ if [ "$DATA_CHANGED" -eq 1 ]; then
 fi
 
 # --------------------------------------------------------------------------
+# 4b. Schema-validate the data/*.js files the pages actually render.
+# --------------------------------------------------------------------------
+# validate_data.py covers research.json and benchmarks.json only, and the
+# `node --check` loop above is a SYNTAX check: a file can parse perfectly and
+# still hold records with the wrong field names or the wrong types. That is how
+# publications.js came to carry both `findings` (105 records) and `finding` (7),
+# and how two records ended up in the search-index shape {t,l,s,h} with no
+# title, no journal and no date.
+#
+# Errors block the commit. Warnings do not: the data legitimately holds
+# non-dates ("Ongoing", "2025-2026", "Feb 24, 2026 (online); May 2026 (print)")
+# and undisclosed model fields, and blocking on those would stop every tracker
+# job for no reason.
+if [ -f scripts/validate_schemas.js ] && command -v node >/dev/null 2>&1; then
+  if ! node scripts/validate_schemas.js >/tmp/oe-schemas.out 2>&1; then
+    echo "" >&2
+    echo "┌──────────────────────────────────────────────────────────────┐" >&2
+    echo "│  COMMIT BLOCKED - a data/*.js file breaks its schema         │" >&2
+    echo "└──────────────────────────────────────────────────────────────┘" >&2
+    cat /tmp/oe-schemas.out >&2
+    echo "  node scripts/validate_schemas.js         # inspect" >&2
+    echo "Fix the tracker runbook that writes these records." >&2
+    exit 1
+  fi
+fi
+
+# --------------------------------------------------------------------------
 # 5. Every page that renders from a data file must actually render.
 # --------------------------------------------------------------------------
 # A whole family of silent failures: the tracker jobs rewrite data files, and
