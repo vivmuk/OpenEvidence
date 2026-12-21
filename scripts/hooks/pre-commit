@@ -199,6 +199,34 @@ if [ -f scripts/sync_site.js ] && command -v node >/dev/null 2>&1; then
 fi
 
 # --------------------------------------------------------------------------
+# 3b. Regenerate data/benchmarks.js from data/benchmarks.json.
+# --------------------------------------------------------------------------
+# benchmarks.html renders data/benchmarks.js, but the daily jobs write
+# data/benchmarks.json. Nothing regenerated the .js file, so it sat at 23
+# records from August while its source grew to 494 -- the page kept saying
+# "Updated weekly" and the render guard never caught it, because the guard only
+# asserts that the records present in the .js file render, not that the .js
+# file is current with its source.
+#
+# The generator is a UNION, not a straight projection: records that exist only
+# in the current .js file are preserved, so regenerating cannot lose data.
+if [ -f scripts/build_benchmarks_js.js ] && command -v node >/dev/null 2>&1; then
+  if git diff --cached --name-only | grep -qx "data/benchmarks.json" \
+     || git status --porcelain -- data/benchmarks.json | grep -q . \
+     || git diff --cached --name-only | grep -qx "scripts/build_benchmarks_js.js"; then
+    if node scripts/build_benchmarks_js.js >/tmp/oe-bench.out 2>&1; then
+      cat /tmp/oe-bench.out >&2
+      git add data/benchmarks.js 2>/dev/null || true
+    else
+      echo "" >&2
+      echo "COMMIT BLOCKED - data/benchmarks.js could not be regenerated." >&2
+      tail -15 /tmp/oe-bench.out >&2
+      exit 1
+    fi
+  fi
+fi
+
+# --------------------------------------------------------------------------
 # 4. Validate. Block on real errors.
 # --------------------------------------------------------------------------
 if [ "$DATA_CHANGED" -eq 1 ]; then
