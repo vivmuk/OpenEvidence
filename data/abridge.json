@@ -1494,6 +1494,14 @@
       "new": false
     },
     {
+      "date": "2026-03-10",
+      "cat": "Milestone",
+      "title": "KLAS Research Director: Ambient Speech AI Is 'Nothing Like' Any Healthcare Tech Since the EHR",
+      "desc": "Becker's reported on a KLAS Research webinar where research director Mac Boyter said ambient speech AI belongs in the same conversation as the shift to electronic health records and the rise of value-based care. KLAS data over the last year shows performance and adoption curves unlike any prior healthcare technology. The analysis frames Abridge's Best in KLAS leadership as part of a category-defining moment rather than a routine vendor ranking.",
+      "src": "Becker's Hospital Review",
+      "url": "https://www.beckershospitalreview.com/rankings-and-ratings/klas-says-ambient-speech-ai-is-nothing-like-any-healthcare-tech-since-the-ehr-heres-why/"
+    },
+    {
       "date": "2026-02-11",
       "cat": "Milestone",
       "title": "Forbes Names Shiv Rao to Inaugural 250 Greatest Living Innovators List",
@@ -2034,7 +2042,11 @@
     {
       "name": "Agora Intelligence - Mayo Clinic AI nurse scribe analysis (Dec 19, 2026)",
       "url": "https://agora-intelligence.com/en/blog/mayo-clinic-abridge-nurse-ai-scribe-seven-units/"
+    },
+    {
+      "name": "Becker's - KLAS says ambient speech AI is 'nothing like' any healthcare tech since the EHR (Mar 10, 2026)",
+      "url": "https://www.beckershospitalreview.com/rankings-and-ratings/klas-says-ambient-speech-ai-is-nothing-like-any-healthcare-tech-since-the-ehr-heres-why/"
     }
   ],
-  "updated": "2026-12-20"
+  "updated": "2026-12-22"
 }

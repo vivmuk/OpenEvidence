@@ -11015,5 +11015,167 @@
       "clinical diagnosis"
     ],
     "added_date": "2026-12-21"
+  },
+  {
+    "title": "GeneXmedica pharmacogenetic CDSS validation",
+    "pmid": "43225395",
+    "journal": "Front Med (Lausanne)",
+    "date": "2026-12-07",
+    "metric": "100% concordance on 50 CPIC-derived test cases; 20 medications, 317 medication-genotype associations",
+    "category": "cdss_validation",
+    "summary": "R/Shiny-based pharmacogenetic CDSS validated against 50 CPIC-derived test cases with 100% concordance for phenotype, therapeutic recommendation, and reference. Beta testing showed favorable usability and acceptability across multidisciplinary healthcare professionals.",
+    "tags": [
+      "CDSS",
+      "pharmacogenetics",
+      "CPIC",
+      "validation",
+      "tool development"
+    ],
+    "id": "pmid:43225395"
+  },
+  {
+    "title": "AI chatbots benchmark on restorative dentistry specialty examination (DUS)",
+    "pmid": "43224341",
+    "journal": "BMC Oral Health",
+    "date": "2026-09-10",
+    "metric": "6 LLMs, 195 DUS questions, accuracy 83.6% (Perplexity) to 96.4% (Gemini 3 Flash); Gemini OR 0.185 vs GPT-5.2, Perplexity OR 2.683",
+    "category": "llm_benchmark",
+    "summary": "6 AI systems benchmarked on 195 Turkish Dentistry Specialization Examination restorative dentistry questions. Gemini 3 Flash highest at 96.4%, Perplexity lowest at 83.6%. Significant performance differences among systems. Question type and subtopic had no significant overall effect.",
+    "tags": [
+      "LLM benchmark",
+      "dentistry",
+      "6 LLMs",
+      "specialty examination",
+      "Gemini 3 Flash",
+      "GPT-5.2"
+    ],
+    "id": "pmid:43224341"
+  },
+  {
+    "title": "CDSS-integrated pressure injury education RCT (nursing students)",
+    "pmid": "43223127",
+    "journal": "Nurse Educ Pract",
+    "date": "2026-12-18",
+    "metric": "88 students (81 analyzed), knowledge d=3.03-4.62, care planning d=3.30, 100% vs 14.6% correct diagnosis",
+    "category": "cdss_education_rct",
+    "summary": "RCT with modified Solomon four-group design. CDSS-integrated instruction with subscale-level analysis after Braden Scale completion vs equal cases without decision support. Large effect sizes for knowledge and care planning. Attitudes improved with smaller group-dependent effect.",
+    "tags": [
+      "CDSS",
+      "RCT",
+      "nursing education",
+      "pressure injury",
+      "Solomon four-group",
+      "Braden Scale"
+    ],
+    "id": "pmid:43223127"
+  },
+  {
+    "title": "LLM multiturn mental health dialogue safety evaluation",
+    "pmid": "43222676",
+    "journal": "JMIR Form Res",
+    "date": "2026-12-21",
+    "metric": "3 LLMs, 50 virtual patients, 300 conversations, 87.3-88% violation rate, time-to-breach 4.64-8.21 turns, kappa=0.71",
+    "category": "llm_safety_evaluation",
+    "summary": "Multiturn stress-testing framework for LLM safety in mental health dialogues. Adaptive probing reduced time-to-breach from 8.21 to 4.64 turns. Most frequent breaches: certainty/zero-risk reassurance and relational dependence (62-70%). Boundary erosion as gradual drift from empathetic support to inappropriate medical reassurance.",
+    "tags": [
+      "LLM safety",
+      "mental health",
+      "multiturn",
+      "stress testing",
+      "boundary violations",
+      "simulation"
+    ],
+    "id": "pmid:43222676"
+  },
+  {
+    "title": "LLM evaluator prompt sensitivity and reproducibility in clinical benchmarking",
+    "pmid": "43222638",
+    "journal": "JMIR AI",
+    "date": "2026-12-21",
+    "metric": "Claude Sonnet 4.6, 160 vignette-response pairs, 4 prompt conditions, 1920 evaluations, ICC 0.9963-0.9981, 90.1% identical scores",
+    "category": "llm_evaluation_methodology",
+    "summary": "Within-evaluator reproducibility (ICC >0.99) and prompt sensitivity of LLM-as-judge in clinical evaluation. Statistically detectable prompt effects were small (<0.30-point practical relevance threshold). Within-evaluator reproducibility and prompt robustness are distinct measurement characteristics.",
+    "tags": [
+      "LLM evaluation",
+      "prompt sensitivity",
+      "reproducibility",
+      "Claude Sonnet 4.6",
+      "ICC",
+      "benchmarking methodology"
+    ],
+    "id": "pmid:43222638"
+  },
+  {
+    "title": "LLM-driven virtual patients for EM trainee PE testing decisions (multisite pilot)",
+    "pmid": "43222449",
+    "journal": "JMIR Form Res",
+    "date": "2026-12-21",
+    "metric": "GPT-4.1, 28 participants, 144 encounters, SUS 81.7, pleuritic pain OR 5.03, normal CXR OR 5.22 for PE testing",
+    "category": "llm_simulation_evaluation",
+    "summary": "Multisite pilot using GPT-4.1-powered online simulation to probe EM trainee PE testing decisions. Acceptable usability (SUS 81.7). 0% tested PE in negative control, 95.8% ordered CTPA in positive control. Pleuritic chest pain and normal CXR associated with higher PE testing odds. Off-specification content in 36% of encounters.",
+    "tags": [
+      "LLM",
+      "virtual patients",
+      "emergency medicine",
+      "PE testing",
+      "GPT-4.1",
+      "simulation",
+      "decision-making"
+    ],
+    "id": "pmid:43222449"
+  },
+  {
+    "title": "AI-enabled CDSS in palliative care scoping review (31 reports, 16 programs)",
+    "pmid": "43221843",
+    "journal": "J Eval Clin Pract",
+    "date": "2026-12-01",
+    "metric": "31 reports, 16 programs, 12 predictive ML, 1 ML+NLP, 3 generative AI; actions: referral, consultation, ACP documentation, patient education",
+    "category": "cdss_implementation_review",
+    "summary": "PRISMA-ScR review of implemented AI-enabled CDSS linked to observable clinical action in palliative care. Process outcomes showed more consistent changes; hospice use, treatment intensity, and utilization findings mixed. Patient-centered benefits largely unevaluated. Human-led communication, referral, documentation emphasized over autonomous decisions.",
+    "tags": [
+      "CDSS",
+      "palliative care",
+      "scoping review",
+      "implementation",
+      "predictive ML",
+      "generative AI",
+      "PRISMA-ScR"
+    ],
+    "id": "pmid:43221843"
+  },
+  {
+    "title": "Hybrid CA-SAE-AFB ensemble for heart disease prediction (nested CV, 50-seed stability)",
+    "pmid": "43224194",
+    "journal": "BMC Cardiovasc Disord",
+    "date": "2026-10-02",
+    "metric": "Accuracy 0.8617 (95% CI 0.8365-0.8869), F1 0.8772, MCC 0.7208, ROC-AUC 0.9153 (95% CI 0.8944-0.9361); 50-seed stratified stability; inference 83.18ms/sample",
+    "category": "ml_prediction_benchmark",
+    "summary": "Leakage-controlled nested 5-fold CV evaluation of hybrid ML framework (sparse autoencoder + adaptive feature boosting + XGBoost + stacking) for heart disease prediction. Adaptive feature boosting showed clearest ablation contribution. Closely aligned repeated-split and nested-CV estimates.",
+    "tags": [
+      "ensemble learning",
+      "heart disease",
+      "nested cross-validation",
+      "prediction model",
+      "XGBoost",
+      "leakage control"
+    ],
+    "id": "pmid:43224194"
+  },
+  {
+    "title": "LLM-SA: LLM-enhanced survival analysis vs tuned survival models (7 public cohorts)",
+    "pmid": "43223293",
+    "journal": "J Biomed Inform",
+    "date": "2026-12-21",
+    "metric": "Best performance in most cohort-metric combinations across 7 public cohorts; LLM-derived inputs largest when labelled data scarce and covariates clinically interpretable",
+    "category": "llm_vs_traditional_benchmark",
+    "summary": "LLM-SA framework integrating LLM-derived clinical knowledge and narratives into survival analysis. Benchmark against tuned survival models on 7 public cohorts. Stacking ensemble with simplex-constrained meta-learner fuses LLM numerical estimates and clinical narratives. LLM augmentation most valuable with scarce labelled data and clinically interpretable covariates.",
+    "tags": [
+      "LLM",
+      "survival analysis",
+      "benchmark",
+      "knowledge augmentation",
+      "stacking ensemble"
+    ],
+    "id": "pmid:43223293"
   }
 ]
