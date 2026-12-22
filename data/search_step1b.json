@@ -1,0 +1,1122 @@
+[
+ {
+  "title": "",
+  "url": "https://www.fda.gov/media/178541/download",
+  "date": "",
+  "snippet": "Date of Final Decision,Submission Number,Device,Company,Panel (Lead),Primary Product Code \n09/30/2026,K254302,ECG Analysis Software (AiTiALVSD),\"Medical AI Co., Ltd.\",Cardiovascular,QYE \n09/30/2026,K262257,Spine Planning (3.0); Spine & Trauma Navigation; Alignment System Spine,Brainlab SE,Neurology,OLO \n09/29/2026,K262015,Elucid FFR-IQ (B.1),\"Elucid Bioimaging, Inc.\",Cardiovascular,PJA \n09/29/2026,K261225,CAS-One IR,Cascination AG,Radiology,JAK \n09/25/2026,K262196,Invisalign System,\"Align Technology, Inc.\",Dental,PNN \n09/25/2026,K260140,Aevice Wheeze Detection Module,\"Aevice Health Pte. , Ltd.\",Anesthesiology,PHZ \n09/25/2026,K254297,Tempus ECG-MR,\"Tempus AI, Inc.\",Cardiovascular,SBQ \n09/25/2 …",
+  "provider": "exa",
+  "query": "FDA AI ML medical device clearance 2026"
+ },
+ {
+  "title": "FDA AI Medical Devices: Searchable List (1,709)",
+  "url": "https://healthcarewithai.com/ai-device-tracker/",
+  "date": "",
+  "snippet": "Tool · Updated weekly from the FDA\n\n# AI Medical Device Tracker\n\nSearch all 1,709 AI-enabled medical devices the US FDA has authorised, by device, company or specialty. Data from the FDA's official list, last downloaded 2026-12-21.\n\n1,709 AI devices authorised 276 decisions in 2026 so far 76% in radiology 62 via De Novo or PMA\n\n## By specialty\n\n2015 6 2016 18 2017 27 2018 65 2019 80 2020 114 2021 129 2022 162 2023 226 2024 235 2025 335 2026 276\n\n...\n\n## Latest 50 decisions\n\n| Decision date | Device | Company | Specialty | FDA record |\n| --- | --- | --- | --- | --- |\n| 2026-09-30 | ECG Analysis Software (AiTiALVSD) | Medical AI Co., Ltd. | Cardiology | K254302 · 510(k) |\n| 2026-09-30 | Spine …",
+  "provider": "exa",
+  "query": "FDA AI ML medical device clearance 2026"
+ },
+ {
+  "title": "December 2026 AI 510(k) & De Novo Updates | Innolitics",
+  "url": "https://innolitics.com/fda-updates/2026-12/",
+  "date": "",
+  "snippet": "Updated Dec 22, 2026 \n\n# December 2026 AI 510(k) & De Novo Updates\n\nRolling tracker of FDA AI/ML device clearances, Breakthrough Device Designations, and newly released 510(k) Summary PDFs, ordered newest first by announcement, decision, or Explorer release date and linked to Innolitics FDA Device Explorer.\n\n...\n\n43 Total Entries Dec 1 to Dec 22, 2026\n\n35 PDF Drops Released 510(k) Summary PDFs\n\n8 News & Pending PDFs Press & Dec FDA decisions\n\n9 PCCPs Authorized 9 of 35 released PDFs\n\n136.5 days Median Review Time Across 35 released PDFs\n\n## Latest Additions\n\n- Dec 10 release of November PDFs: All 30 November 2026 AI 510(k) Summary PDFs were publicly readable by Dec 10 (28 text-indexed in FDA …",
+  "provider": "exa",
+  "query": "FDA AI ML medical device clearance 2026"
+ },
+ {
+  "title": "2026 FDA AI Medical Devices | Apodicta",
+  "url": "https://apodicta.net/ai-medical-devices/year/2026/",
+  "date": "",
+  "snippet": "# AI-enabled medical devices FDA authorized in 2026\n\n181 devices authorized in 2026, 2026, from 132 companies across 63 product codes. Each record carries FDA's decision, the Indications for Use statement verbatim where the public document carries one (177 of 181 here), the regulation, and MAUDE report counts by product code.\n\nRetrieved 2026-10-29 from FDA public records.\n\n## Product codes authorized in 2026\n\n- QIH · Automated Radiological Image Processing Software 48\n- IYN · System, Imaging, Pulsed Doppler, Ultrasonic 15\n- JAK · System, X-Ray, Tomography, Computed 12\n- LNH · System, Nuclear Magnetic Resonance Imaging 9\n- QAS · Radiological Computer-Assisted Triage And Notification Software …",
+  "provider": "exa",
+  "query": "FDA AI ML medical device clearance 2026"
+ },
+ {
+  "title": "Every AI-enabled medical device on the FDA list · Device Evidence",
+  "url": "https://deviceevidence.com/devices/",
+  "date": "",
+  "snippet": "FDA list dated 4 September 2026 · checked 14 December 2026\n\n# All devices\n\n1,614 devices on the FDA AI-Enabled Medical Device List. 1,530 have a clearance summary we could read and score; the rest are marked not scored, because a document we could not read is not a device that disclosed nothing.\n\n## By decision year\n\nMean elements reported is shown for the summaries we could read in that year.\n\n- 2026 181 5.30 of 13\n- 2025 335 5.04 of 13\n\n...\n\nSource: FDA AI-Enabled Medical Device List (US Government work, public domain), modification date 4 September 2026. Device records joined to openFDA 510(k), which asks that its data not be relied upon to make decisions regarding medical care.",
+  "provider": "exa",
+  "query": "FDA AI ML medical device clearance 2026"
+ },
+ {
+  "title": "October 2026 AI/ML FDA Clearances: A Close Reading of the Released 510(k) Summaries | Innolitics",
+  "url": "https://innolitics.com/articles/october-2026-ai-ml-fda-clearances/",
+  "date": "2026-11-14T00:00:00.000Z",
+  "snippet": "# October 2026 AI/ML FDA Clearances: A Close Reading of the Released 510(k) Summaries \n\n November 14, 2026 \n\n Yujan Shrestha \n\n### Abstract 🔗 \n\nI count 25 AI-enabled devices that FDA cleared from September 26 to October 31, 2026. As of November 14, FDA had posted the 510(k) summary for 22 of them, and this review draws on those summaries. Eighteen of the summary files are dated November 5 on FDA's server. It opens with three AI clearances for Innolitics clients, one from the window and two from earlier in 2026. Two of those devices went to FDA without a Pre-Submission meeting (Pre-Sub), and the third held one first. FDA cleared the three devices 104, 104 and 167 days after receipt. Among the …",
+  "provider": "exa",
+  "query": "FDA AI ML medical device clearance 2026"
+ },
+ {
+  "title": "FDA AI-Enabled Device Decisions in 2026 | AI Device Records",
+  "url": "https://automedicalai.com/fda/2026/",
+  "date": "",
+  "snippet": "# AI-enabled devices with an FDA decision in 2026\n\nFDA's list dated September 4, 2026 has 181 entries with a decision date in 2026. Received dates and review days come from openFDA. Device names, companies and panels are copied from FDA's list. The decision date shown is the one on FDA's list; where openFDA gives a different decision date, review days follow openFDA.\n\nRecall counts use openFDA recall data updated December 3, 2026 and openFDA enforcement data updated November 25, 2026, retrieved December 5, 2026. The device list is FDA's list dated September 4, 2026.\n\nA recall record is attached to a whole submission number. It does not show that an AI function failed. Many of these records c …",
+  "provider": "exa",
+  "query": "FDA AI ML medical device clearance 2026"
+ },
+ {
+  "title": "FDA AI Clearance Tracker | The HealthTech Signal",
+  "url": "https://thehealthtechsignal.com/fda-ai",
+  "date": "",
+  "snippet": "Updated November 15, 2026. Source: Official FDA list.\n\n...\n\nFDA AI-Enabled Medical Devices list.\n\n...\n\nThe FDA says this list is not comprehensive, so some authorized AI-enabled devices may not appear here. Always confirm details on the FDA's own records.",
+  "provider": "exa",
+  "query": "FDA AI ML medical device clearance 2026"
+ },
+ {
+  "title": "AI-enabled medical devices (FDA) — Roadmap for Healthcare AI",
+  "url": "https://roadmap.karthikmd.com/devices",
+  "date": "",
+  "snippet": "# AI-enabled medical devices (FDA)\n\nThe US Food and Drug Administration's own list of AI-enabled medical devices authorised for marketing in the United States: 1614 devices. Filter by FDA review panel, year of decision and submission type.\n\nSource: FDA, Artificial Intelligence-Enabled Medical Devices (list). FDA's file dated 4 Sep 2026; last checked 1 Oct 2026 (checked every Monday). Records are shown as FDA publishes them; only the date format is changed, and the submission type is read from the submission number. Each submission number links to the device's record in FDA's database.\n\n1553\n\nCleared · 510(k)\n\nCleared through a 510(k): shown to be substantially equivalent to a device already …",
+  "provider": "exa",
+  "query": "FDA AI ML medical device clearance 2026"
+ },
+ {
+  "title": "FDA 510(k) Clearances in 2026 | RxFilings",
+  "url": "https://rxfilings.com/510k/year/2026/",
+  "date": "",
+  "snippet": "# 510(k) decisions in 2026\n\n| Decision | 510(k) | Device | Applicant | Code |\n| --- | --- | --- | --- | --- |\n| Dec 13, 2026 | K262796 | NeuroStar Advanced Therapy System (All previously cleared models) | Neuronetics, Inc. | OBP |\n\n...\n\n| Dec 12, 2026 | K263581 | LiteSpot red/blue light acne device (AP24, AP24B) | ONE BEAUTY Technology Co., Ltd.\n\n...\n\n| Dec 11, 2026 | K261972 | NavIQ Software | Akura Medical, Inc. | QIH |\n\n...\n\n| Dec 10, 2026 | K261577 | Orion CXR PleuraScan Triage (v1.0) | mlHealth 360, Inc. | QFM |\n\n...\n\n| Dec 10, 2026 | K262768 | a2z-Chest-Triage | A2z Radiology Ai, Inc. | QFM |\n\n...\n\n| Dec 9, 2026 | K260797 | CellaVision Bone Marrow Aspirate Application | CellaVision AB …",
+  "provider": "exa",
+  "query": "FDA AI ML medical device clearance 2026"
+ },
+ {
+  "title": "The EU AI Act: implications and compliance guidance for healthcare facilities",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13292296/",
+  "date": "2026-06-10T00:00:00.000Z",
+  "snippet": "PMC13292296. Frontiers in Digital Health, 8:1808373. Published 2026-06-10.\n\n## Authors\n\nFabio Dennstädt, Janna Hastings, Paul Windisch, Aleksa Jovanovic, Tijana Žunić Marić, Sarah Brüningk, Daniel M. Aebersold, Antje Knopf, Nikola Cihoric\n\n...\n\n- DOI: https://doi.org/10.3389/fdgth.2026.1808373\n- PMID: 42359444 (https://pubmed.ncbi.nlm.nih.gov/42359444/)\n- PMCID: PMC13292296\n\n...\n\n## Abstract\n\nThe European Union AI Act [Regulation (EU) 2024/1689] establishes the first comprehensive legal framework for artificial intelligence. While AI offers transformative potential in healthcare, its deployment introduces risks regarding safety, bias, and accountability. There is currently a lack of practica …",
+  "provider": "exa",
+  "query": "EU AI Act compliance healthcare 2026"
+ },
+ {
+  "title": "Frontiers | Governing medical AI under the EU AI Act: an integrated compliance-by-design framework",
+  "url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1932256/full",
+  "date": "2026-09-09T00:00:00.000Z",
+  "snippet": "Front. Digit. Health, 09 September 2026\n\n...\n\n## Abstract\n\nArtificial intelligence (AI) is becoming an increasingly important component of healthcare, supporting diagnosis, clinical decision-making, medical imaging, triage, and patient-facing services. While these technologies offer significant opportunities to improve healthcare delivery, they also raise important questions about patient safety, fairness, privacy, transparency, cybersecurity, and accountability. This paper examines the regulatory framework governing medical AI in the European Union, focusing on the interaction between the Artificial Intelligence Act (AI Act), the Medical Device Regulation (MDR), the In Vitro Diagnostic Medi …",
+  "provider": "exa",
+  "query": "EU AI Act compliance healthcare 2026"
+ },
+ {
+  "title": "Navigating the EU AI Act: What AI-Enabled Medical Product Manufacturers Need to Do Now | UL Solutions",
+  "url": "https://www.ul.com/insights/navigating-eu-ai-act-what-ai-enabled-medical-product-manufacturers-need-do-now",
+  "date": "",
+  "snippet": "The compliance deadline for standalone high-risk AI systems (Annex III) has been extended from August 2, 2026 to December 2, 2027. For high-risk AI systems embedded in regulated products under Annex I, including medical devices and in vitro diagnostic",
+  "provider": "exa",
+  "query": "EU AI Act compliance healthcare 2026"
+ },
+ {
+  "title": "Healthcare AI, the AI Act and MDR in the EU",
+  "url": "https://sawaryn.com/en/publikacje/healthcare-ai-poland-eu-ai-act-mdr-gdpr/",
+  "date": "2026-09-07T12:50:30.000Z",
+  "snippet": "3.\n\n...\n\nThe doctor must be able to verify the system’s recommendation, reject it or switch off the system. This is a requirement under both the AI Act (Art.\n\n...\n\nEnsure AI literacy within the team. Art. 4 AI Act has applied since 2 February 2025, you",
+  "provider": "exa",
+  "query": "EU AI Act compliance healthcare 2026"
+ },
+ {
+  "title": "Using artificial intelligence in medical devices - Fimea",
+  "url": "https://fimea.fi/en/medical-devices/using-artificial-intelligence-in-medical-devices",
+  "date": "",
+  "snippet": "The new EU Artificial Intelligence Act (EU) 2024/1689 (AI Act, AIA) introduces obligations that complement the regulation on medical devices. The aim of the AI Act is to ensure that using devices that utilise AI is safe, ethically sustainable and transparent throughout their life cycle. \n\nThis page explains when AI is within the scope of medical device regulation and what requirements it imposes on providers or manufacturers and other operators.\n\nNote: This website focuses on the current artificial intelligence legislation and the obligations arising from it. Fimea monitors any potential amendments to the legislation and provides updates on its own webpages. The information on this page will …",
+  "provider": "exa",
+  "query": "EU AI Act compliance healthcare 2026"
+ },
+ {
+  "title": "AI Act Compliance for Health AI — TEF-Health | TEF-Health",
+  "url": "https://tef.charite.de/ai-act",
+  "date": "",
+  "snippet": "26 Obligations of deployers of high-risk AI systems 1 TEF service \n\n1. Deployers of high-risk AI systems shall take appropriate technical and organisational measures to ensure they use such systems in accordance with the instructions for use accompanying",
+  "provider": "exa",
+  "query": "EU AI Act compliance healthcare 2026"
+ },
+ {
+  "title": "Healthcare and life sciences — an EU AI Act sector guide",
+  "url": "https://www.euaiact.com/downloads/eu-ai-act-guide-healthcare.pdf",
+  "date": "",
+  "snippet": "# Healthcare and life sciences\n\nMost clinical AI is high-risk through the product-safety route in\nArticle 6(1), not through Annex III — which means the classification\nturns on device law rather than on how clinical the use feels. Annex\nIII adds two further hooks for public services and emergency\nresponse.\n\n## TWO ROUTES TO HIGH-RISK, AND WHAT SEPARATES THEM\n\n| | WHAT IT CATCHES | ASSESSED UNDER | APPLIES FROM |\n| --- | --- | --- | --- |\n| **Article 6(1)** | AI inside, or acting as a safety component of, a regulated device | The device regulation's own conformity assessment | 2 Aug 2028 |\n| **Annex III, 5(a) and Annex III, 5(d)** | Eligibility for care and benefits, and emergency triage | Thi …",
+  "provider": "exa",
+  "query": "EU AI Act compliance healthcare 2026"
+ },
+ {
+  "title": "EU AI Act for Healthcare and Medical AI: Radiology, Diagnostics & Clinical AI | Belgrave Whitmore",
+  "url": "https://www.belgravewhitmore.com/guides/eu-ai-act-healthcare-medical-ai",
+  "date": "",
+  "snippet": "### Govern input data quality (Article 26(3))\n\nWhere you control the data fed into the AI system — patient images, electronic health record inputs, laboratory results — you are responsible for ensuring that data is of sufficient quality and relevance. This is especially important in healthcare: poor image quality, incomplete data, or data from patient populations outside the AI's validated scope can lead to inaccurate outputs. Implement quality checks before feeding data to AI systems.\n\n### Notify patients that AI is being used (Article 26(6))\n\nPatients have a right to know when high-risk AI systems are used in clinical decisions that affect them. This does not require obtaining specific con …",
+  "provider": "exa",
+  "query": "EU AI Act compliance healthcare 2026"
+ },
+ {
+  "title": "Medical Devices Regulation (IVDR) and the Artificial Intelligence Act (AIA)",
+  "url": "https://health.ec.europa.eu/document/download/b78a17d7-e3cd-4943-851d-e02a2f22bbb4%5Fen?filename=mdcg_2025-6_en.pdf",
+  "date": "",
+  "snippet": "# Medical Devices\n\nJoint Artificial Intelligence Board and AIB 2025-1 Medical Device Coordination Group Document MDCG 2025-6\n\n# AIB 2025-1\n\n# MDCG 2025-6\n\n**Interplay between the Medical Devices**\n**Regulation (MDR) & In vitro Diagnostic**\n**Medical Devices Regulation (IVDR) and**\n**the Artificial Intelligence Act (AIA)**\n\n## June 2025\n\nThis document has been endorsed by the Artificial Intelligence Board (AIB) and the Medical Device Coordination Group (MDCG) established by Article 65 of Regulation (EU) 2024/1689 and Article 103 of Regulation (EU) 2017/745. Both groups are composed of representatives of all Member States and are chaired by a representative of the European Commission MDCG and …",
+  "provider": "exa",
+  "query": "EU AI Act compliance healthcare 2026"
+ },
+ {
+  "title": "Doctor Who? Keep the Clinician at the Heart of AI | King & Spalding",
+  "url": "https://www.kslaw.com/insights/articles/doctor-who-keep-the-clinician-at-the-heart-of-ai",
+  "date": "2026-12-21T00:00:00.000Z",
+  "snippet": "December 21, 2026\n\n Authors: \n\n \n\nCharly Helleputte\n\nPartner\n\n \n\nGeneviève Michaux\n\nPartner\n\n \n\nAndrea Otaola\n\nAssociate\n\nArtificial intelligence (AI) is part of everyday healthcare practice, supporting activities ranging from diagnosis and clinical decision-making to medical transcription and patient monitoring.\n\nOn November 18, 2026, the French National Authority for Health (Haute Autorité de santé, “HAS”) and the French Data Protection Authority (Commission Nationale de l’ Informatique et des Libertés, “CNIL”) adopted joint guidelines on the use of AI in care settings (the “Guidelines”). The Guidelines support healthcare organizations of all sizes in the deployment of AI technologies. The …",
+  "provider": "exa",
+  "query": "EU AI Act compliance healthcare 2026"
+ },
+ {
+  "title": "国家药品监督管理局药品审核查验中心",
+  "url": "https://www.cfdi.org.cn/cfdi/resource/newsmobile/16965.html",
+  "date": "2026-11-10T00:00:00.000Z",
+  "snippet": "国家药品监督管理局药品审核查验中心\n\n关于发布《人工智能医疗器械检查要点》的通告\n\n发布时间： 2026-11-10\n\n为规范和指导人工智能医疗器械质量管理体系检查工作，国家药监局核查中心组织制定了《人工智能医疗器械检查要点》。 \n\n经国家药品监督管理局同意，现予发布。 \n\n特此通告。 \n\n附件：人工智能医疗器械检查要点.pdf\n\n国家药监局核查中心 2026年11月9日 \n\n国家药品监督管理局药品审核查验中心 未经许可禁止转载或建立镜像\n\n地址：北京经济技术开发区广德大街22号 院一区5号楼\n\n邮编",
+  "provider": "exa",
+  "query": "NMPA AI medical device China 2026"
+ },
+ {
+  "title": "人工智能辅助医疗器械注册备案工作会议在京召开",
+  "url": "https://www.cmde.org.cn/xwdt/zxyw/20261221133238117.html",
+  "date": "2026-12-21T13:32:00.000Z",
+  "snippet": "人工智能辅助医疗器械注册备案工作会议在京召开\n\n## 人工智能辅助医疗器械注册备案工作会议在京召开 \n\n 文章来源：国家药品监督管理局网站 发布时间：2026-12-21 \n\n 12月18日，国家药监局召开人工智能辅助医疗器械注册备案工作推进会。国家药监局党组成员、副局长雷平出席会议并讲话。\n\n 会议充分肯定了各单位取得的阶段性成效，强调要深入贯彻落实党中央、国务院关于开展“人工智能+”行动决策部署，把握人工智能发展大势，统一思想认识，加快构建人机协同智能审评审批体系和规则体系，推进监管模式系统化转型。\n\n 会议要求，要坚持务实稳妥，循序渐进，实现“小步快跑”。要完善整体工作统筹调度机制，加快构建全国统一的规则体系，推进跨层级、跨区域高效协同，并抓好经验提炼和梯度推广，同步加强数据全流程管理，守牢人工智能安全底线。\n\n 国家药监局有关司局和直属单位、部分省级药监局负责同志参加会议。",
+  "provider": "exa",
+  "query": "NMPA AI medical device China 2026"
+ },
+ {
+  "title": "关于公开征求《人工智能医疗器械注册审查指导原则（2026年修订版）（征求意见稿）》意见的通知",
+  "url": "https://ydcmdei.org.cn/article/975",
+  "date": "2026-09-14T00:00:00.000Z",
+  "snippet": "关于公开征求《人工智能医疗器械注册审查指导原则（2026年修订版）（征求意见稿）》意见的通知\n\n# 关于公开征求《人工智能医疗器械注册审查指导原则（2026年修订版）（征求意见稿）》意见的通知\n\n 发布时间: 2026-09-14 点击数: 11018 \n\n各有关单位：\n\n 根据国家药品监督管理局医疗器械注册审查指导原则制修订计划的有关要求，我中心组织修订了《人工智能医疗器械注册审查指导原则（2026年修订版）（征求意见稿）》（附件1）。现向社会公开征求意见，如有意见和建议请填写附件2，于2026年10月12日前邮件反馈我中心。\n\n 联系人：彭亮\n\n 联系方式：010-86452602\n\n 电子邮箱：pengliang@cmde.org.cn\n\n 附件：1.人工智能医疗器械注册审查指导原则（2026年修订版）（征求意见稿）（下载）\n\n 2.意见反馈表（下载）\n\n国家药品监督管理局 \n\nCopyright © 国家药品监督管理局医疗器械技术审评检查长三角分中心 All Rights Reserved",
+  "provider": "exa",
+  "query": "NMPA AI medical device China 2026"
+ },
+ {
+  "title": "人工智能医疗器械检查要点",
+  "url": "https://cfdi.org.cn/cfdi/resource/attachment/ueFile/2026/11/VHVlIE5vdiAxMCAxMToyMDowOSAyMDI2MjM2NTY=.pdf",
+  "date": "",
+  "snippet": "## 人工智能医疗器械检查要点\n\n为规范和指导人工智能医疗器械质量管理体系检查工\n作，依据《医疗器械监督管理条例》《医疗器械注册与备案\n管理办法》《医疗器械生产监督管理办法》《医疗器械生产\n质量管理规范》等，结合人工智能医疗器械产品特点，制定\n本检查要点。\n\n本检查要点是对人工智能医疗器械开展检查的指导性\n文件，适用于对人工智能独立软件以及人工智能软件组件的\n检查，供检查员及注册人、受托生产企业（以下简称企业）\n参考使用。企业应当根据产品的预期用途、算法类型、功能\n架构、运行模式及部署环境，建立健全与产品风险相适应的\n质量管理体系，并确保持续有效运行。\n\n本检查要点基于现行法律法规、标准体系、技术认知水\n平和行业现状制定。随着人工智能技术的快速演进、法规标\n准的持续更新，本要点将适时调整。\n\n一、产品介绍\n\n（一）人工智能技术\n人工智能是指机器表现出与人类智能相关行为的能力，\n通常是指通过感知周围环境做出合理行动以达到预期目标\n的计算机软件或系统。\n\n人工智能技术在医疗健康领域的典型场景主要包括疾\n病早期筛查与诊断、人体病理指标与模式识别、个性化诊疗\n\n1\n\n方案开发、工作流优化、图像处理与重建等。\n\n（二）医疗器械数据\n本要点的医疗器械数据是指医疗器械产生的用于医疗\n用途的客观数据，如医学影像设备产生的影像数据、医用电\n子设备产生的生理参数数据、体外诊断设备产生的体外诊断\n数据等。常见的医学影像数据有 X 射线图像、CT 图像、MRI\n图像、超声图像、内窥镜图像、病理图像、显微图像、OCT\n图像等。常见的生理参数数据有心电、脑电、血压、血糖、\n心音等波形数据。常见的体外诊断数 …",
+  "provider": "exa",
+  "query": "NMPA AI medical device China 2026"
+ },
+ {
+  "title": "AI医疗器械注册审查指导原则2026年修订版征求意见稿解读 — 简深",
+  "url": "https://jianshenlaw.com/articles/nmpa-ai-medical-device-guideline-2026/",
+  "date": "2026-12-06T00:00:00.000Z",
+  "snippet": "# AI医疗器械注册审查指导原则2026年修订版征求意见稿：大模型三路径与申报资料要求\n\n简深律师事务所 何强告 发布： 2026-12-06 更新： 2026-12-06 9分钟阅读 5 个常见问题 ↓\n\n## AI 辅助诊断软件什么时候要按医疗器械注册？二类三类怎么定？\n\n分类判定决定注册路径，判定要在设计阶段固定。\n\n2026 年 9 月 14 日，国家药品监督管理局医疗器械技术审评中心发布通知，就《人工智能医疗器械注册审查指导原则（2026年修订版）》公开征求意见，反馈截止日期为 2026 年 10 月 12 日。这是对首版指导原则的修订——首版由器审中心以 2022 年第 8 号通告发布于 2022 年 3 月。本文依据器审中心官网附件的征求意见稿全文整理，聚焦适用范围、申报资料要求与新增技术考量。\n\n## 适用范围与体系定位\n\n征求意见稿适用于人工智能医疗器械的注册申报，覆盖第二类、第三类人工智能独立软件和含有人工智能软件组件的医疗器械（包括体外诊断医疗器械）；适用于自研软件，现成软件组件参照执行，不适用于外部软件环境。文件同时可用作人工智能医疗器械的体系核查参考；质量管理软件若采用人工智能技术实现其功能，亦可参考适用。\n\n文件所述人工智能医疗器械，指基于\"医疗器械数据\"、采用人工智能技术实现医疗用途的医疗器械。基于非医疗器械数据的医学人工智能产品，或采用人工智能技术实现非医疗用途的器械，均不落入本文件范围。\n\n体系定位上，征求意见稿将其明确为人工智能医疗器械的通用指导原则：其他含有或涉及人工智能技术的医疗器械指导原则，可在本文件基础上结合具体情况调整完善。它与医疗 …",
+  "provider": "exa",
+  "query": "NMPA AI medical device China 2026"
+ },
+ {
+  "title": "China Issued Two AI Medical Device Draft Guidelines - China Med Device",
+  "url": "https://chinameddevice.com/nmpa-ai-medical-device-guideline-2/",
+  "date": "2026-09-29T03:23:30.000Z",
+  "snippet": "# China Issued Two AI Medical Device Draft Guidelines\n\n- September 28, 2026 \n\nThe NMPA released the “Draft Guideline on Artificial Intelligence Medical Devices” and “Draft Guideline on Clinical Evaluation of Artificial Intelligence Multi-Disease Auxiliary Decision-Making Medical Device” on September 14 and 15 respectively. Together, they mark an important step in China’s AI medical device regulation. They show that China is moving from general AI software principles toward a more layered system: a horizontal lifecycle and algorithm framework, plus vertical clinical evaluation rules for complex AI products.\n\nFor foreign manufacturers, the message is clear: China’s market access path is becomi …",
+  "provider": "exa",
+  "query": "NMPA AI medical device China 2026"
+ },
+ {
+  "title": "Digital Health Laws and Regulations Report 2026 China",
+  "url": "https://iclg.com/practice-areas/digital-health-laws-and-regulations/china/",
+  "date": "2026-02-27T00:00:00.000Z",
+  "snippet": "# China - Digital Health Laws and Regulations 2026\n\nDigital Health Laws and Regulations 2026 covers digital health, regulatory, digital health technologies, data use, data sharing, intellectual property, commercial agreements, AI and machine learning and liability – in 18 jurisdictions.\n\nPublished on:\n\n27/02/2026\n\nContributing authors:\n\nYong Kai Chang | Allen & Gledhill LLP Shanghai Representative Office Chaoran (Oliver) Zhu | Allen & Gledhill LLP Shanghai Representative Office Jianing (Joy) Qiu | Allen & Gledhill LLP Shanghai Representative Office\n\n...\n\n2. National Medical Products Administration (“ NMPA”) – product classification, pre-market registration, and post-market safety surveillanc …",
+  "provider": "exa",
+  "query": "NMPA AI medical device China 2026"
+ },
+ {
+  "title": "Implementation Opinions of NMPA on \"Artificial Intelligence + Drug Regulation\"",
+  "url": "https://english.nmpa.gov.cn/2026-08/20/c_1210674.htm",
+  "date": "2026-03-11T00:00:00.000Z",
+  "snippet": "## Implementation Opinions of NMPA on \"Artificial Intelligence + Drug Regulation\"\n\n CCFDIE| Updated: 2026-08-20 \n\nTo medical products administrations of all provinces, autonomous regions, and municipalities directly under the central government, and Xinjiang Production and Development Corps, as well as all departments and affiliated institutions of the NMPA:\n\nSince the implementation of the Drug Smart Regulation Action Plan, drug regulatory authorities at all levels have actively explored the use of information technology to enhance drug regulation capabilities, and have initially established a nationally-integrated drug smart-regulation system. Currently, the rapid development and iterative …",
+  "provider": "exa",
+  "query": "NMPA AI medical device China 2026"
+ },
+ {
+  "title": "China AI Medical Device Guidelines 2026: NMPA Drafts",
+  "url": "https://nexortest.com/chinas-new-ai-medical-device-draft-guidelines-what-the-2026-nmpa-drafts-mean-for-manufacturers/",
+  "date": "2026-11-11T13:18:48.000Z",
+  "snippet": "China is updating how it regulates artificial intelligence in healthcare. In September 2026, the Center for Medical Device Evaluation (CMDE) of the National Medical Products Administration (NMPA) opened public consultation on two drafts: a revised guideline on AI medical devices and a new guideline on clinical evaluation of AI multi-disease auxiliary decision-making devices. If you build or sell a China AI medical device, these drafts will shape your next submission. \n\n## What Did CMDE Release? \n\n- Draft Registration Review Guideline for AI Medical Devices (2026 Revision): published 14 September 2026, comments due 12 October 2026. \n- Draft Clinical Evaluation Registration Review Guideline fo …",
+  "provider": "exa",
+  "query": "NMPA AI medical device China 2026"
+ },
+ {
+  "title": "国家药品监督管理局药品审核查验中心",
+  "url": "https://www.cfdi.org.cn/cfdi/resource/newsmobile/16898.html",
+  "date": "2026-10-08T00:00:00.000Z",
+  "snippet": "国家药品监督管理局药品审核查验中心\n\n关于公开征求《人工智能医疗器械检查要点（征求意见稿）》意见的通知\n\n发布时间： 2026-10-08\n\n为规范和指导人工智能医疗器械质量管理体系现场检查工作，国家药监局核查中心组织起草了《人工智能医疗器械检查要点（征求意见稿）》，现公开征求意见。 \n\n请于2026年10月28日前填写意见反馈表并发送至电子邮箱wuzhuolin@cfdi.org.cn，感谢参与和支持。\n\n附件：1.人工智能医疗器械检查要点（征求意见稿).pdf \n\n 2.意见反馈表.doc\n\n国家药监局核查中心 2026年10月8日 \n\n未经许可禁止转载或建立镜像",
+  "provider": "exa",
+  "query": "NMPA AI medical device China 2026"
+ },
+ {
+  "title": "AI Airlock: a regulatory sandbox for AI enabled Medical Devices - GOV.UK",
+  "url": "https://www.gov.uk/government/collections/ai-airlock-a-regulatory-sandbox-for-ai-enabled-medical-devices",
+  "date": "2024-05-08T23:00:00.000Z",
+  "snippet": "# AI Airlock: a regulatory sandbox for AI enabled Medical Devices \n\n A proactive, collaborative, first of its kind approach to identifying and addressing the challenges faced by AI enabled Medical Devices. \n\nFrom:\n: Medicines and Healthcare products Regulatory Agency\n\nPublished:\n: 9 May 2024\n\nLast updated:\n: 23 November 2026 — See all updates \n\n## About the AI Airlock\n\nThe MHRA AI Airlock was launched in Spring 2024 and is the MHRA’s first exploratory regulatory sandbox for AI enabled Medical Devices. The programme enhances our understanding and accelerates solutions to novel regulatory challenges for AI enabled medical devices.\n\nThe AI Airlock brings together expertise from within the MHRA …",
+  "provider": "exa",
+  "query": "MHRA AI Airlock UK 2026"
+ },
+ {
+  "title": "AI Airlock Phase 3 application - GOV.UK",
+  "url": "https://www.gov.uk/government/publications/ai-airlock-phase-3-application",
+  "date": "2026-10-05T23:02:07.000Z",
+  "snippet": "# AI Airlock Phase 3 application \n\n The call for applications for phase 3 of the AI Airlock is now open. \n\nFrom:\n: Medicines and Healthcare products Regulatory Agency\n\nPublished:\n: 6 October 2026\n\n## Documents \n\n### AI Airlock Phase 3 Application form \n\nhttps://forms.cloud.microsoft/e/e7yK0AXnrv\n\n### AI Airlock Phase 3: Application Form (Word Version) \n\nMS Word Document, 98.6 KB\n\n## AI Airlock phase 3 call for applications\n\nCandidates can now apply to the Medicines and Healthcare products Regulatory Agency (MHRA) to join the AI Airlock. Please submit applications using this portal – Application Portal\n\nThis application process is designed to gather information about candidates (including the …",
+  "provider": "exa",
+  "query": "MHRA AI Airlock UK 2026"
+ },
+ {
+  "title": "MHRA expands AI Airlock programme with a £3.6 million funding boost over three years - GOV.UK",
+  "url": "https://www.gov.uk/government/news/mhra-expands-ai-airlock-programme-with-a-36-million-funding-boost-over-three-years",
+  "date": "2026-04-08T09:19:28.000Z",
+  "snippet": "# MHRA expands AI Airlock programme with a £3.6 million funding boost over three years \n\n The MHRA continues to be at the forefront of innovation and secures multi-year funding to expand its pioneering AI Airlock programme. \n\nFrom:\n: Medicines and Healthcare products Regulatory Agency\n\nPublished:\n: 8 April 2026\n\n Artificial intelligence \n\nThe Medicines and Healthcare products Regulatory Agency (MHRA) has secured a major funding uplift to expand its pioneering AI Airlock programme, the UK’s first regulatory sandbox for Artificial Intelligence as a Medical Device (AIaMD). \n\nFollowing a successful second phase, the Department of Health and Social Care (DHSC) has allocated £1.2 million per year …",
+  "provider": "exa",
+  "query": "MHRA AI Airlock UK 2026"
+ },
+ {
+  "title": "AI in Mental Health Airlock to support safe innovation - GOV.UK",
+  "url": "https://www.gov.uk/government/news/ai-in-mental-health-airlock-to-support-safe-innovation",
+  "date": "2026-11-23T16:46:00.000Z",
+  "snippet": "# AI in Mental Health Airlock to support safe innovation \n\n A new regulatory sandbox will explore how safety approaches in innovative digital mental health technologies can be effectively evaluated and regulated. \n\nFrom:\n: Medicines and Healthcare products Regulatory Agency and National Institute for Health and Care Excellence\n\nPublished:\n: 23 November 2026\n\n Woman looking at a phone. \n\nAs AI plays an increasing role in mental health support, a new regulatory sandbox launched today (23 November) by the Medicines and Healthcare products Regulatory Agency (MHRA) and National Institute for Health and Care Excellence (NICE), will support safe innovation in AI-enabled mental health technologies, …",
+  "provider": "exa",
+  "query": "MHRA AI Airlock UK 2026"
+ },
+ {
+  "title": "Apply for the AI in Mental Health Airlock - GOV.UK",
+  "url": "https://www.gov.uk/government/publications/apply-for-the-ai-in-mental-health-airlock",
+  "date": "2026-11-23T16:40:00.000Z",
+  "snippet": "# Apply for the AI in Mental Health Airlock \n\n The call for applications for the AI in Mental Health Airlock is now open. \n\nFrom:\n: Medicines and Healthcare products Regulatory Agency\n\nPublished:\n: 23 November 2026\n\nLast updated:\n: 26 November 2026 — See all updates\n\n...\n\n## Overview: call for applications\n\nFollowing its launch on 23 November 2026, candidates can now apply to join the AI in Mental Health Airlock. This regulatory sandbox is an expansion of established framework of the MHRA’s AI Airlock programme and will explore specific evaluation needs for AI-enabled mental health technologies, helping to build confidence among patients, the public and the NHS and realise their potential be …",
+  "provider": "exa",
+  "query": "MHRA AI Airlock UK 2026"
+ },
+ {
+  "title": "AI Airlock Sandbox Phase 2 Programme Report - GOV.UK",
+  "url": "https://www.gov.uk/government/publications/ai-airlock-sandbox-phase-2-programme-report",
+  "date": "2026-06-09T10:37:00.000Z",
+  "snippet": "# AI Airlock Sandbox Phase 2 Programme Report \n\n The MHRA’s AI Airlock second phase ran between April 2025 and May 2026. This report does not constitute formal MHRA guidance. \n\nFrom:\n: Medicines and Healthcare products Regulatory Agency\n\nPublished:\n: 9 June 2026\n\nLast updated:\n: 27 July 2026 — See all updates \n\n## Documents \n\n### AI Airlock Programme Report \n\nPDF, 1.19 MB, 48 pages\n\n### AI Airlock Sandbox Phase 2 Innovator case study reports \n\nPDF, 2.13 MB, 160 pages\n\n## Details \n\nThe AI Airlock programme report contains a comprehensive overview of the methodology for establishing the regulatory sandbox, an overview of the seven case studies and the lessons learned from the independent progr …",
+  "provider": "exa",
+  "query": "MHRA AI Airlock UK 2026"
+ },
+ {
+  "title": "AI Airlock Sandbox Phase 2",
+  "url": "https://assets.publishing.service.gov.uk/media/6a676af523e57bd0a0ea6852/AI_Airlock_Phase_2_Programme_Report_v2.pdf",
+  "date": "",
+  "snippet": "# AI Airlock Sandbox Phase 2 Programme Report\n\n**Published by the Medicines and Healthcare products Regulatory Agency (MHRA)**\n\nPublished June 2026\n\nUpdated July 2026\n\n...\n\n# Executive Summary\n\nArtificial intelligence is transforming healthcare at pace, creating significant opportunities for patients, clinicians and the National Health Service (NHS). It is also raising complex\nregulatory questions that existing frameworks, designed for traditional medical technologies, were not built to answer. The MHRA AI Airlock regulatory sandbox was established to create a safe, structured environment for MHRA to work directly with AI medical device developers to understand how current regulation perform …",
+  "provider": "exa",
+  "query": "MHRA AI Airlock UK 2026"
+ },
+ {
+  "title": "National Commission into the Regulation of AI in Healthcare",
+  "url": "https://assets.publishing.service.gov.uk/media/6ac3b9e0c9bd185c481eca06/National_Commission_Government_Response_v1.0.pdf",
+  "date": "",
+  "snippet": "# National Commission into the Regulation of AI in Healthcare\n\n**Government Response to the National Commission’s**\n**recommendations**\n\nPublished Tuesday 6th October 2026\n\n...\n\nWe have therefore carefully considered the National Commission's recommendations and welcome the breadth of analysis that underpins them. We are accepting all 44 of their\nrecommendations. This response outlines how the Government will use these\nrecommendations to create a future ready regulatory framework for the development,\nregulation and adoption of AI in healthcare. But this publication does not mark the end of the process. It marks the next stage in an ongoing conversation about how the UK can maximise the benef …",
+  "provider": "exa",
+  "query": "MHRA AI Airlock UK 2026"
+ },
+ {
+  "title": "MHRA opens third AI Airlock phase with post-market surveillance as first focus | World Health AI",
+  "url": "https://www.worldhealth.ai/insights/mhra-opens-third-ai-airlock-phase-with-post-market-surveillance-as-first-focus",
+  "date": "2026-10-23T06:19:25.000Z",
+  "snippet": "In a blog published on 19 October, the agency explained ... Its pilot looked at continuous, near-real-time monitoring through Newton's Tree's FAMOS platform at 2 deployment sites, covering data quality, performance drift and automation bias<sup>1</sup>.",
+  "provider": "exa",
+  "query": "MHRA AI Airlock UK 2026"
+ },
+ {
+  "title": "MHRA Sets Timetable for Its AI and Digital Health Center",
+  "url": "https://www.healthdatamanagement.com/articles/mhra-sets-timetable-for-its-ai-and-digital-health-center/",
+  "date": "2026-12-19T14:00:00.000Z",
+  "snippet": "Britain’s medicines regulator plans to begin establishing its AI and digital health center in early 2027. Its new business plan clarifies timing while leaving approvals and evidence requirements for individual tools separate.\n\nAuthor\n\nKenneth R. Deans Jr.\n\nPublished\n\nDec 19, 2026\n\nBritain’s medicines regulator plans to begin establishing its Centre for AI and Digital Health between January and March 2027, giving a timetable to part of its effort to reshape oversight of healthcare artificial intelligence. The commitment appears in the Medicines and Healthcare products Regulatory Agency’s business plan, published December 15, alongside an update on regulatory testing programs already under way …",
+  "provider": "exa",
+  "query": "MHRA AI Airlock UK 2026"
+ },
+ {
+  "title": "Making ChatGPT free for clinicians | OpenAI",
+  "url": "https://openai.com/index/making-chatgpt-better-for-clinicians/",
+  "date": "2026-04-22T00:00:00.000Z",
+  "snippet": "April 22, 2026\n\n# Making ChatGPT better for clinicians\n\nBuilt for clinical work, ChatGPT for Clinicians is now available for free to verified individual clinicians in the U.S.\n\nWe’re introducing ChatGPT for Clinicians, a version of ChatGPT designed to support clinical tasks like documentation and medical research so clinicians can focus on delivering high-quality patient care. We’re making it free for any verified physician, NP, PA, or pharmacist, starting in the U.S.\n\n...\n\n## Global access\n\nThe free version of ChatGPT for Clinicians is currently available to verified U.S. physicians, NPs, PAs and pharmacists.\n\nWe plan to expand access to additional countries and groups over time. In the com …",
+  "provider": "exa",
+  "query": "ChatGPT for Clinicians global expansion countries"
+ },
+ {
+  "title": "ChatGPT for Clinicians",
+  "url": "https://chatgpt.com/plans/clinicians/",
+  "date": "",
+  "snippet": "Free for verified U.S. clinicians.\n\n...\n\n## Frequently asked questions\n\n### Is it free?\n\nYes. ChatGPT for Clinicians is free for verified U.S. clinicians. \n\n### Who qualifies?\n\nVerified U.S.-based licensed clinicians, including physicians (MD/DO), nurse practitioners (NP), physician assistants (PA), psychologists, and other licensed clinicians. \n\n### How does verification work?\n\nYou’ll verify your clinician status using your NPI during signup through a third-party provider.\n\n...\n\n### Is this available outside the U.S.?\n\nWe plan to expand access to additional countries over time.",
+  "provider": "exa",
+  "query": "ChatGPT for Clinicians global expansion countries"
+ },
+ {
+  "title": "ChatGPT for Clinicians in Europe and the UK: Is It Available?",
+  "url": "https://cliniatlas.com/guides/chatgpt-for-clinicians-europe/",
+  "date": "2026-11-27T00:00:00.000Z",
+  "snippet": "Guide, checked 27 November 2026\n\n# Is ChatGPT for Clinicians available in Europe and the UK?\n\nNot yet. OpenAI describes ChatGPT for Clinicians as a version of ChatGPT for verified clinicians in the United States, and signing up requires a US National Provider Identifier (NPI). This page sets out what OpenAI has published, what it has said about other countries, and what clinicians in Europe and the UK can use today.\n\nShort answer. If you practise in the UK, the EU or anywhere else outside the United States, you cannot sign up today, because verification runs on the NPI. OpenAI has said it plans to add countries over time. It has published no dates and no list of countries.\n\n## What OpenAI ha …",
+  "provider": "exa",
+  "query": "ChatGPT for Clinicians global expansion countries"
+ },
+ {
+  "title": "ChatGPT for Clinicians (2026): Who Qualifies, Cost, Login",
+  "url": "https://evidencemd.ai/blogs/chatgpt-for-clinicians",
+  "date": "2026-11-02T00:00:00.000Z",
+  "snippet": "Clinical reference Explainer· Updated December 2026\n\n...\n\n## Is ChatGPT for Clinicians available outside the US in 2026?\n\nNo: ChatGPT for Clinicians is available only to verified clinicians in the United States, and OpenAI has published no country list or date for anywhere else <sup>[1] [3]</sup>.\n\nOpenAI's help center describes ChatGPT for Clinicians as available to verified clinicians in the United States <sup>[1]</sup>, and the plan page says OpenAI plans to expand access to additional countries over time <sup>[3]</sup>. The April 2026 announcement named the first step: working with the Better Evidence Network to pilot access for verified clinicians outside the United States, as local reg …",
+  "provider": "exa",
+  "query": "ChatGPT for Clinicians global expansion countries"
+ },
+ {
+  "title": "ChatGPT for Clinicians | OpenAI Help Center",
+  "url": "https://help.openai.com/en/articles/20001202-chatgpt-for-clinicians?silentLogin=done",
+  "date": "2026-12-05T18:40:14.000Z",
+  "snippet": "Updated: 18 days ago\n\n# Overview\n\nChatGPT for Clinicians is a version of ChatGPT for verified clinicians in the United States.\n\n...\n\n## Availability\n\nChatGPT for Clinicians is free for verified clinicians in the United States. Eligible clinicians currently include physicians (MD/DO), nurse practitioners (NP), physician assistants (PA), and pharmacists. ChatGPT for Clinicians is designed for individual use, including the ability to sign a Business Associate Agreement (BAA). For centralized deployment, admin controls, or a BAA that covers multiple users, see: ChatGPT for Healthcare.\n\n# Signing up for ChatGPT for Clinicians\n\n## Before you begin\n\nTo sign up, you need:\n\n- A ChatGPT account.\n- A v …",
+  "provider": "exa",
+  "query": "ChatGPT for Clinicians global expansion countries"
+ },
+ {
+  "title": "ChatGPT for Clinicians: Who Qualifies and What It Includes",
+  "url": "https://www.lilachbullock.com/chatgpt-for-clinicians/",
+  "date": "2026-10-29T17:16:29.000Z",
+  "snippet": "As of October 2026 it's free at launch for physicians (MD/DO), nurse practitioners, physician assistants and pharmacists who verify with a valid NPI, and it isn't open to clinicians outside the US yet.\n\n...\n\n## It's US-only at launch, and that's the first filter\n\nIf you're a doctor, nurse practitioner or pharmacist in the UK, Australia or Canada, you can't sign up yet. OpenAI says that at launch ChatGPT for Clinicians is available to verified clinicians in the United States, and that it plans to expand to more countries over time. There's no date given.\n\nThat catches a lot of people out, because the sign-up asks for an NPI, the US National Provider Identifier, and verifies your licence throu …",
+  "provider": "exa",
+  "query": "ChatGPT for Clinicians global expansion countries"
+ },
+ {
+  "title": "ChatGPT for Clinicians next cab off the rank - Medical Republic",
+  "url": "https://www.medicalrepublic.com.au/chatgpt-for-clinicians-next-cab-off-the-rank/125456",
+  "date": "2026-05-06T01:49:27.000Z",
+  "snippet": "06 May 2026\n\n# ChatGPT for Clinicians next cab off the rank\n\nBy\n\n Mariella Attard \n\nIt’s available for free to registered clinicians in the US, and we’re probably not far behind. \n\nChatGPT for clinicians has been released in the US – for free, for now – and will likely come here, adding to a number of AI-powered decision support tools being spruiked to clinicians.\n\n...\n\nHowever, OpenAI did not say how it chose its sources, whether it had any data partnerships, how long it would be without a price tag, or when it would be available in Australia, although it flagged plans “to expand access to additional countries … [in] the coming months”.\n\n...\n\nTMR tried to find out if ChatGPT for Clinicians …",
+  "provider": "exa",
+  "query": "ChatGPT for Clinicians global expansion countries"
+ },
+ {
+  "title": "OpenAI launches ChatGPT for Clinicians, offers free access to healthcare professionals",
+  "url": "https://www.firstpost.com/tech/openai-launches-chatgpt-for-clinicians-offers-free-access-to-healthcare-professionals-14003449.html",
+  "date": "2026-04-23T00:00:00.000Z",
+  "snippet": "FP Tech Desk|\n\n...\n\nWhile the free version is currently limited to US-based professionals, OpenAI plans to expand globally. Initial efforts will involve partnerships to pilot access for verified clinicians in other countries, subject to local regulations.",
+  "provider": "exa",
+  "query": "ChatGPT for Clinicians global expansion countries"
+ },
+ {
+  "title": "ChatGPT for Clinicians UK: Why It Is Not Available — The Monday Clinical Brief",
+  "url": "https://mondayclinicalbrief.co.uk/blog/medical-journal-digest/chatgpt-for-clinicians-uk/",
+  "date": "2026-05-13T00:00:00.000Z",
+  "snippet": "13 May 2026 5 min read By Dr Tim Hamilton, Consultant in Palliative Medicine, NHS Wales\n\n...\n\n> Update — June 2026: ChatGPT for Clinicians remains excluded from the UK and EEA. Nothing has changed since launch — there is no UK enrolment, and OpenAI has announced no UK timeline. The wider regulatory picture is still settling (the MHRA Medical Devices (Amendment) Regulations consultation closes 19 June 2026), so the exclusion is unlikely to lift in the near term.",
+  "provider": "exa",
+  "query": "ChatGPT for Clinicians global expansion countries"
+ },
+ {
+  "title": "OpenAI introduces ChatGPT for Clinicians and HealthBench Professional | Digital Watch Observatory",
+  "url": "https://dig.watch/updates/openai-chatgpt-for-clinicians-us",
+  "date": "2026-04-24T05:36:00.000Z",
+  "snippet": "OpenAI also says it will begin by working with the Better Evidence Network to pilot access for verified clinicians outside the United States, subject to local regulations, and has released a Health Blueprint with recommendations for responsible AI",
+  "provider": "exa",
+  "query": "ChatGPT for Clinicians global expansion countries"
+ },
+ {
+  "title": "EXCLUSIVE: Anthropic, OpenEvidence partner to bring medical AI worldwide | Reuters",
+  "url": "https://www.reuters.com/legal/litigation/anthropic-openevidence-partner-bring-medical-ai-worldwide-2026-09-22/",
+  "date": "2026-09-22T21:31:41.000Z",
+  "snippet": "# Anthropic, OpenEvidence partner to bring medical AI worldwide\n\nBy Nancy Lapid\n\nSeptember 22, 2026 9:31 PM UTC Updated ago\n\n...\n\nSept 22 (Reuters) - Artificial intelligence startup Anthropic and medical knowledge platform OpenEvidence are collaborating to bring AI-powered clinical decision support to physicians in regions without access to the technology, the companies ​said on Tuesday.\n\nOpenEvidence answers doctors' questions by drawing on peer-reviewed medical research and treatment guidelines. The ‌platform is free to clinicians in the United States and Europe.\n\nThe new initiative is a specialized version available to healthcare providers for free in dozens of low- and middle-income coun …",
+  "provider": "exa",
+  "query": "OpenEvidence international expansion global"
+ },
+ {
+  "title": "OpenEvidence, Anthropic partner to expand medical AI globally",
+  "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-partners-anthropic-and-penn-medicine-expand-medical-ai",
+  "date": "2026-09-28T17:50:00.000Z",
+  "snippet": "# OpenEvidence partners with Anthropic, Penn Medicine to expand physician access to AI across Africa and Asia\n\n By Heather Landi Sep 28, 2026 1:50pm \n\n The company also is partnering Penn Medicine to extend its AI-powered clinical decision support to low- and middle-income countries through the Botswana-UPenn Partnership. (FG Trade/GettyImages) \n\nOpenEvidence is teaming up with Anthropic to expand its artificial intelligence-powered clinical decision support technology to physicians in low- and middle-income countries across Africa and Asia. \n\nReuters reported that the initiative is being rolled out in 100 countries, including Uganda, Angola, Sudan, Haiti and Mongolia. Through the partnershi …",
+  "provider": "exa",
+  "query": "OpenEvidence international expansion global"
+ },
+ {
+  "title": "Supported countries and regions | OpenEvidence",
+  "url": "https://www.openevidence.com/supported-regions",
+  "date": "",
+  "snippet": "Supported countries and regions | OpenEvidence\n\n# Supported countries and regions\n\nOpenEvidence's products and services are available only in the countries and regions listed below. Territories and dependencies of a listed country are also supported (for example, Puerto Rico as a territory of the United States).\n\nCountries and regions where we currently offer access to our products and services:\n\n- Australia\n- Canada\n- Israel\n- Japan\n- New Zealand\n- Singapore\n- South Korea\n- Switzerland\n- United Arab Emirates\n- United States\n\nEmail (contact@openevidence.com) LinkedIn X\n\n© OpenEvidence 2026. All rights reserved.",
+  "provider": "exa",
+  "query": "OpenEvidence international expansion global"
+ },
+ {
+  "title": "Report: OpenEvidence Business Breakdown & Founding Story | Contrary Research",
+  "url": "https://research.contrary.com/report/openevidence",
+  "date": "2026-12-17T20:21:47.000Z",
+  "snippet": "# OpenEvidence\n\nDecember 17, 2026| 26 min\n\nA report from Contrary Research.\n\n...\n\n### Expanding Outside the United States Through Local Verification\n\nOpenEvidence has started to expand abroad by partnering with organizations that verify physicians. In September 2026, it partnered with MINC, which verifies the identities of Canadian physicians, to keep OpenEvidence free for them, and the company said more than 50% of physicians in Canada already used it. That month, OpenEvidence also partnered with Anthropic to bring OpenEvidence to clinicians in about 100 countries, including a free version for dozens of low- and middle-income countries. But expansion is limited by regulatory barriers. In Ap …",
+  "provider": "exa",
+  "query": "OpenEvidence international expansion global"
+ },
+ {
+  "title": "Anthropic and OpenEvidence Take Clinical AI to 100 Countries",
+  "url": "https://www.healthdatamanagement.com/articles/anthropic-openevidence-clinical-ai-100-countries/",
+  "date": "2026-09-24T13:00:00.000Z",
+  "snippet": "Author\n\nKenneth R. Deans Jr.\n\nPublished\n\nSep 24, 2026\n\nPhysicians in about 100 low- and middle-income countries are set to receive free access to a clinical decision-support system built by Miami-based OpenEvidence and powered by Anthropic’s artificial intelligence. The companies announced the expansion during the United Nations General Assembly in New York, framing it as a way to narrow gaps in access to medical literature, specialist knowledge and continuing education. The initial country list includes Uganda, Angola, Sudan, Haiti and Mongolia, according to Reuters. The scale is striking, but the harder question is whether a tool trained and developed largely in wealthy markets can become …",
+  "provider": "exa",
+  "query": "OpenEvidence international expansion global"
+ },
+ {
+  "title": "45 Rwandan Clinicians Are Helping Shape Medical AI for Low-Resource Settings | OpenEvidence",
+  "url": "https://www.openevidence.com/announcements/45-rwandan-clinicians-are-helping-shape-medical-ai-for-low-resource-settings",
+  "date": "2026-01-20T00:00:00.000Z",
+  "snippet": "45 Rwandan Clinicians Are Helping Shape Medical AI for Low-Resource Settings\n\nJanuary 20, 2026\n\nOpenEvidence partners with Rwanda Biomedical Center and Resolve to Save Lives to adapt clinical decision support AI tool for use in low- and middle-income countries\n\nJanuary 20, 2026 \n\nHow medicine is practiced is not one-size-fits-all, but varies considerably across geographies with different disease patterns, different treatment availability, and different clinical realities. OpenEvidence and Resolve to Save Lives recognized that medical practice in a setting like Rwanda looks very different from the United States and are working together to build a new model of OpenEvidence to adapt.\n\nOpenEvide …",
+  "provider": "exa",
+  "query": "OpenEvidence international expansion global"
+ },
+ {
+  "title": "OpenEvidence and MINC#NIMC Partner to Ensure Free Access for Canadian Physicians to Leading Medical AI Platform | WEEK/HOIABC",
+  "url": "https://week.marketminute.com/article/bizwire-2026-9-11-openevidence-and-mincnimc-partner-to-ensure-free-access-for-canadian-physicians-to-leading-medical-ai-platform",
+  "date": "2026-09-11T13:00:00.000Z",
+  "snippet": "# OpenEvidence and MINC#NIMC Partner to Ensure Free Access for Canadian Physicians to Leading Medical AI Platform\n\nPublished at September 11th 2026, 9:00 AM EDT via Business Wire\n\n MINC verification streamlines clinician access and strengthens physician identity checks for Canadian users \n\n OpenEvidence and the Medical Identification Number for Canada Corporation (MINC#NIMC) today announced a partnership to streamline physician verification for Canada and support continued free access for verified Canadian clinicians. \n\n Medical knowledge keeps accelerating, and clinicians do not have time to chase down answers across dozens of tabs and paywalls. This partnership reduces friction at the mome …",
+  "provider": "exa",
+  "query": "OpenEvidence international expansion global"
+ },
+ {
+  "title": "OpenEvidence research report: business, valuation and liquidity",
+  "url": "https://preipodata.com/research/openevidence/",
+  "date": "2026-11-21T00:00:00.000Z",
+  "snippet": "Abroad, Reuters reported in September 2026 that OpenEvidence and Anthropic were rolling out a free version\n\n...\n\n### New users and countries\n\n...\n\nEach widens the audience, though ad revenue from lower-income countries is not disclosed and may be small.",
+  "provider": "exa",
+  "query": "OpenEvidence international expansion global"
+ },
+ {
+  "title": "Anthropic OpenEvidence Partnership Expands Medical AI, but Local Context Is the Test",
+  "url": "https://www.remio.ai/post/anthropic-openevidence-partnership-expands-medical-ai-but-local-context-is-the-t",
+  "date": "2026-09-24T00:44:46.000Z",
+  "snippet": "Connectivity, device availability, and reliable power still vary within countries. Reaching a national market does not mean reaching every clinician in that market. Active use will be a more informative measure than the number of countries listed at launch.\n\n...\n\nHowever, the companies have not publicly detailed how every country version will be validated, updated, or monitored after deployment.",
+  "provider": "exa",
+  "query": "OpenEvidence international expansion global"
+ },
+ {
+  "title": "Which Countries Can Use OpenEvidence? (2026 List)",
+  "url": "https://evidencemd.ai/blogs/openevidence-supported-countries",
+  "date": "2026-12-13T00:00:00.000Z",
+  "snippet": "- Not in the EU, the UK or the EEA. The Terms of Use, last updated 17 September 2026, say the services are not available there or in any country under a US trade embargo, and that any access or use from those regions is prohibited <sup>[2]</sup>. Access in the EU and the UK ended in late April 2026 <sup>[6] [7]</sup>.\n\n...\n\nOpenEvidence's supported-regions page says: \"OpenEvidence's products and services are available only in the countries and regions listed below.\" The list is Australia, Canada, Israel, Japan, New Zealand, Singapore, South Korea, Switzerland, the United Arab Emirates and the United States. The page adds that \"Territories and dependencies of a listed country are also support …",
+  "provider": "exa",
+  "query": "OpenEvidence international expansion global"
+ },
+ {
+  "title": "Despite huge success in US, ‘LinkedIn for medical professionals’ Doximity has no plans to launch in Europe - ToTalent",
+  "url": "https://totalent.eu/despite-huge-success-in-us-linkedin-for-medical-professionals-doximity-has-no-plans-to-launch-in-europe/",
+  "date": "2021-10-18T14:13:41.000Z",
+  "snippet": "# Despite huge success in US, ‘LinkedIn for medical professionals’ Doximity has no plans to launch in Europe\n\n## Despite Doximity’s huge success in the United States, the LinkedIn for medical professionals has ‘no plans’ to launch in Europe. With 1.8 million members and a market value of $7+ billion, Doximity became the largest community of healthcare professionals in the US.\n\n Jasper Spanjaart on October 18, 2021 Average reading time: 3 min\n\n...\n\n### ‘No plans to launch in Europe’\n\nDespite Doximity’s extraordinary success in the United States, the company currently has no plans to launch in Europe, as Aubrey Webb, Doximity’s spokesperson, confirmed to ToTalent via e-mail. Sermo, Doximity’s …",
+  "provider": "exa",
+  "query": "Doximity international expansion"
+ },
+ {
+  "title": "Doximity will diversify social network for doctors and push beyond U.S. boundaries after raising $54M - MedCity News",
+  "url": "https://medcitynews.com/2014/04/doximity-will-diversify-social-network-doctors-go-beyond-u-s-boundaries-raising-54m/",
+  "date": "2014-04-29T20:46:47.000Z",
+  "snippet": "# Doximity will diversify social network for doctors and push beyond U.S. boundaries after raising $54M \n\nDoximity has carefully built a social network for doctors boasting 220,000 physicians and expects to have half of the country’s doctors as members of its HIPAA-compliant network by this summer. It has supplemented that network with tools such as a secure messaging app, a continuing medical education service from the Cleveland Clinic and a recruiting […]\n\n By Stephanie Baum on April 29, 2014 4:46 pm \n\nDoximity has carefully built a social network for doctors boasting 220,000 physicians and expects to have half of the country’s doctors as members of its HIPAA-compliant network by this summ …",
+  "provider": "exa",
+  "query": "Doximity international expansion"
+ },
+ {
+  "title": "With $54M, Doximity's LinkedIn-for-doctors will add service for nurses, go international | VentureBeat",
+  "url": "https://venturebeat.com/technology/linkedin-for-doctors-doximity-picks-up-more-money-for-quest-of-connecting-all-doctors",
+  "date": "2014-04-29T11:30:42.000Z",
+  "snippet": "4:30 am, PT, April 29, 2014\n\nBack in January, doctors’ social network Doximity already had more members than the American Medical Association. Today, it’s announcing $54 million in new funding for its “LinkedIn for doctors.”\n\n...\n\nSince its last round of funding in 2012, Doximity has more than tripled its user base, with at least one in three U.S. doctors as members of the network -- about 40 percent to be exact.\n\nDraper Fisher Jurvetson and T. Rowe Price Associates led the current round, with additional funding from Morgan Stanley Investment Management and current investors Emergence Capital Partners, Morgenthaler Ventures, and InterWest Partners.\n\n...\n\nRowe Price Associates portfolio manag …",
+  "provider": "exa",
+  "query": "Doximity international expansion"
+ },
+ {
+  "title": "Doximity Strategy and Business Model",
+  "url": "https://umbrex.com/resources/company-profiles/doximity/",
+  "date": "2026-05-08T16:14:36.000Z",
+  "snippet": "## 9. In What Geographies Does Doximity Operate?\n\nDoximity is primarily a United States business. Its network, data model, and product utility are built around U.S. medical professionals and U.S. healthcare workflows. Its headquarters are in San Francisco, and its commercial activity is aimed mainly at U.S. pharmaceutical companies, U.S. hospitals, U.S. health systems, and U.S. recruiters.\n\nThat geographic concentration is not a weakness by itself. It reflects a deliberate strategic choice. The U.S. physician market is large, high value, and structurally complex enough to support a focused platform. It also means Doximity is less globally diversified than many software companies. If internat …",
+  "provider": "exa",
+  "query": "Doximity international expansion"
+ },
+ {
+  "title": "DFJ, T. Rowe Price Prescribe Another $54 Million For Doximity | TechCrunch",
+  "url": "https://techcrunch.com/2014/04/29/dfj-t-rowe-price-prescribe-another-54-million-for-doximity/",
+  "date": "2014-04-29T11:30:33.000Z",
+  "snippet": "# DFJ, T. Rowe Price Prescribe Another $54 Million For Doximity\n\n Jonathan Shieber \n\n4:30 AM PDT · April 29, 2014\n\nDoximity, the largest professional network for the healthcare industry in the U.S., has received a new prescription for future growth with $54 million in fresh financing from investors including T. Rowe Price and the venture capital firm DFJ.\n\n...\n\nAnd San Francisco-based Doximity is already in the pole position when it comes to penetration in the U.S. healthcare industry. The network counts roughly one in three doctors as members on the network (that’s more members than the American Medical Association), and is continuing to roll out new services.\n\nThe addition of big financial …",
+  "provider": "exa",
+  "query": "Doximity international expansion"
+ },
+ {
+  "title": "Doximity (DOCS) | Not So Deep Dive",
+  "url": "https://exa.ai/library/podcast/g2wykfpgtzy/episode/9rcllcqhkly",
+  "date": "2021-08-10T08:00:00.000Z",
+  "snippet": "# Doximity (DOCS) | Not So Deep Dive\n\n- **Podcast:** [Chit Chat Stocks](https://exa.ai/library/podcast/g2wykfpgtzy)\n- **Published:** 2021-08-10T08:00:00+00:00\n- **Duration:** 45:01.662\n- **Language:** en\n- **Hosts:** Brett Schafer, Ryan Henderson\n- **Guests:** [Brad Freeman](https://exa.ai/library/person/qpc572k1b7n)\n\n## Transcript\n\n...\n\nSo let's move into future growth opportunities. Brad, what is yours?\n\n**Brad Freeman · 19:38.695–20:18.128**\n\nYeah, and I had the exact same thought on what you guys were just talking about, so I'm going to skip that and cover my other one. And I was going to be joking, but maybe pretty serious. But anyway, international expansion, it seems like it's really …",
+  "provider": "exa",
+  "query": "Doximity international expansion"
+ },
+ {
+  "title": "Doximity, Inc. Form 10-Q for the period ended June 30, 2025",
+  "url": "https://cdn.yahoofinance.com/prod/sec-filings/0001516513/000151651325000093/docs-20250630.htm",
+  "date": "2025-08-07T00:00:00.000Z",
+  "snippet": "For the quarterly period ended June 30, 2025\n\n...\n\n15. Segment and Geographic Information\n\n...\n\nSubstantially all of the Company’s long-lived assets were based in the United States as of June 30, 2025 and March 31, 2025. For the three months ended June 30, 2025 and 2024, no country outside of the United States accounted for more than 10% of total revenue and substantially all of the Company’s revenue was derived in the United States.\n\n...\n\nOverview \n\nWe are the leading digital platform for U.S. medical professionals, as measured by the number of members. Our members include more than 80% of U.S. physicians, spanning all 50 states and every medical specialty.\n\n...\n\nSubstantially all of our op …",
+  "provider": "exa",
+  "query": "Doximity international expansion"
+ },
+ {
+  "title": "Doximity, Inc. company profile | Finbar Research",
+  "url": "https://www.finbar.com/research/companies/doximity-inc",
+  "date": "2026-10-04T09:31:08.000Z",
+  "snippet": "Updated 04 October, 2026\n\n...\n\nDoximity, Inc. is a U.S.-focused digital health and healthcare technology company operating a professional platform for physicians and other healthcare professionals.\n\n...\n\n## Geographic presence\n\nDoximity’s business is concentrated in the United States: in FY2026, more than 3 million registered members represented over 85% of U.S. physicians across all 50 states. Substantially all revenue in FY2026, FY2025, and FY2024 came from the United States; no other country accounted for more than 10% of revenue in any of those years. The company does not report a more detailed revenue split by country or region. Substantially all long-lived assets were also located in t …",
+  "provider": "exa",
+  "query": "Doximity international expansion"
+ },
+ {
+  "title": "Doximity, Inc. (DOCS) Future Performance Analysis (2026)",
+  "url": "https://koalagains.com/stocks/NYSE/DOCS/future-performance",
+  "date": "2025-11-03T03:59:23.000Z",
+  "snippet": "• August 31, 2026\n\n...\n\n- ### Market Expansion Opportunities\n\nPass\n\nDoximity's growth is almost entirely U.S.-focused, which caps geographic TAM expansion, but adjacent opportunities in AI tools, clinical decision support, and health system workflows offer meaningful incremental revenue potential.\n\nInternational revenue is effectively zero for Doximity — the company has no meaningful presence outside the United States, which is both a concentration risk and a limitation on total addressable market expansion over the next 3–5 years. Unlike Veeva Systems, which has built a substantial international pharma client base, Doximity's physician network and credentialing data are entirely U.S.-centri …",
+  "provider": "exa",
+  "query": "Doximity international expansion"
+ },
+ {
+  "title": "doximity",
+  "url": "https://linkedin.com/company/doximity",
+  "date": "",
+  "snippet": "Doximity (DOCS) is a Software Development company. Doximity is a platform for U.S. healthcare professionals, trusted by over three million members, including more than 85% of U.S. physicians, to support everyday clinical work. ... Headquartered in San Francisco, California, United States. Its workforce is distributed across 10 countries (including United States, Brazil, Canada, Uganda, and France).\n\n...\n\n- Breakdown:\n  - By Country: United States: 752 (79%), Brazil: 23 (2%), Canada: 16 (2%), Argentina: 1, Colombia: 1, France: 1, Germany: 1, Mexico: 1, Pakistan: 1, Uganda: 1",
+  "provider": "exa",
+  "query": "Doximity international expansion"
+ },
+ {
+  "title": "Abridge drafts pediatric notes so physicians stay with the kids, not the keyboard | 2 Minute Medicine",
+  "url": "https://www.2minutemedicine.com/abridge-drafts-pediatric-notes-so-physicians-stay-with-the-kids-not-the-keyboard/",
+  "date": "2025-07-07T17:00:35.000Z",
+  "snippet": "# Abridge drafts pediatric notes so physicians stay with the kids, not the keyboard\n\n by Deepti Shroff, DMD, MS July 7, 2025 in AI Roundup Reading Time: 2 mins read \n\nKey points:\n\n1. Abridge closed a $300 million Series E and launched an inpatient module integrated with Epic that speeds up note completion and reduces after-hours charting.\n\n2. The company’s ambient AI tools are expanding rapidly, with projections for 50 million encounters this year and international expansion plans underway.\n\nPittsburgh start-up Abridge closed a $300 million Series E on June 24 that doubled its valuation to $5.3 billion. ... Rao plans specialty templates for neonatology and oncology by Q4, expanding the addre …",
+  "provider": "exa",
+  "query": "Abridge global expansion international"
+ },
+ {
+  "title": "Abridge — 成功分析 | Helix Business Insights",
+  "url": "https://helix-insights.biz/articles/abridge-success-e1ca8269",
+  "date": "2026-04-13T13:37:30.000Z",
+  "snippet": "最終更新: 2026年04月 公開: 2026.04.13\n\n...\n\n今後の成長ドライバーは 3 つだ。(1) 既導入医療機関での医師数の深掘り（今年の 80 百万会話対応から 250 医療機関での運用へ）、(2) 医療文書以外の収益化（医療コーディング、保険認可の自動化など）、(3) 国際展開（現在のカナダ・オーストラリアから EU、アジアへ）。\n\n05\n\n...\n\n## 拡張余地\n\n...\n\n成長ドライバーとしては、(1) 医師数の深掘り：現在 150 医療機関での導入は、米国の大型医療機関のうちまだ 30～40%に過ぎない。中堅・小規模クリニック層へのダウンマーケットが可能性。(2) 隣接市場への拡張：Abridge は医療コーディング、保険認可（Prior Authorization）の自動化に手を広げようとしている。この 2 つの市場は 20～30 億ドル規模と推定される。(3) 国際展開：カナダ、オーストラリア、イギリスも同様の医師バーンアウト危機にあり、規制環境も米国に比べ開かれている。",
+  "provider": "exa",
+  "query": "Abridge global expansion international"
+ },
+ {
+  "title": "Abridge partners with Texas-based health service provider - Pittsburgh Business Times",
+  "url": "https://www.bizjournals.com/pittsburgh/inno/stories/news/2024/06/14/abridge-goes-international.html?ana=e_PI_me&empos=p13&j=35740841&senddate=2024-06-17",
+  "date": "2024-06-14T18:07:00.000Z",
+  "snippet": "# Abridge continues expanding, partners with Texas-based health service provider\n\nexpand\n\n...\n\nAbridge\n\n By Jake Dabkowski – Reporter, Pittsburgh Business Times\n\nJun 14, 2024\n\nPreview this article 1 min\n\nThe latest in a series of partnerships for the NVIDIA-backed Abridge is a Texas-based international health system. For now, the technology will only be used in its Texas locations.",
+  "provider": "exa",
+  "query": "Abridge global expansion international"
+ },
+ {
+  "title": "Abridge to Deliver Generative AI Microservices to Millions of Clinicians and Their Patients With NVIDIA",
+  "url": "https://www.businesswire.com/news/home/20240319803919/en/Abridge-to-Deliver-Generative-AI-Microservices-to-Millions-of-Clinicians-and-Their-Patients-With-NVIDIA",
+  "date": "2024-03-19T11:30:00.000Z",
+  "snippet": "Abridge to Deliver Generative AI Microservices to Millions of Clinicians and Their Patients With NVIDIA\n\nResearch collaboration and investment from NVIDIA to help Abridge scale multilingual clinical conversation platform across the entire U.S. healthcare system.\n\n(Graphic: Business Wire)\n\nPITTSBURGH, Pa.--(BUSINESS WIRE)-- Abridge, the leader in generative AI for clinical documentation, today announced a collaboration with NVIDIA to utilize NVIDIA’s compute resources, foundation models, and expertise in efficiently deploying AI systems at scale to bolster Abridge’s mission to improve clinician and patient lives through technologies powered by generative AI. The company also announced an inve …",
+  "provider": "exa",
+  "query": "Abridge global expansion international"
+ },
+ {
+  "title": "Report: Abridge Business Breakdown & Founding Story | Contrary Research",
+  "url": "https://research.contrary.com/report/abridge",
+  "date": "2025-09-18T17:39:00.000Z",
+  "snippet": "# Abridge\n\nSeptember 18, 2025| 34 min\n\nA report from Contrary Research.\n\n...\n\n### Customer\n\nInferring from its highlighted customers, Abridge operates in the US healthcare market with a focus on large health systems (e.g., Kaiser Permanente, Sutter Health). The platform’s primary end users are physicians across different specialties, but its reach has expanded to include nurses and other clinical staff. As of July 2025, Abridge reported adoption across 150+ health systems, with notable customers including Mayo Clinic, Duke Health, Johns Hopkins, and UNC Health, which moved from pilot to system-wide rollout in February 2025.\n\n...\n\n### Market Size\n\nAs of September 2025, Abridge operates within …",
+  "provider": "exa",
+  "query": "Abridge global expansion international"
+ },
+ {
+  "title": "Startup Series - Abridge: How AI Is Redesigning Clinical Documentation",
+  "url": "https://anikapat.substack.com/p/startup-series-abridge-how-ai-is",
+  "date": "2025-02-25T16:02:55.000Z",
+  "snippet": "Anika Patel\n\nFeb 25, 2025\n\n...\n\nThe recent $250 million funding round positions Abridge to further extend its lead. According to CEO Dr. Rao, the capital will fuel three priorities: expanding specialty-specific solutions, enhancing the platform's ability to support clinical decision-making, and international expansion beyond its current U.S. focus.",
+  "provider": "exa",
+  "query": "Abridge global expansion international"
+ },
+ {
+  "title": "abridge",
+  "url": "https://linkedin.com/company/abridgehq",
+  "date": "",
+  "snippet": "Abridge is a Artificial Intelligence company. Abridge is an enterprise-grade AI platform that connects health systems, payers, and life sciences organizations to clinicians and patients for every moment of care. Abridge employs 684 people (+38.7% YoY, +191 people) and has an annual revenue of $41M, founded in 2018. Headquartered in San Francisco, California, United States, with offices in New York City and Pittsburgh. Its workforce is distributed across 6 countries (including United States, Canada, United Kingdom, Brazil, and Philippines).\n\n...\n\nPowered by purpose-built AI for healthcare, Abridge connects patients, providers, payers, and life sciences companies. Over the next year, the platf …",
+  "provider": "exa",
+  "query": "Abridge global expansion international"
+ },
+ {
+  "title": "AI-Native Healthcare: 100M Doctor Visits, 10–20 Hours Saved, Prior Auth in Minutes — Janie Lee & Chai Asawa, Abridge — Latent Space",
+  "url": "https://latent.space/p/abridge/",
+  "date": "2026-05-14T22:05:31.000Z",
+  "snippet": "Latent.Space\n\nMay 14· 65 min\n\n...\n\nThe company has scaled fast: Abridge says it is projected to support 80M+ patient-clinician conversations this year across 250 large and complex U.S. health systems, with support for 28+ languages and 50+ specialties. It",
+  "provider": "exa",
+  "query": "Abridge global expansion international"
+ },
+ {
+  "title": "AI Platform Promises to Free Clinicians From Paperwork, But Can It Work for the NHS?",
+  "url": "https://www.distilledpost.com/post/ai-platform-promises-to-free-clinicians-from-paperwork-but-can-it-work-for-the-nhs",
+  "date": "",
+  "snippet": "By Distilled Post Editorial Team\n\nA San Francisco-based healthcare technology company announced this week that it has built an AI platform intended to sit at the centre of clinical care, connecting the workflows of doctors, insurers and medical researchers through a single system. Abridge made the announcement at a keynote event in New York City, where it outlined a broad expansion of its existing transcription product into what it described as a clinician intelligence platform.\n\nThe company already operates across more than 300 health systems in the United States, supporting over 100 million clinical conversations each year. The New York event marked a significant shift in how Abridge is po …",
+  "provider": "exa",
+  "query": "Abridge global expansion international"
+ },
+ {
+  "title": "Articles from Abridge | FinancialContent",
+  "url": "https://www.financialcontent.com/article/publisher/Abridge",
+  "date": "2026-10-08T00:00:00.000Z",
+  "snippet": "Wiley and Abridge Partner to Bring the Evidence that Informs Clinical Guidelines Worldwide into the Abridge Assistant\n\nWiley (NYSE: WLY), a global leader in authoritative content and research intelligence for the advancement of scientific discovery, innovation and learning, and Abridge, the first AI-native clinician intelligence platform, today announced a partnership to bring Cochrane evidence into clinical decision support enabled by the Abridge Assistant.\n\n...\n\nCHRISTUS Health Reduces Cognitive Load on Clinicians by 78% with Abridge\n\n Today, Abridge announced an enterprise-wide agreement with CHRISTUS Health, an international, not-for-profit health system based in Texas with 15,000 physic …",
+  "provider": "exa",
+  "query": "Abridge global expansion international"
+ },
+ {
+  "title": "AI for doctors and medical professionals | UpToDate Expert AI | Wolters Kluwer",
+  "url": "https://www.wolterskluwer.com/en/solutions/uptodate/uptodate-expert-ai",
+  "date": "",
+  "snippet": "# UpToDate Expert AI: Clinical AI for medical professionals\n\nUpToDate® Expert AI, evidence-based GenAI decision support grounded in human expertise and clinical intelligence. Speed, evidence, and trust—the AI tool you’ve been waiting for.\n\n## Fast, trusted clinical AI answers\n\nClinical questions aren't always straightforward — clinicians need an AI tool that can handle complex decisions. UpToDate® Expert AI delivers fast, reliable answers through a conversational experience that feels like consulting a trusted colleague. Purpose-built for today’s clinicians, it combines the power of generative AI with rigorously vetted, expert-authored content from UpToDate —connecting users to the clinical …",
+  "provider": "exa",
+  "query": "UpToDate AI international markets"
+ },
+ {
+  "title": "Wolters Kluwer launches AI-enhanced UpToDate Enterprise Edition in APAC | Wolters Kluwer",
+  "url": "https://www.wolterskluwer.com/en/news/wolters-kluwer-launches-ai-enhanced-uptodate-enterprise-edition-in-apac",
+  "date": "2025-09-08T00:00:00.000Z",
+  "snippet": "Health September 08, 2025\n\n# Wolters Kluwer launches AI-enhanced UpToDate Enterprise Edition in APAC\n\nRevolutionizing Clinical Decision Support for healthcare systems with AI for search, usage analytics, and more\n\nWolters Kluwer Health today announced its UpToDate® Enterprise Edition is now available to healthcare systems and hospitals in the Asia-Pacific (APAC) region. Designed specifically for large healthcare systems and hospitals, the clinical decision support (CDS) solution, which features AI enhancements, supports healthcare administrators and clinicians to help deliver consistently high-quality care. Wolters Kluwer Health will demonstrate the solution at Hospital Management Asia on Se …",
+  "provider": "exa",
+  "query": "UpToDate AI international markets"
+ },
+ {
+  "title": "Wolters Kluwer launches AI-enhanced UpToDate Enterprise Edition in EMEA  | Wolters Kluwer",
+  "url": "https://www.wolterskluwer.com/en/news/wolters-kluwer-launches-ai-enhanced-uptodate-enterprise-edition-in-emea",
+  "date": "2025-06-04T00:00:00.000Z",
+  "snippet": "Health June 04, 2025\n\n# Wolters Kluwer launches AI-enhanced UpToDate Enterprise Edition in EMEA\n\nRevolutionizing Clinical Decision Support for healthcare systems with AI for search, usage analytics, and more\n\n Wolters Kluwer Health today announced its UpToDate® Enterprise Edition will be available to healthcare systems and hospitals in the Europe, Middle East, and Africa (EMEA) region beginning in Q3. Designed specifically for large healthcare systems and hospitals, the clinical decision support (CDS) solution, which features AI enhancements, is designed to support healthcare administrators and clinicians to help deliver consistently high-quality care. Wolters Kluwer Health will demonstrate …",
+  "provider": "exa",
+  "query": "UpToDate AI international markets"
+ },
+ {
+  "title": "UpToDate: capabilities and pricing | AI Health Index",
+  "url": "https://aihealthindex.io/vendors/uptodate",
+  "date": "",
+  "snippet": "# UpToDate\n\n...\n\nUpToDate Expert AI, launched in September 2025, answers clinical questions in conversation and draws only on UpToDate's expert authored content rather than the open web. A June 2026 release says it runs on OpenAI models inside Wolters Kluwer's own enablement platform.\n\n...\n\nAbout 3,000 Lexidrug drug topics were added in November 2025 and AI drug dosing guidance in August 2026, and clinicians can earn CME credit while they ask questions. By August 2026 the company reported about 2,500 hospitals and health systems on Expert AI, over 90 percent of its US Enterprise Edition customers, plus more than 230 pilot sites in 36 countries.\n\nExpert AI is included in US personal subscript …",
+  "provider": "exa",
+  "query": "UpToDate AI international markets"
+ },
+ {
+  "title": "UpToDate Expert AI (2026): Price, Plans & Alternatives",
+  "url": "https://evidencemd.ai/blogs/uptodate-expert-ai",
+  "date": "2026-11-02T00:00:00.000Z",
+  "snippet": "Clinical reference Explainer· Updated November 2026\n\n...\n\nBy the EvidenceMD Editorial Team· Explainer· Published November 2, 2026· 11 min read\n\nMedically reviewed by Dr. Abishek Shahi, Harvard-trained Physician · Last reviewed November 2, 2026\n\n...\n\n- Outside the US, access depends on the market. Wolters Kluwer says it is available in select markets and is a reference-only tool in some jurisdictions <sup>[1]</sup>; the app is listed in the Brazilian and Mexican App Stores <sup>[8] [9]</sup>.\n\n...\n\nPrices outside the US are set per country in the UpToDate store and are not published on Wolters Kluwer's comparison page, so check the store for your country <sup>[2]</sup>.\n\n...\n\n## Is UpToDate E …",
+  "provider": "exa",
+  "query": "UpToDate AI international markets"
+ },
+ {
+  "title": "Clinical Intelligence | UpToDate | Wolters Kluwer",
+  "url": "https://www.wolterskluwer.com/en/solutions/uptodate/clinical-decision-support",
+  "date": "",
+  "snippet": "That governed clinical intelligence now powers\n\n...\n\nUpToDate Expert AI, the generative AI tool for UpToDate, is available in select markets. It is considered a clinical decision support tool in the US and select markets, and a referential tool in others.",
+  "provider": "exa",
+  "query": "UpToDate AI international markets"
+ },
+ {
+  "title": "Mobile Clinical Decision Support App | UpToDate | Wolters Kluwer",
+  "url": "https://www.wolterskluwer.com/en/solutions/uptodate/about/mobile-apps/uptodate",
+  "date": "",
+  "snippet": "Individual subscribers can access UpToDate Expert AI through the UpToDate mobile app.\n\n...\n\nThe UpToDate Mobile App is available in most countries.\n\n...\n\n2. UpToDate Expert AI is currently available in select markets. Access may vary and is offered through participating institutional subscriptions or individual purchase subscriptions. It is a clinical decision support tool in the United States and certain other jurisdictions, and is a reference-only tool in others.",
+  "provider": "exa",
+  "query": "UpToDate AI international markets"
+ },
+ {
+  "title": "UpToDate Expert AI: A New GenAI Solution for Healthcare",
+  "url": "https://www.wolterskluwer.com/en-gb/solutions/uptodate/uptodate-expert-ai",
+  "date": "",
+  "snippet": "### UpToDate Expert AI: Enterprise GenAI for healthcare professionals\n\nUpToDate Expert AI is built different.\n\n...\n\nUpToDate has helped clinicians make better decisions for over 30 years. Now in this latest version, new generative AI functionality delivers the most efficient retrieval of UpToDate clinical intelligence – where and when it matters the most.\n\nUpToDate Expert AI availability may vary by region, and is considered a clinical decision support tool in some jurisdictions and a reference-only tool in others.\n\n...\n\n- ### What clinical decision support can UpToDate Expert AI provide?\n\nUpToDate Expert AI is an interactive GenAI-powered tool built on the evidence-based content from UpToDa …",
+  "provider": "exa",
+  "query": "UpToDate AI international markets"
+ },
+ {
+  "title": "UpToDate Enterprise Edition boosts AI-powered healthcare in APAC  – Intelligent CIO APAC",
+  "url": "https://www.intelligentcio.com/apac/2025/09/09/uptodate-enterprise-edition-boosts-ai-powered-healthcare-in-apac/",
+  "date": "2025-09-09T00:00:00.000Z",
+  "snippet": "Joanna England | 9 September, 2025 \n\nUpToDate Enterprise Edition, a solution designed to meet the unique and complex challenges of the diverse APAC healthcare landscape has launched in Vietnam. \n\nThe platform integrates artificial intelligence (AI), advanced analytics and evidence-based clinical knowledge to empower both frontline clinicians and strategic leaders, transforming the way care is delivered across the region’s urban hubs and remote communities.",
+  "provider": "exa",
+  "query": "UpToDate AI international markets"
+ },
+ {
+  "title": "UpToDate in Poland (2026): Price, Free Access, Alternatives",
+  "url": "https://evidencemd.ai/blogs/uptodate-in-poland",
+  "date": "2026-11-18T00:00:00.000Z",
+  "snippet": "Clinical reference Guide· Updated 18 November 2026\n\n...\n\n## Does a personal UpToDate plan in Poland include Expert AI?\n\nNot as far as the store shows: the overview of the standard personal package for Poland does not list it.\n\nA personal UpToDate plan bought from Poland does not list UpToDate Expert AI, the generative AI layer that answers questions from UpToDate's own content. The store's overview of the standard personal package for Poland leaves it out, and the UpToDate app listing in the Polish App Store says Expert AI is available in personal trainee and UpToDate Pro Plus subscriptions in the US, and through select Enterprise Edition accounts <sup>[5] [6]</sup>. The separate UpToDate Ex …",
+  "provider": "exa",
+  "query": "UpToDate AI international markets"
+ },
+ {
+  "title": "AI scribes in primary care: a multi-country, mixed-methods deliberative workshop study.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43181144/",
+  "date": "2026-12-13T00:00:00.000Z",
+  "snippet": "# AI scribes in primary care: a multi-country, mixed-methods deliberative workshop study.\n\nPMID 43181144. International journal of medical informatics, 225:106863. Published 2026-12-13.\n\n## Details\n\n- Journal: International journal of medical informatics\n- Publication Date: 2026-12-13\n- PMID: 43181144 (https://pubmed.ncbi.nlm.nih.gov/43181144/)\n- DOI: https://doi.org/10.1016/j.ijmedinf.2026.106863\n- Status: Publisher\n- Publication types: Journal Article\n\n## Authors\n\nAhmed Alboksmaty, Benedict Wj Hayhoe, Sara Sousi, Geva Greenfield, Thomas Beaney, Ana-Luisa Neves\n\n## Abstract\n\n**BACKGROUND:** Electronic health records (EHRs) have introduced significant documentation demands on primary care cl …",
+  "provider": "exa",
+  "query": "AI scribe adoption global 2026"
+ },
+ {
+  "title": "What 2.7 million patient visits a week reveal about the next decade of AI in clinical work | Healthcare IT News",
+  "url": "https://www.healthcareitnews.com/news/anz/what-27-million-patient-visits-week-reveal-about-next-decade-ai-clinical-work",
+  "date": "2026-09-21T03:23:42.000Z",
+  "snippet": "# What 2.7 million patient visits a week reveal about the next decade of AI in clinical work \n\nAt HIMSS26 APAC, Heidi's Dr Darran Foo drew on two years of deployment data across 190 countries and 110 languages to answer the room's question: with clinical note-taking tackled, where does AI in healthcare go next?\n\n By | September 20, 2026 | 11:23 PM \n\n \n\nPhoto courtesy of Heidi\n\nClinicians have already made up their minds about AI. In Heidi's global survey of over 1,800 clinicians, 86% said they use it daily or several times a week. Yet, 88% still name documentation as the heaviest task in their day. It seems that although AI is widely used, it hasn't yet alleviated the administrative burden c …",
+  "provider": "exa",
+  "query": "AI scribe adoption global 2026"
+ },
+ {
+  "title": "Heidi Health Releases Pressure Points 2026 Report on Global Clinical AI Adoption",
+  "url": "https://hitconsultant.net/2026/07/16/heidi-health-2026-pressure-points-report/",
+  "date": "2026-07-16T04:21:00.000Z",
+  "snippet": "# Heidi Health Releases Pressure Points 2026 Report on Global Clinical AI Adoption\n\nby Fred Pennic 07/16/2026 Leave a Comment\n\n### What You Should Know\n\n- Grassroots AI Adoption: A global study of 1,823 clinicians across 25 countries reveals that 83% began using artificial intelligence in their daily practice before their employers established formal governance frameworks or recommended specific tools.\n- The Documentation Crisis: Administrative overhead remains a critical issue, with 88% of surveyed clinicians identifying documentation as their heaviest operational burden, regardless of geography, career stage, or medical specialty.\n- Veterans Leading the Surge: Defying traditional technolog …",
+  "provider": "exa",
+  "query": "AI scribe adoption global 2026"
+ },
+ {
+  "title": "Use of AI scribes in UK primary care: a survey of general practitioners | npj Digital Medicine",
+  "url": "https://www.nature.com/articles/s41746-026-02762-8",
+  "date": "2026-05-16T00:00:00.000Z",
+  "snippet": "- Article\n- Open access\n- Published: 16 May 2026\n\n# Use of AI scribes in UK primary care: a survey of general practitioners\n\n- Christina Derksen<sup>1</sup>, \n- Mona Yekezare<sup>2</sup>, \n- Thomas Round<sup>3</sup>, \n- Suzanne E. Scott<sup>1</sup> & \n- …\n- Fiona M. Walter<sup>1</sup>\n\n npj Digital Medicine volume 9, Article number: 596 (2026) Cite this article \n\n## Abstract\n\nUK general practice is increasingly adopting ambient voice technology (“AI scribes”) for summarising and documenting medical consultations without clear regulation and implementation guidance. The aim of this study was to examine current use and perceptions of AI scribes among UK GPs, and to identify GP, practice, and p …",
+  "provider": "exa",
+  "query": "AI scribe adoption global 2026"
+ },
+ {
+  "title": "Six scribes for NZ, still none for any Oz state | Health Services Daily",
+  "url": "https://www.healthservicesdaily.com.au/six-scribes-for-nz-still-none-for-any-oz-state/57791",
+  "date": "2026-12-18T04:12:22.000Z",
+  "snippet": "18 December 2026\n\n# Six scribes for NZ, still none for any Oz state\n\nBy\n\n Staff Writers \n\nHealth New Zealand has named six AI scribe suppliers to a national panel, eight months after going to market. NSW Health closed its scribe tender more than a year ago and still hasn’t said who won.\n\nHealth New Zealand has appointed six suppliers to a national open panel for AI ambient scribes, giving every public health service in the country a pre-approved list to choose from.\n\nThe panel, awarded on 14 December, includes Australian scribe Heidi Health and Victorian start-up NexusMD.ai, alongside New Zealand companies Celo, SCRIBEMD, Sound Business Systems and The Make Collective, according to the gover …",
+  "provider": "exa",
+  "query": "AI scribe adoption global 2026"
+ },
+ {
+  "title": "Systemwide adoption patterns of ambient AI scribe technology in an integrated academic health system | npj Digital Medicine",
+  "url": "https://www.nature.com/articles/s41746-026-03326-6",
+  "date": "2026-10-26T00:00:00.000Z",
+  "snippet": "- Article\n- Open access\n- Published: 26 October 2026\n\n# Systemwide adoption patterns of ambient AI scribe technology in an integrated academic health system\n\n...\n\nnpj Digital Medicine (2026) Cite this article \n\n## Abstract\n\nAmbient artificial intelligence (AI) scribes may reduce documentation burden, but little is known about their adoption during enterprise-scale ambulatory rollout. We conducted a retrospective observational cohort study of 2901 ambulatory clinicians at an integrated academic health system using linked electronic health record and vendor usage data from December 2024 through May 2025. Clinician adoption was defined as any use during the study period, and monthly visit-level …",
+  "provider": "exa",
+  "query": "AI scribe adoption global 2026"
+ },
+ {
+  "title": "The State of AI Adoption in Healthcare in 2026  | Scopic",
+  "url": "https://scopicsoftware.com/blog/ai-adoption-in-healthcare/",
+  "date": "2026-10-02T19:15:31.000Z",
+  "snippet": "written by Mikheil Kandaurishvili | October 2, 2026\n\n...\n\nAll of them can be valid within their respective populations, definitions, and methodologies. \n\nEach figure comes from major recent 2025-2026 studies. The same underlying reality produces a spread of 64 percentage points across legitimate, peer-reviewed, and institution-backed research, because each number measures a different population, a different AI type, and a different threshold for what counts as an AI adoption in healthcare.\n\n...\n\n## Key Findings: AI Adoption in Healthcare in 2026 \n\nThere is no single adoption figure for healthcare AI in 2026. The number depends entirely on who is measured, what type of AI counts, and what ado …",
+  "provider": "exa",
+  "query": "AI scribe adoption global 2026"
+ },
+ {
+  "title": "How AI Scribes Are Adapting (Or Not) Outside The US",
+  "url": "https://www.trytwofold.com/blog/ai-scribe-adapting-outside-us",
+  "date": "2026-01-21T13:14:23.000Z",
+  "snippet": "January 21, 2026 | 6 min read | Expert Verified How is this page expert verified?\n\n...\n\nGlobally, this blueprint dissolves. Healthcare systems are built on diverse economic, cultural, and regulatory foundations. An AI scribe cannot simply cross a border; it must be re-engineered to navigate a global system where adaptation is existential, not optional.\n\n...\n\n- In single-payer or capitated systems (e.g., UK NHS, Canada), providers receive a set fee per patient, not per procedure. Here, the scribe's value pivots away from billing optimization and towards maximizing patient throughput and reducing clinician burnout. The goal shifts from documenting more to documenting efficiently to see more pa …",
+  "provider": "exa",
+  "query": "AI scribe adoption global 2026"
+ },
+ {
+  "title": "Barriers and opportunities of scaling ambient AI scribes for clinical documentation across diverse healthcare settings - PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41866429/",
+  "date": "2026-03-23T00:00:00.000Z",
+  "snippet": "npj Digital Medicine. Published: 2026-03-23. Review. 31 citations.\n\n## Identifiers\n\n- DOI: https://doi.org/10.1038/s41746-026-02554-0\n- PMID: 41866429\n- PMCID: PMC13172454\n\n## Abstract\n\nAmbient AI scribes are reshaping clinical documentation and clinician-patient interactions. These tools were initially tested in low-acuity ambulatory settings. However, their deployment in diverse care settings raises new challenges. This perspective examines the clinical, technical, and ethical implications of ambient AI scribes in diverse settings. With thoughtful integration, ambient AI scribes can evolve into valuable assistive tools to clinicians. Responsible use of these tools can improve interactions …",
+  "provider": "exa",
+  "query": "AI scribe adoption global 2026"
+ },
+ {
+  "title": "Adoption and utility of digital scribes in clinical practice – A scoping review",
+  "url": "https://doi.org/10.1016/j.ijmedinf.2026.106630",
+  "date": "2026-07-23T00:00:00.000Z",
+  "snippet": "# Adoption and utility of digital scribes in clinical practice – A scoping review\n\nInternational Journal of Medical Informatics. Published: 2026-07-23. Review. 2 citations.\n\n## Identifiers\n\n- DOI: https://doi.org/10.1016/j.ijmedinf.2026.106630\n- PMID: 42492420\n\n## Abstract\n\nBACKGROUND: Digital scribes use automatic speech recognition to transcribe a clinician-patient conversation and use generative artificial intelligence (AI) technology to summarise the transcript into relevant documentation templates. OBJECTIVE: To survey and summarise recent literature published on the factors affecting the adoption of digital scribes, and the impacts of digital scribes on patients, clinicians, and health …",
+  "provider": "exa",
+  "query": "AI scribe adoption global 2026"
+ },
+ {
+  "title": "FDA Seeks Public Feedback to Inform Regulatory Approach for Generative AI-Enabled Medical Devices | FDA",
+  "url": "https://www.fda.gov/news-events/press-announcements/fda-seeks-public-feedback-inform-regulatory-approach-generative-ai-enabled-medical-devices",
+  "date": "2026-08-18T14:00:00.000Z",
+  "snippet": "For Immediate Release:\n: August 18, 2026\n\nThe U.S. Food and Drug Administration today issued a discussion paper on considerations for the regulation of generative artificial intelligence (GenAI)-enabled medical devices, seeking feedback from interested parties on risk assessment, premarket evaluation, postmarket monitoring, and other topics relevant to the regulation of GenAI-enabled medical devices. This effort aligns with one of the Trump Administration’s key priorities to harness AI to accelerate the delivery of innovative medical products to market.\n\n...\n\nThe discussion paper begins by outlining a possible two-axis framework for risk assessment that might be used to inform regulatory exp …",
+  "provider": "exa",
+  "query": "agentic AI healthcare FDA 2026"
+ },
+ {
+  "title": "Considerations for the Regulation of Generative AI-Enabled Medical Devices: Discussion Paper and Request for Feedback",
+  "url": "https://www.fda.gov/media/194242/download",
+  "date": "",
+  "snippet": "**August 2026**\n\nFDA U.S. Food & Drug Administration logo.\n\n## Considerations for the Regulation of\n\n**Generative AI-Enabled Medical Devices:**\n\n## Discussion Paper and Request for Feedback\n\n*This paper is intended for discussion purposes only and does not represent draft or final guidance. This paper is not intended to propose or implement policy changes regarding how CDRH intends to regulate generative AI-enabled devices. This paper is not*\n*intended to communicate CDRH’s proposed (or final) regulatory expectations, including its expectations for supporting evidence in future marketing submissions, but is instead meant to seek early input from groups and individuals outside the Agency and …",
+  "provider": "exa",
+  "query": "agentic AI healthcare FDA 2026"
+ },
+ {
+  "title": "Considerations for the Regulation of Generative AI-Enabled Medical Devices: Discussion Paper and Request for Feedback | FDA",
+  "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/considerations-regulation-generative-ai-enabled-medical-devices-discussion-paper-and-request",
+  "date": "",
+  "snippet": "## About the Discussion Paper\n\nGenAI‑enabled medical devices hold transformative promise for patient care and the broader health ecosystem. At the same time, these devices may introduce unique risks when compared to traditional software and AI-enabled medical devices.\n\nThis discussion paper is intended to engage stakeholders on the challenges associated with GenAI-enabled medical devices and ways to advance regulatory approaches for these devices.\n\nThe paper covers the following topics and includes questions for each topic:\n\n- considerations for the assessment of risk for GenAI-enabled medical devices, \n- considerations for premarket evaluation of GenAI-enabled medical devices, \n- postmarket …",
+  "provider": "exa",
+  "query": "agentic AI healthcare FDA 2026"
+ },
+ {
+  "title": "Why FDA's AI Framework Falls Short for Agentic Medical Devices",
+  "url": "https://www.mddionline.com/artificial-intelligence/fda-s-ai-rulebook-wasn-t-built-for-agentic-devices-now-what-",
+  "date": "2026-10-23T16:26:54.000Z",
+  "snippet": "Claire Wallace, Senior Writer, Informa Markets – Engineering\n\nOctober 23, 2026\n\n...\n\n## How does FDA’s current approach to traditional medical software differ from what’s needed to evaluate agentic AI, and why can’t the existing framework simply be extended?\n\nHu: FDA’s risk-based approach is still the right place to start. The challenge is applying that approach to a product that can give different answers to similar questions, carry a conversation across multiple turns, or take several actions on its own. As FDA explains in Sections II and IV of its recent discussion paper on regulation of generative AI-enabled medical devices, a product’s risk depends both on what it does and on what could …",
+  "provider": "exa",
+  "query": "agentic AI healthcare FDA 2026"
+ },
+ {
+  "title": "Overseeing Agentic AI in Medicine From First Principles | JAMA Forum | JAMA Health Forum | JAMA Network",
+  "url": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2854664",
+  "date": "2026-09-24T00:00:00.000Z",
+  "snippet": "# Overseeing Agentic AI in Medicine From First Principles\n\n Joshua M. Sharfstein, MD<sup>1</sup> \n\n- <sup>1</sup>Department of Health Policy and Management, Bloomberg School of Public Health, Johns Hopkins University, Baltimore, Maryland\n\n Published Online: September 24, 2026 JAMA Health Forum 2026;7;(9):e264455. doi: 10.1001/jamahealthforum.2026.4455 \n\nThe rapid emergence of artificial intelligence (AI) agents in health care, known as agentic AI, is outpacing oversight. Developers are designing agents to act autonomously in ordering tests, changing drug regimens, prescribing medications, and even, in concert with robotic advances, performing surgery.<sup>1</sup> But as states set up “regula …",
+  "provider": "exa",
+  "query": "agentic AI healthcare FDA 2026"
+ },
+ {
+  "title": "Journal of Medical Internet Research - How Will the Food and Drug Administration Regulate Generative AI–Enabled Medical Devices?",
+  "url": "https://www.jmir.org/2026/1/e115030",
+  "date": "2026-11-02T00:00:00.000Z",
+  "snippet": "Published on 02.Nov.2026 in Vol 28 (2026)\n\n# How Will the Food and Drug Administration Regulate Generative AI–Enabled Medical Devices?\n\n Authors of this article: \n\nSimon Spichak, JMIR Correspondent \n\n- Simon Spichak\n\n### Abstract\n\nAs the US Food and Drug Administration works to develop specific guidelines for the regulation of AI-enabled medical devices, could a previously cleared tool provide some clues as to what the new guidance will look like? In this News and Perspectives article, JMIR Correspondent Simon Spichak reports on and speaks with experts about the UpDoc diabetes management app and the future of AI regulation as AI-enabled devices continue to evolve.\n\nKey Takeaways:\n\n- The Food …",
+  "provider": "exa",
+  "query": "agentic AI healthcare FDA 2026"
+ },
+ {
+  "title": "I. Summary of Recommendations",
+  "url": "https://www.rsna.org/-/media/Files/RSNA/government-relations/RSNACommentsFDAGenAI101926.pdf",
+  "date": "",
+  "snippet": "1\n\nOctober 19, 2026 \nRe: Docket Number FDA-2026-N-7874; Considerations for the Regulation of Generative AI \nEnabled Medical Devices: Discussion Paper and Request for Feedback \nThe Radiological Society of North America (RSNA) appreciates the opportunity to provide input on the \nFood and Drug Administration (FDA) Center for Devices and Radiological Health discussion paper on \ngenerative artificial intelligence (GenAI)-enabled medical devices [Docket Number FDA-2026-N-7874]. \nRSNA is a leading global organization representing more than 53,000 radiologists and medical imaging \nprofessionals across 150 countries. Radiology is among the most data-intensive fields in medicine and \nhas extensive exp …",
+  "provider": "exa",
+  "query": "agentic AI healthcare FDA 2026"
+ },
+ {
+  "title": "FDA asks for feedback on AI regulation concept",
+  "url": "https://www.healio.com/news/optometry/20260821/fda-asks-for-feedback-on-ai-medical-device-regulation",
+  "date": "2026-08-21T00:00:00.000Z",
+  "snippet": "“It’s not settled policy, and the framework could evolve considerably during the process of collecting information,” he said. “There’s a lot of work that needs to be done on the clinical confirmation side and that needs to be piloted and worked out in",
+  "provider": "exa",
+  "query": "agentic AI healthcare FDA 2026"
+ },
+ {
+  "title": "Generative AI Medical Devices: FDA’s 2026 Discussion Paper | Complizen",
+  "url": "https://www.complizen.ai/post/generative-ai-medical-devices-fdas-2026-discussion-paper",
+  "date": "2026-10-26T21:22:23.000Z",
+  "snippet": "No final or draft guidance targets GenAI devices today.\n\n...\n\nA broader guidance, \"Risk Assessment and Evidentiary Considerations for Generative Artificial Intelligence-Enabled Devices\", sits on the ... The list states intent, not a publication date.",
+  "provider": "exa",
+  "query": "agentic AI healthcare FDA 2026"
+ },
+ {
+  "title": "ARPA-H Funds $62.7M FDA-Authorized Clinical AI for Heart Failure | Telehealth.org",
+  "url": "https://telehealth.org/news/arpa-h-commits-62-7m-to-build-first-fda-authorized-patient-facing-clinical-ai-for-heart-failure/",
+  "date": "2026-09-21T13:35:12.000Z",
+  "snippet": "by Mollie R. Cummins, PhD, RN | Sep 21, 2026, 05:35 ET\n\nThe Advanced Research Projects Agency for Health (ARPA-H), the federal agency funding high-risk biomedical research on a milestone-driven model borrowed from the Department of Defense, announced Sept. 9, 2026, a four-year, $62.7 million program to build what it describes as the world’s first patient-facing clinical artificial intelligence authorized by the U.S. Food and Drug Administration. The program, Agentic AI-EnableD CardioVascular CAre TransfOrmation (ADVOCATE), will commit up to $33.7 million in its first year across six awardees. For clinicians and health information technology leaders running virtual care programs, the funding …",
+  "provider": "exa",
+  "query": "agentic AI healthcare FDA 2026"
+ },
+ {
+  "title": "A clinical multimodal vision language foundation model with fine-grain explainability | Nature Medicine",
+  "url": "https://www.nature.com/articles/s41591-026-04655-5",
+  "date": "2026-10-29T00:00:00.000Z",
+  "snippet": "- Article\n- Open access\n- Published: 29 October 2026\n\n# A clinical multimodal vision language foundation model with fine-grain explainability\n\n...\n\nNature Medicine volume 32, pages 4208–4220 (2026) Cite this article \n\n## Abstract\n\nDespite their considerable promise, many current medical foundation models remain modality specific and lack transparent reasoning, limiting clinical adoption. To address this gap, we introduce Explainable Vision Language Foundation Model for Medicine (EVLF-FM), a multimodal vision language foundation model that combines broad diagnostic capabilities with fine-grained explainability. The development and testing of EVLF-FM encompassed more than 1.3 million total sam …",
+  "provider": "exa",
+  "query": "multimodal medical AI 2026"
+ },
+ {
+  "title": "Do Multimodal Vision-Language Models Enhance the Medical Diagnostic Process? A Systematic Review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13361721/",
+  "date": "2026-06-26T00:00:00.000Z",
+  "snippet": "# Do Multimodal Vision-Language Models Enhance the Medical Diagnostic Process? A Systematic Review\n\nHealthcare. Published: 2026-06-26. Review. 2 citations.\n\n## Identifiers\n\n- DOI: https://doi.org/10.3390/healthcare14131877\n- PMID: 42450887\n- PMCID: PMC13361721\n\n## Abstract\n\nWhat are the main findings? Multimodal diagnostic vision-language models (VLMs) consistently outperformed unimodal models using either text or image data alone. Physicians with VLM assistance achived higher diagnostic accuracy compared to physicians without VLM support. However, there is conflicting evidence for VLMs as standalone diagnostic agents. What are the implications of the main findings? The consistent superiorit …",
+  "provider": "exa",
+  "query": "multimodal medical AI 2026"
+ },
+ {
+  "title": "MedVersa: A Generalist Foundation Model for Diverse Medical Imaging Tasks | NEJM AI",
+  "url": "https://ai.nejm.org/doi/full/10.1056/AIoa2500595",
+  "date": "2026-03-05T00:00:00.000Z",
+  "snippet": "# MedVersa: A Generalist Foundation Model for Diverse Medical Imaging Tasks\n\nNEJM AI. Published: 2026-03-05. 112 citations.\n\n## Identifiers\n\n- DOI: https://doi.org/10.1056/aioa2500595\n- arXiv: 2405.07988\n- PMID: 42932481\n\n## Abstract\n\nBACKGROUND: Current medical artificial intelligence (AI) systems are often limited to narrow, task-specific applications, which constrains their impact on routine clinical care. Generalist models that can learn from multimodal inputs and produce flexible outputs across imaging workflows may better support scalable, real-world deployment. METHODS: We developed MedVersa, a generalist foundation model trained on tens of millions of compiled medical instances from …",
+  "provider": "exa",
+  "query": "multimodal medical AI 2026"
+ },
+ {
+  "title": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound | Nature Biomedical Engineering",
+  "url": "https://www.nature.com/articles/s41551-026-01856-8",
+  "date": "2026-12-22T00:00:00.000Z",
+  "snippet": "- Article\n- Open access\n- Published: 22 December 2026\n\n...\n\n## Abstract\n\nUltrasound screening is constrained by operator-dependent acquisition and interpretation, limiting scalability and consistency. Here we present IS-MAN, an embodied multi-agent robotic ultrasound system integrating adaptive control, visual servoing and large language model-driven reasoning for supervised workflow-level autonomy. IS-MAN’s motion module combines adaptive force control with visual servoing for stable probe contact, while its cognitive module uses large language model agents for orchestration, scanning strategy generation, diagnostic reasoning and clinical reporting. Through this cognition–motion architectur …",
+  "provider": "exa",
+  "query": "multimodal medical AI 2026"
+ },
+ {
+  "title": "State of clinical AI in 2026",
+  "url": "https://bmjdigitalhealth.bmj.com/content/bmjdhai/2/1/e000113.full.pdf",
+  "date": "",
+  "snippet": "**To cite:** Worth JE, Perez A,\nWu DJH, *et al.* State of clinical\nAI in 2026. *BMJ Digit Health*\n2026;**2**:e000113. doi:10.1136/\nbmjdh-2026-000113\n\n...\n\nmaterial is published online only.\n\n...\n\nonline (https://doi.org/10.1136/\nbmjdh-2026-000113).\n\nJEW, AP, DJW and PB\ncontributed equally.\n\nAR, EG and JHC are joint senior\nauthors.\n\nReceived 9 May 2026\nAccepted 31 August 2026\n\n...\n\n## ABSTRACT\n\nClinical artificial intelligence (AI) has advanced rapidly,\nwith frontier large language models now matching\nor exceeding physician performance on simulated\ndiagnostic reasoning and clinical decision-support tasks.\nYet adoption has outpaced the evidence base: fewer\nthan 5% of cleared U.S. Food and Drug …",
+  "provider": "exa",
+  "query": "multimodal medical AI 2026"
+ },
+ {
+  "title": "Advances in Multimodal Artificial Intelligence in Radiology: Data Integration, Foundation Models, and Clinical Applications—A Narrative Review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13665259/",
+  "date": "2026-09-29T00:00:00.000Z",
+  "snippet": "# Advances in Multimodal Artificial Intelligence in Radiology: Data Integration, Foundation Models, and Clinical Applications—A Narrative Review\n\nHealthcare. Published: 2026-09-29. Review. 0 citations.\n\n## Identifiers\n\n- DOI: https://doi.org/10.3390/healthcare14193216\n- PMID: 42881655\n- PMCID: PMC13665259\n\n## Abstract\n\nBackground/Objectives: Multimodal artificial intelligence (AI) is increasingly used in radiology to combine medical images with radiology reports, clinical narratives, structured health records, laboratory measurements, and other patient data. These systems may support more context-aware interpretation, reporting, and clinical decision-making than unimodal approaches. This nar …",
+  "provider": "exa",
+  "query": "multimodal medical AI 2026"
+ },
+ {
+  "title": "Health system learning enables generalist neuroimaging models | Nature Medicine",
+  "url": "https://www.nature.com/articles/s41591-026-04497-1",
+  "date": "2026-07-10T00:00:00.000Z",
+  "snippet": "- Article\n- Open access\n- Published: 10 July 2026\n\n...\n\nNature Medicine volume 32, pages 2831–2837 (2026) Cite this article \n\n## Abstract\n\nFrontier artificial intelligence (AI) models have advanced rapidly through training on internet-scale public data, yet such systems lack access to private clinical data. Neuroimaging is underrepresented in the public domain due to identifiable facial features within magnetic resonance imaging (MRI) and computed tomography (CT) scans, restricting model performance in clinical medicine. Here we show that frontier models underperform on neuroimaging tasks and that learning directly from uncurated data generated during routine clinical care at health systems, …",
+  "provider": "exa",
+  "query": "multimodal medical AI 2026"
+ },
+ {
+  "title": "Multimodal foundation models exploit text to make medical image predictions | Nature Communications",
+  "url": "https://www.nature.com/articles/s41467-026-74207-5",
+  "date": "2026-06-12T00:00:00.000Z",
+  "snippet": "- Article\n- Open access\n- Published: 12 June 2026\n\n# Multimodal foundation models exploit text to make medical image predictions\n\n- Thomas A.\n\n...\n\n- James A. Diao ORCID: orcid.org/0000-0002-6134-4339<sup>1, 2</sup>, \n- Cam N. Srivastava<sup>1</sup>,\n\n...\n\n- Pranav Rajpurkar ORCID: orcid.org/0000-0002-8030-3727<sup>1</sup>, \n- Adam Rodman<sup>3</sup> & \n- …\n- Arjun K. Manrai ORCID: orcid.org/0000-0001-9657-9800<sup>1</sup>\n\n Nature Communications volume 17, Article number: 7475 (2026) Cite this article \n\n## Abstract\n\nMultimodal foundation models have shown compelling but conflicting performance in medical image interpretation. However, the ways in which these models integrate and prioritize …",
+  "provider": "exa",
+  "query": "multimodal medical AI 2026"
+ },
+ {
+  "title": "A multi-modal foundation model for brain disease diagnosis and medical imaging: Patterns",
+  "url": "https://www.cell.com/patterns/fulltext/S2666-3899(26)00047-4?rss=yes",
+  "date": "2026-06-12T11:50:46.000Z",
+  "snippet": "Article Info\n\nPublication History:\n\nReceived September 14, 2025; Revised January 19, 2026; Accepted March 17, 2026; Published online April 14, 2026\n\nDOI: 10.1016/j.patter.2026.101538 External Link Also available on ScienceDirect External Link\n\nCopyright: © 2026 The Authors. Published by Elsevier Inc.\n\nUser License: Creative Commons Attribution (CC BY 4.0) | Elsevier's open access license policy\n\nPublished: April 14, 2026\n\n## The bigger picture\n\nBrain disorders place a growing burden on global health-care systems, and neuroimaging plays a central role in their diagnosis and management. Despite rapid progress in AI, most imaging algorithms are developed for narrowly defined tasks and cannot ea …",
+  "provider": "exa",
+  "query": "multimodal medical AI 2026"
+ },
+ {
+  "title": "Biomedical multimodal large language models: From model-centric development to clinically grounded evaluation and integration",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13329790/",
+  "date": "2026-03-26T00:00:00.000Z",
+  "snippet": "# Biomedical multimodal large language models: From model-centric development to clinically grounded evaluation and integration\n\nPMC13329790. Journal of biomedical informatics, 177:105023. Published 2026-03-26.\n\n## Authors\n\nJiang Bian, Yifan Peng, Eneida Mendonca, Imon Banerjee, Hua Xu\n\n## Details\n\n- DOI: https://doi.org/10.1016/j.jbi.2026.105023\n- PMID: 41903641 (https://pubmed.ncbi.nlm.nih.gov/41903641/)\n- PMCID: PMC13329790\n- License: TDM\n- Author manuscript\n\n---\n\n## Introduction\n\nModern healthcare and biomedical research use diverse data streams, including structured EHRs, free-text notes and reports, medical imaging, waveforms, and increasingly multi-omics data. However, most existing c …",
+  "provider": "exa",
+  "query": "multimodal medical AI 2026"
+ },
+ {
+  "title": "AI In Clinical Care Market Size, Share & 2031 Growth Trends Report",
+  "url": "https://www.mordorintelligence.com/industry-reports/ai-in-clinical-care-market",
+  "date": "2026-07-07T00:00:00.000Z",
+  "snippet": "# AI In Clinical Care Market Size & Share Analysis - Growth Trends and Forecast (2026 - 2031) \n\n The AI in Clinical Care Market is Segmented by Component (Software and Services), Deployment Mode (Cloud-Based and On-Premise), Primary AI Modality (Machine Learning, Natural Language Processing, and More), Application (Medical Diagnosis and More), End User (Hospitals & Clinics, Research & Academic Institutes, and More), and Geography (North America, Europe, Asia-Pacific and More). The Market Forecasts are Provided in Value (USD). \n\n## AI In Clinical Care Market Size and Share \n\n### Market Overview\n\nAI In Clinical Care Market Snapshot & Metrics Overview\n\n| Study Period | 2020 - 2031 |\n| --- | --- …",
+  "provider": "exa",
+  "query": "clinical AI market size 2026"
+ },
+ {
+  "title": "Artificial Intelligence In Clinical Decision Market Size, Growth Report, 2026-2033",
+  "url": "https://www.grandviewresearch.com/industry-analysis/artificial-intelligence-clinical-decision-support-market-report",
+  "date": "2026-06-21T18:30:00.000Z",
+  "snippet": "Artificial Intelligence In Clinical Decision Market Size, Growth Report, 2026-2033\n\n \n\n# Artificial Intelligence In Clinical Decision Support Market (2026 - 2033)\n\nSize, Share & Trends Analysis Report By Component (Software, Services), Application (Diagnostic Decision Support, Clinical Workflow Optimization), By Deployment Mode, By End Use, By Region, And Segment Forecasts\n\nMarket Size, 2025\n\n$1.3B\n\nMarket Estimate, 2026\n\n$1.5B\n\nMarket Forecast, 2033\n\n$4.5B\n\nCAGR, 2026–2033\n\n17.1%\n\n## Artificial Intelligence In Clinical Decision Support Market Summary\n\nThe global artificial intelligence in clinical decision support market size was valued at USD 1.3 billion in 2025 and is projected to grow fr …",
+  "provider": "exa",
+  "query": "clinical AI market size 2026"
+ },
+ {
+  "title": "AI in Clinical Workflow Market Size, Share & Forecast 2036",
+  "url": "https://www.meticulousresearch.com/product/ai-in-clinical-workflow-market-6696",
+  "date": "2026-06-15T00:00:00.000Z",
+  "snippet": "# AI in Clinical Workflow Market (2026-2036)\n\nThe global AI in clinical workflow market was valued at USD 3.7 billion in 2026. This market is expected to reach USD 59.5 billion by 2036, growing at a CAGR of 32.0% during the forecast period 2026–2036.\n\nPublished\n\nJun 2026\n\nPages\n\n290\n\nFormat\n\nPDF + Excel\n\nReport ID\n\nMRHC - 1042012\n\nBase year\n\n2025\n\nMarket size · USD billion · 2025–2036 Forecast 2026–2036 · 32.0% CAGR\n\n2026 · ESTIMATED\n\n$3.70B\n\n2036\n\n$59.50B\n\nCAGR 2026–2036\n\n32.0%\n\n$80B$60B$40B$20B 0\n\n2025 2026 '27 '28 '29 '30 '31 '32 '33 '34 '35 '36\n\n2025 baseline · 2026–2036 forecast at 32.0% CAGR · hover a bar for the value\n\n## Key highlights\n\n01\n\nThe global AI in clinical workflow market i …",
+  "provider": "exa",
+  "query": "clinical AI market size 2026"
+ },
+ {
+  "title": "AI in Clinical Workflow Market Size, Share & Growth, 2034",
+  "url": "https://www.fortunebusinessinsights.com/ai-in-clinical-workflow-market-116770",
+  "date": "",
+  "snippet": "# AI in Clinical Workflow Market Analysis, By Offering (Software, and Services), By Deployment (Cloud-Based, On Premise, and Hybrid), By Technology (Machine Learning, Natural Language Processing, Generative AI Agent, and Others), By Application (Clinical Documentation, Clinical Decision Support, Imaging & Diagnostic Workflow, Workflow ration, Appointment Scheduling & Management, & Others), By Specialty (Radiology, Pathology, Cardiology, Neurology, Gynecology, Oncology, & Others), By End User (Hospitals & ASCs, Diagnostic & Imaging Centers, and Others), and Regional Forecast till 2034 \n\nRegion : Global | Report ID: FBI116770 | Status : Ongoing \n\n## KEY MARKET INSIGHTS\n\nThe AI in clinical work …",
+  "provider": "exa",
+  "query": "clinical AI market size 2026"
+ },
+ {
+  "title": "Artificial Intelligence in Healthcare Market Report 2026-2031, By Function, Tools, and Geo",
+  "url": "https://www.marketsandmarkets.com/Market-Reports/artificial-intelligence-healthcare-market-54679303.html",
+  "date": "",
+  "snippet": "# Artificial Intelligence (AI) in Healthcare Market \n\n Report Code HIT 9226 Published in Jun, 2026, By MarketsandMarkets™ \n\nArtificial Intelligence (AI) in Healthcare Market By Function (Imaging, Robotics, AI Scribe, Telehealth, CDS, Precision Medicine, Radiation, RCM, Cybersecurity), Tools (ML, NLP, Computer Vision), End User (Hospital, ASC, Payer) - Global Forecast to 2031\n\n $36.67B MARKET SIZE, 2026 \n\n $194.79B MARKET SIZE, 2031 \n\n 39.7% CAGR (2026-2031) \n\n 2026-2031 FORECAST PERIOD \n\n### ARTIFICIAL INTELLIGENCE IN HEALTHCARE MARKET SIZE, SHARE & GROWTH SNAPSHOT\n\n Source: Secondary Research, Interviews with Experts, MarketsandMarkets Analysis\n\n The global artificial intelligence (AI) in h …",
+  "provider": "exa",
+  "query": "clinical AI market size 2026"
+ },
+ {
+  "title": "Artificial Intelligence In Clinical Decision Support Market Size Report 2026-2030",
+  "url": "https://www.thebusinessresearchcompany.com/report/artificial-intelligence-in-clinical-decision-support-market-report",
+  "date": "2026-09-25T00:00:00.000Z",
+  "snippet": "Published : September 2026\n\nPages : 400\n\nFormat : PDF\n\nDelivery Time : 2-3 Business Days\n\n...\n\n# Artificial Intelligence In Clinical Decision Support Market Report 2026\n\nGlobal Outlook – By Component (Software, Services), By Delivery Model (Cloud Based Solutions, Hybrid Solutions, On-Premises Solutions), By Application (Diagnostic Decision Support, Therapeutic Decision Support, Medication Management), By End Use (Pharmaceutical And Biotechnology Companies, Hospitals, Physician Practices And Ambulatory Clinics) – Market Size, Trends, Strategies, and Forecast to 2030\n\n### About This Report\n\n## Artificial Intelligence In Clinical Decision Support Market Overview\n\n• Artificial Intelligence In Cl …",
+  "provider": "exa",
+  "query": "clinical AI market size 2026"
+ },
+ {
+  "title": "Clinical Intelligence Market Size, Share & 2031 Growth Trends Report",
+  "url": "https://www.mordorintelligence.com/industry-reports/clinical-intelligence-market",
+  "date": "2026-07-14T00:00:00.000Z",
+  "snippet": "# Clinical Intelligence Market Size & Share Analysis - Growth Trends and Forecast (2026 - 2031) \n\n The Clinical Intelligence Market Report is Segmented by Type (CDSS, Population Health Management, Retrospective Performance Management & Predictive Analytics, and More), Component (Software, Services, Hardware), Deployment (Cloud-Based, On-Premise, Hybrid), End User (Hospitals, Healthcare Providers, Pharmacies, Other), & Geography (North America, Europe, Asia-Pacific, and More). Forecasts are Provided in Value (USD). \n\n## Clinical Intelligence Market Size and Share \n\n### Market Overview\n\nClinical Intelligence Market Snapshot & Metrics Overview\n\n| Study Period | 2020 - 2031 |\n| --- | --- |\n| Mar …",
+  "provider": "exa",
+  "query": "clinical AI market size 2026"
+ },
+ {
+  "title": "Clinical Decision Support Software Market Forecast to Grow",
+  "url": "https://www.globenewswire.com/news-release/2026/12/17/3423773/28124/en/clinical-decision-support-software-market-forecast-to-grow-from-6-53-billion-2026-to-11-80-billion-by-2031-profiling-epic-systems-oracle-elsevier-17-other-key-players.html",
+  "date": "2026-12-17T15:40:43.000Z",
+  "snippet": "# Clinical Decision Support Software Market Forecast to Grow from $6.53 Billion (2026) to $11.80 Billion by 2031, Profiling Epic Systems, Oracle, Elsevier & 17 Other Key Players\n\n## Integrated platforms held 58.23% of the market in 2025 as EHR adoption, interoperability rules and AI-enabled tools drive demand, with Asia-Pacific the fastest-growing region.\n\n December 17, 2026 10:40 ET | Source: Research and Markets \n\nDublin, Dec. 17, 2026 (GLOBE NEWSWIRE) -- \"Clinical Decision Support Software - Market Share Analysis, Industry Trends & Statistics, Growth Forecasts (2026-2031)\" has been added to ResearchAndMarkets.com's offering. \n\nClinical Decision Support Software Market to Reach USD 11.80 B …",
+  "provider": "exa",
+  "query": "clinical AI market size 2026"
+ },
+ {
+  "title": "Generative AI Clinical Decision Support Systems Market Forecasts to 2034 - Global Analysis By Deployment Mode, Solution Component, Clinical Application, Generative AI Technology, End User and By Geography",
+  "url": "https://www.giiresearch.com/report/smrc2178912-generative-ai-clinical-decision-support-systems.html",
+  "date": "2026-11-06T00:00:00.000Z",
+  "snippet": "PUBLISHER: Stratistics Market Research Consulting | PRODUCT CODE: 2178912 \n\n \n\n PUBLISHER: Stratistics Market Research Consulting | PRODUCT CODE: 2178912 \n\n# Generative AI Clinical Decision Support Systems Market Forecasts to 2034 - Global Analysis By Deployment Mode, Solution Component, Clinical Application, Generative AI Technology, End User and By Geography\n\n PUBLISHED: November 6, 2026 PAGES: 300+ Pages DELIVERY TIME: 2-3 business days \n\n PDF (Single User License) \n\n USD 4150 \n\n PDF (2-5 User License) \n\n USD 5250 \n\n PDF & Excel (Site License) \n\n USD 6350 \n\n## List of Tables\n\nAccording to Stratistics MRC, the Global Generative AI Clinical Decision Support Systems Market is accounted for $ …",
+  "provider": "exa",
+  "query": "clinical AI market size 2026"
+ },
+ {
+  "title": "Al in Clinical Workflow Market Report 2025-2030, By Offering, Technology, and Geo",
+  "url": "https://www.marketsandmarkets.com/Market-Reports/ai-clinical-workflow-market-175075380.html",
+  "date": "",
+  "snippet": "# Al in Clinical Workflow Market Size, Growth, Share & Trends Analysis \n\n Report Code HIT 9845 Published in Dec, 2026, By MarketsandMarkets™ \n\nAl in Clinical Workflow Market by Offering (CDS, Documentation, Imaging, Analytics), Technology (NLP, ML, Computer Vision), Speciality (Radio, Cardio, Onco), Function (Diagnostics, POC), End User (Hospital, ASC, Imaging Center) - Global Forecasts to 2030\n\n USD 11.08 BN MARKET SIZE, 2030\n\n CAGR 31.9% (2025-2030)\n\n 400 REPORT PAGES\n\n 750 MARKET TABLES\n\n### OVERVIEW\n\n Source: Secondary Research, Interviews with Experts, MarketsandMarkets Analysis\n\n The AI in clinical workflow market, valued at US$2.08 billion in 2024, stood at US$2.78 billion in 2025 and …",
+  "provider": "exa",
+  "query": "clinical AI market size 2026"
+ },
+ {
+  "title": "CB Insights Digital Health Q3 2026 - 역대 최저 546건, 그런데 펀딩은 $7.7B - 올리버 비즈니스 리서치",
+  "url": "https://obrkorea.com/263q-digital-health-deals-funding",
+  "date": "2026-10-31T07:26:00.000Z",
+  "snippet": "# CB Insights Digital Health Q3 2026 - 역대 최저 546건, 그런데 펀딩은 $7.7B\n\n26년 3Q 전 세계 디지털 헬스 딜 건수는 546건 입니다. 전 분기(640건)보다 15% 줄었고, 2025년 Q1(931건)과 비교하면 41% 적습니다. 그런데 펀딩은 $7.7B(약 10.4조 원)로 전 분기($7.6B)보다 1.3% 늘었습니다. \n\nOliver Kim Oct 31, 2026\n\n...\n\n## 들어가며\n\n지난 두 분기 글은 \"방향성은 맞다, 이제 필요한 것은 스케일이다\"(Q1)와 \"스케일 이전에 참여 자체가 줄고 있다\"(Q2)로 마무리했습니다. 이번 26년 3Q 리포트를 다시 열었는데, 이번에도 가장 먼저 눈에 들어온 건 딜 건수였습니다.\n\n[참고] ※ 26.1Q 글: https://obrkorea.com/cb-insights-digital-health-1q26-korea\n\n※ 26.2Q 글: https://obrkorea.com/digital-health-deal-drop-cb-insights \n\n546건. 이번 분기 전 세계 디지털 헬스 딜 건수입니다. 전 분기(640건)보다 15% 줄었고, 2025년 Q1(931건)과 비교하면 41% 적습니다. 그런데 펀딩은 $7.7B(약 10.4조 원)로 전 분기($7.6B)보다 1.3% 늘었습니다. 딜은 줄었는데 몰린 돈은 유지가 됐습니다.\n\n물론 이 규모를 …",
+  "provider": "exa",
+  "query": "healthcare AI funding by region 2026"
+ },
+ {
+  "title": "Digital Health Q1 2026: Funding, M&A & Key Trends",
+  "url": "https://www.galengrowth.com/digital-health-q1-2026-trends/",
+  "date": "2026-04-07T23:30:50.000Z",
+  "snippet": "By Galen Growth Published 8 April 2026 Updated 7 May 2026 15 min read\n\nDigital health funding Track the global market across years, regions, categories, investors and exits.\n\n## TL;DR\n\nGlobal digital health venture funding reached $7.1 billion in Q1 2026 across 216 deals — representing a modest year-on-year decline (--6.6%) — with a further $5.1 billion deployed through exit and post-exit transactions (M&A, IPO, and post-IPO deals), bringing combined activity to $12.2 billion across 263 transactions.\n\n46 M&A acquisitions and one IPO (Generate Biomedicines, $400 million) represent $3.5 billion in disclosed exit value across 47 exit transactions in Q1 2026. In addition, the Rznomics strategic …",
+  "provider": "exa",
+  "query": "healthcare AI funding by region 2026"
+ },
+ {
+  "title": "Follow the Proof: 2026 Global Health Innovation Funding Report",
+  "url": "https://media.startuphealth.com/p/follow-the-proof-2026-global-health-innovation-funding-report",
+  "date": "2026-12-22T19:19:29.000Z",
+  "snippet": "Global health innovation drew $38.9B across 998 tracked deals in 2026. AI-powered discovery took the biggest checks, automation filled the deal sheet, and StartUp Health community members turned proof into $1.41B.\n\nNicole Kinsey\n\nDec 22, 2026\n\nEvery funding round is a bet that something in health can work better: a disease caught earlier, a treatment found faster, a care team with more time for the person in front of them. In 2026, we watched those bets add up, week by week, across 38 countries.\n\n...\n\n## The year: $38.9B across 998 deals\n\nThe 2026 deals tracked in StartUp Health Insights add up to $38.9B, with a median round of $12.5M. Q4 was the biggest quarter at $11.8B, lifted by one $5B …",
+  "provider": "exa",
+  "query": "healthcare AI funding by region 2026"
+ },
+ {
+  "title": "Nelson Advisors: Europe v USA: HealthTech, MedTech, Digital Health and Health AI funding rounds, strategic partnerships and exits in 2026 compared",
+  "url": "https://www.healthcare.digital/single-post/nelson-advisors-europe-v-usa-healthtech-medtech-digital-health-and-health-ai-funding-rounds-str",
+  "date": "2026-11-28T17:45:37.000Z",
+  "snippet": "# Nelson Advisors: Europe v USA: HealthTech, MedTech, Digital Health and Health AI funding rounds, strategic partnerships and exits in 2026 compared\n\nNelson Advisors \n\nNov 28\n\nExpand image\n\nNelson Advisors: Europe v USA: HealthTech, MedTech, Digital Health and Health AI funding rounds, strategic partnerships and exits in 2026 compared\n\nOn the surface, 2026 looks like the year Europe caught up. A London company raised the largest health AI round ever recorded, a Stockholm scanning clinic raised $700m, and European health venture funding is tracking close to its second-best year on record. Look underneath and the picture changes. Strip out one company and Europe's total falls by more than half …",
+  "provider": "exa",
+  "query": "healthcare AI funding by region 2026"
+ },
+ {
+  "title": "Mapping AI startup investment and innovation in healthcare using a five-tier AI systems complexity framework",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13269711/",
+  "date": "2026-04-14T00:00:00.000Z",
+  "snippet": "# Mapping AI startup investment and innovation in healthcare using a five-tier AI systems complexity framework\n\nPMC13269711. NPJ Digital Medicine, 9:458. Published 2026-04-14.\n\n## Authors\n\nAhmed Zahlan, Pek Hooi Soh, Bart Clarysse\n\n## Details\n\n- DOI: https://doi.org/10.1038/s41746-026-02595-5\n- PMID: 41974803 (https://pubmed.ncbi.nlm.nih.gov/41974803/)\n- PMCID: PMC13269711\n- License: https://creativecommons.org/licenses/by/4.0/\n\n---\n\n## Abstract\n\nArtificial Intelligence (AI) is reshaping healthcare through advances in diagnostics, treatment, and operations, yet the startup ecosystem driving this transformation remains underexplored. Analyzing 3,807 AI health startups founded between 2010 and …",
+  "provider": "exa",
+  "query": "healthcare AI funding by region 2026"
+ },
+ {
+  "title": "First Quarter 2026 State of Digital Health Funding | Pharmatica",
+  "url": "https://pharmatica.io/insights/Q1-2026-health-tech-investment",
+  "date": "2026-06-09T23:46:11.000Z",
+  "snippet": "Nicole Dale 10 June 2026 \n\nDigital health funding hit $7.4B in Q1 2026, the highest since Q2 2022. The CB Insights State of Digital Health report reveals where capital is concentrating and why it matters for pharma leaders.\n\nReported by CB Insights, global digital health funding reached USD 7.4 billion in the first quarter of 2026, the highest quarterly total since the second quarter of 2022. But the big story is in the data: Where the capital went, how deal structures shifted, and what this means for pharmaceutical and medtech executives.\n\n...\n\n## Digital Health Q1 Headline Numbers\n\nThe USD 7.4 billion figure represents a 25% quarter-on-quarter increase from Q4 2025, returning to territory …",
+  "provider": "exa",
+  "query": "healthcare AI funding by region 2026"
+ },
+ {
+  "title": "Healthcare AI Funding: Q1 2026 Trends Revealed",
+  "url": "https://aihealthinvestments.com/healthcare-ai-funding-q1-2026-trends-revealed/",
+  "date": "",
+  "snippet": "## Key Takeaways\n\n- Global healthcare AI funding hit $11.2 billion in Q1 2026, mostly thanks to generative AI in drug discovery and diagnostics.\n- Average deal sizes for seed and Series A rounds jumped 15% from last quarter, a clear sign investors are confident in new tech.\n- The Bay Area, Boston, and London are still the top three hubs, pulling in 65% of all healthcare AI investment in Q1 2026.\n- Big pharma and AI startups are teaming up more, with partnerships up 20% in Q1 2026 as they try to speed up R&D.\n- Investors are getting tougher. They’re backing off speculative plays and demanding proof of clinical value and a clear path to regulatory approval.\n\n...\n\n## Geographic Hotbeds and Emer …",
+  "provider": "exa",
+  "query": "healthcare AI funding by region 2026"
+ },
+ {
+  "title": "AI in Healthcare Market Map 2026: 202 Startups in 8 Segments",
+  "url": "https://millionrounds.com/market-maps/ai-in-healthcare-market-map",
+  "date": "",
+  "snippet": "AI in Healthcare Market Map 2026: 202 Startups in 8 Segments\n\n# AI in healthcare market map\n\n202 AI in healthcare startups worldwide that have raised money in rounds we track, placed in 8 segments by what each says it does. Together they have raised $9.2B; the biggest segment is clinical decision support, with 64 companies.\n\n202 startups on the map 8 segments $9.2B raised between them Drug discovery most funded segment\n\n## Clinical decision support\n\n64 · $1.6B\n\n...\n\n## Imaging and radiology\n\n46 · $1.1B\n\n...\n\n## Drug discovery\n\n19 · $3.6B\n\n...\n\n## Funding by segment\n\n- Drug discovery$3.6B 19\n- Clinical decision support$1.6B 64\n- Imaging and radiology$1.1B 46\n- Revenue cycle and admin$1.0B 29 …",
+  "provider": "exa",
+  "query": "healthcare AI funding by region 2026"
+ },
+ {
+  "title": "Native AI in Medical Diagnostics - 2026 Market & Investments Trends - Tracxn",
+  "url": "https://tracxn.com/d/sectors/native-ai-in-medical-diagnostics/__F3gE58swOJK-CJtVzIm6pUO6sVXHAqEuoV0S78kW1Pc",
+  "date": "",
+  "snippet": "# Native AI in Medical Diagnostics Sector\n\nLast updated: April 5, 2026\n\n## About Native AI in Medical Diagnostics\n\nThere are 679 companies in the Native AI in Medical Diagnostics sector across the world, with 317 funded companies having collectively raised $7.49B in venture capital money and private equity. Overall 139 of these are Series A+ funded and the sector has seen the creation of 3 Unicorns.\n\nNative AI in Medical Diagnostics sector has seen 19 acquisitions and 15 IPOs. This represents almost 5.0% of all such companies - which is higher than the 4.9% exit rate of tech companies in general. \n\nThis sector includes companies that build AI-native tools and platforms for medical diagnostic …",
+  "provider": "exa",
+  "query": "healthcare AI funding by region 2026"
+ },
+ {
+  "title": "The Administration Problem: How $5.6B Rewired Health Management Solutions in 2025 | Galen Growth",
+  "url": "https://www.galengrowth.com/health-management-solutions-2025-ai-reset/",
+  "date": "2026-05-04T21:19:32.000Z",
+  "snippet": "By Sara Schmachtenberg Published 5 May 2026 Updated 7 May 2026 9 min read\n\n...\n\n- Health Management Solutions captured $5.6 billion in 2025 venture funding, representing 18.8% of all global digital health funding.\n- AI has become the indisputable core infrastructure: an unprecedented 83% of HMS capital flowed into AI-powered ventures by early 2026, up from 61% in 2021.\n\n...\n\n## 3. The global divide in AI adoption\n\nWhile the shift toward AI-powered health systems is global, regional ecosystems reveal distinctly different priorities and routes to market.\n\nChart 2: Regional funding snapshot 2025 — growth vs. scale\n\nSource: Galen Growth / HealthTech Alpha, April 2026. Bubble size proportional to …",
+  "provider": "exa",
+  "query": "healthcare AI funding by region 2026"
+ }
+]

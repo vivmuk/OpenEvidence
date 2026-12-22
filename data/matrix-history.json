@@ -12354,7 +12354,7 @@
      "jp": "no",
      "sea": "no",
      "latam": "no",
-     "mea": "no"
+     "mea": "partial"
     },
     "Mayo Clinic Platform CDS": {
      "us": "yes",
@@ -12995,6 +12995,39 @@
      "mea": "no"
     },
     "Proufe": {
+     "us": "yes",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "NeuroBell": {
+     "us": "no",
+     "eu": "yes",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "2 Minute Medicine": {
+     "us": "yes",
+     "eu": "no",
+     "uk": "no",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
+    "Serelora": {
      "us": "yes",
      "eu": "no",
      "uk": "no",
