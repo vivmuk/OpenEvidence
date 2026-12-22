@@ -220,8 +220,8 @@ var siteMetrics = {
   "counts": {
     "partners": 70,
     "competitors": 86,
-    "research": 1047,
-    "benchmarks": 501,
+    "research": 1053,
+    "benchmarks": 503,
     "publications": 161,
     "timeline": 254,
     "sources": 67

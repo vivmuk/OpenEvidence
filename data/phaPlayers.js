@@ -1,5 +1,20 @@
 // Personal health agent landscape: platforms, device makers, health systems, challengers.
 var phaPlayersData = [
+  {name:"Ferry Health", type:"Consumer health AI · task automation", badge:"NEW ENTRANT",
+   stats:[{l:"Launched",v:"Sep 16, 2026"},{l:"Funding",v:"$9M seed (a16z, Index)"},{l:"Focus",v:"Finding/scheduling care"},{l:"Model",v:"AI personal assistant"}],
+   desc:"Ferry Health launched out of stealth with an AI personal assistant that handles healthcare tasks for patients, starting with finding medical providers and getting appointments. Backed by $9M in seed funding from Andreessen Horowitz (a16z) and Index Ventures. Represents the task-automation design pattern for personal health agents: focusing on healthcare logistics rather than clinical interpretation or coaching. Vendor claim: AI personal assistant for healthcare tasks, not a medical device.",
+   url:"https://www.prnewswire.com/news-releases/ferry-health-launches-out-of-stealth-with-9m-in-funding-for-its-ai-powered-healthcare-personal-assistant-302880048.html"},
+
+  {name:"Glass Health - Glass for Patients", type:"Consumer health AI · comprehensive agent", badge:"NEW ENTRANT",
+   stats:[{l:"Launched",v:"Jul 8, 2026"},{l:"Users",v:"120,000+"},{l:"Data",v:"Records, labs, wearables, meds"},{l:"Model",v:"AI agent + medical knowledge"}],
+   desc:"Glass Health launched Glass for Patients, a personal AI agent that reviews medical records, labs, wearables, medications, visit notes, and symptoms, then analyzes the data alongside medical knowledge to help users understand and optimize health. Can help interpret labs or imaging, explore symptoms, prepare for doctor visits, or provide AI second opinions. Launched with 120,000+ users. Represents the comprehensive personal health agent model: ingesting the full medical record alongside wearable data for a complete picture. Vendor claim: personal AI agent for health, not a medical device.",
+   url:"https://www.linkedin.com/posts/glass-health-inc_today-were-launching-glass-for-patients-activity-7480687246938066944-Gpd6"},
+
+  {name:"Oscar Health - Oswell", type:"Insurer-embedded AI · member agent", badge:"INSURER LANE",
+   stats:[{l:"Launched",v:"Mar 5, 2026"},{l:"Channel",v:"Oscar members"},{l:"Focus",v:"Care navigation + cost"},{l:"Model",v:"AI frontdoor to healthcare"}],
+   desc:"Oscar Health introduced Oswell, a personalized AI frontdoor to healthcare for Oscar members. Oswell guides members across the full care experience, answering questions about whether they need a doctor, who to see, what care will cost, and what happens next. Represents the insurer-embedded design pattern: the agent sits inside the health plan and steers members through coverage, cost, and care decisions rather than operating as a standalone consumer product. Vendor claim: AI health agent for members, not a medical device.",
+   url:"https://www.hioscar.com/blog/introducing-oswell"},
+
   {name:"Ren (formerly Qi)", type:"Community-evidence app · condition-specific", badge:"COMMUNITY EVIDENCE",
    stats:[{l:"Launched",v:"Dec 16, 2026"},{l:"Beta users",v:"10,000+"},{l:"Platform",v:"iOS + web"},{l:"Model",v:"Clinical research + firsthand accounts"}],
    desc:"Ren, formerly known as Qi, is an AI-powered health app that shows users what other people with the same condition tried, what helped and what fell short. The app pairs firsthand accounts from online health communities and Ren users with relevant clinical research, grounding AI responses in lived experience alongside clinical evidence rather than either alone. Launched publicly on Dec 16, 2026 after a beta with more than 10,000 users. Available on the App Store and at RenByQi.com. Represents the community-evidence design pattern: aggregating real-world patient experience as a complement to clinical literature. Vendor claim: health information app, not a medical device.",

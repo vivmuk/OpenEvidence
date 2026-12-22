@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -23,13 +23,100 @@
   },
   "timeline": [
     {
+      "date": "2026-09-21",
+      "cat": "Product",
+      "title": "Ness Analysis: Apple's AI Health Coach in iOS 27.2 Beta Ships Readiness, Health Age, and AI-Guided Health App",
+      "desc": "Ness Health published a detailed analysis of Apple's iOS 27.2 beta, confirming that Apple's AI health coach is real and live in the beta. The redesign includes an Insights tab with daily AI summaries, a Readiness score, a Longevity tab, and a feature called Health Age. Ness notes this is the same direction Apple was heading when it reportedly shelved its dedicated AI health coach (Project Mulberry), now integrated into the Health app itself rather than as a separate product. Vendor claim: product analysis of beta software.",
+      "src": "Ness Health",
+      "url": "https://ness-health.com/blog/apple-ai-health-coach"
+    },
+    {
+      "date": "2026-09-16",
+      "cat": "Product",
+      "title": "Ferry Health Launches Out of Stealth with $9M Seed for AI-Powered Healthcare Personal Assistant",
+      "desc": "Ferry Health launched out of stealth with an AI personal assistant that handles healthcare tasks for patients, starting with finding and scheduling medical care. The company raised $9M in seed funding from Andreessen Horowitz (a16z) and Index Ventures. Represents the task-automation design pattern for personal health agents: focusing on healthcare logistics rather than clinical interpretation or coaching. Vendor claim: AI personal assistant for healthcare tasks, not a medical device.",
+      "src": "PR Newswire / Ferry Health",
+      "url": "https://www.prnewswire.com/news-releases/ferry-health-launches-out-of-stealth-with-9m-in-funding-for-its-ai-powered-healthcare-personal-assistant-302880048.html"
+    },
+    {
+      "date": "2026-09-14",
+      "cat": "Product",
+      "title": "Apple Launches Siri AI with Health App Data Access, Marking First Conversational Health Queries on iPhone",
+      "desc": "Apple released Siri AI, an entirely new version of Siri powered by the next generation of Apple Intelligence. Siri AI can access and answer questions about Health app data including sleep, workouts, and health metrics, marking the first time Siri can directly reason over a user's health data. The launch was announced alongside the redesigned Health app with Apple Intelligence. Extends Apple's health AI from the Health app to conversational queries via Siri, competing with ChatGPT Health and Google Health Coach. Vendor claim: product feature, not a medical device.",
+      "src": "Apple Newsroom",
+      "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/"
+    },
+    {
+      "date": "2026-07-08",
+      "cat": "Product",
+      "title": "Glass Health Launches Glass for Patients, a Personal AI Agent for Health",
+      "desc": "Glass Health launched Glass for Patients, a personal AI agent that reviews medical records, labs, wearables, medications, visit notes, and symptoms, then analyzes the user's healthcare data alongside medical knowledge to help understand and optimize health. Launched with 120,000+ users. Represents the comprehensive personal health agent model: ingesting the full medical record alongside wearable data. Vendor claim: personal AI agent for health, not a medical device.",
+      "src": "Glass Health / LinkedIn",
+      "url": "https://www.linkedin.com/posts/glass-health-inc_today-were-launching-glass-for-patients-activity-7480687246938066944-Gpd6"
+    },
+    {
+      "date": "2026-06-16",
+      "cat": "Research",
+      "title": "Nature Health: AI Symptom Checker Integrated into South Africa's MomConnect Maternal Platform Shows High Acceptability",
+      "desc": "A prospective, observational mixed-methods study published in Nature Health evaluated a Diagnostic Decision Support System integrated into MomConnect, South Africa's government-led WhatsApp-based maternal health platform. 968 pregnant women and mothers were enrolled, 86.3% faced multiple barriers to care. The study found high acceptability and behavior change, demonstrating feasibility of AI symptom checking in low-resource settings via a platform women already use. Peer-reviewed.",
+      "src": "Nature Health",
+      "url": "https://www.nature.com/articles/s44360-026-00125-x"
+    },
+    {
+      "date": "2026-04-28",
+      "cat": "Research",
+      "title": "Columbia University Introduces Longitudinal Health Agent Framework for Multi-Encounter Personal Health AI",
+      "desc": "arXiv preprint from Columbia University's Biomedical Informatics department presenting a framework for longitudinal health AI agents that maintain context across multiple encounters. Addresses the problem that most existing agents operate in single-encounter settings and do not accumulate knowledge about the user over time. The framework defines how agents should manage evolving patient context, a key challenge for personal health agents. Preprint, not peer-reviewed.",
+      "src": "arXiv / Columbia University",
+      "url": "https://arxiv.org/abs/2604.12019"
+    },
+    {
+      "date": "2026-03-31",
+      "cat": "Research",
+      "title": "Scientific Reports: Red-Teaming Protocol for Health Chatbots Identifies Safety Vulnerabilities",
+      "desc": "A protocol for red teaming patient-facing AI chatbots published in Scientific Reports (Nature). Structured around error stratification, dual-pronged testing, and vulnerability-informed mitigation. Distinguishes Document Adherence from Instruction Adherence and deploys adversarial attacks across single-turn and multi-turn exchanges. Applied to a RAG-based chatbot for health-related social needs. Peer-reviewed.",
+      "src": "Scientific Reports (Nature)",
+      "url": "https://www.nature.com/articles/s41598-026-45719-3"
+    },
+    {
+      "date": "2026-03-09",
+      "cat": "Research",
+      "title": "arXiv: Prospective Clinical Feasibility Study of Conversational Diagnostic AI in Primary Care",
+      "desc": "A prospective, single-arm feasibility study of an LLM-based conversational AI (Articulate Medical Intelligence) deployed in an ambulatory primary care clinic with rigorous safety oversight. Reports on translating LLM-based diagnostic systems from simulated settings into clinical practice. Preprint, not peer-reviewed.",
+      "src": "arXiv",
+      "url": "https://arxiv.org/abs/2603.08448v1"
+    },
+    {
+      "date": "2026-03-05",
+      "cat": "Research",
+      "title": "NEJM AI: Real-World Patient Behavior Study Shows Gap Between Triage Intent and Action",
+      "desc": "NEJM AI published the ESSENCE study, a prospective evaluation of an integrated diagnostic decision support system tracking both stated care intent and real-world patient behavior. Demonstrates that measuring what patients say they will do after AI triage is not the same as what they actually do, a critical evidence gap for consumer health agents. Peer-reviewed.",
+      "src": "NEJM AI",
+      "url": "https://doi.org/10.1056/AIoa2500833"
+    },
+    {
+      "date": "2026-03-05",
+      "cat": "Product",
+      "title": "Oscar Health Introduces Oswell, an AI Health Agent for Members",
+      "desc": "Oscar Health introduced Oswell, a personalized AI frontdoor to healthcare for Oscar members. Oswell guides members across the full care experience, answering questions about whether they need a doctor, who to see, what care will cost, and what happens next. Represents the insurer-embedded design pattern: the agent sits inside the health plan rather than operating as a standalone consumer product. Vendor claim: AI health agent for members, not a medical device.",
+      "src": "Oscar Health",
+      "url": "https://www.hioscar.com/blog/introducing-oswell"
+    },
+    {
+      "date": "2026-02-05",
+      "cat": "Trend",
+      "title": "Bloomberg: Apple Scales Back Plans for AI-Powered Health Coach (Project Mulberry)",
+      "desc": "Bloomberg reported that Apple scaled back plans for its AI-powered health coach, code-named Project Mulberry, following a leadership shakeup. The initiative was being trained on data from Apple-hired physicians. Some related features might still ship, but the dedicated AI health coach was wound down, shifting the competitive landscape for wearable-based AI coaching toward Oura, WHOOP, and Google. Vendor claim: internal strategy shift reported by Bloomberg.",
+      "src": "9to5Mac / Bloomberg",
+      "url": "https://9to5mac.com/2026/02/05/apple-reportedly-scales-back-plans-for-ai-powered-health-coach/"
+    },
+    {
       "date": "2026-02-25",
       "cat": "Research",
       "title": "Communications Medicine: Peer-Reviewed Study Evaluates All ChatGPT Model Versions for Care-Seeking Advice Accuracy",
       "desc": "Communications Medicine (Nature) published a peer-reviewed study by Kopka, He, and Feufel evaluating the accuracy of all currently available ChatGPT model versions for giving care-seeking advice to laypeople. The study assessed which models provide the most accurate guidance on when and where to seek medical care, addressing the gap between vendor capability claims and independent evidence for consumer-facing triage decisions. Care-seeking advice is a core use case for personal health agents like Health in ChatGPT, making this a key evidence point for the tracker. Peer-reviewed.",
       "src": "Communications Medicine (Nature)",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13031804/",
-      "new": true
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13031804/"
     },
     {
       "date": "2026-12-16",
@@ -115,8 +202,7 @@
       "title": "Google Releases Longitudinal Simulation Framework for Evaluating AI Health Agents",
       "desc": "Google Developers Blog published a longitudinal simulation framework for evaluating personal AI health agents across extended user journeys spanning weeks of simulated interactions. The framework tests whether a coach makes the right call when users deviate from plans, skip workouts, or report changing symptoms, addressing the evaluation gap between single-turn benchmarks and the longitudinal behavior that determines whether a health coach actually helps. From Google's Health Coach team. Research methodology, not a product.",
       "src": "Google Developers Blog",
-      "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
-      "new": true
+      "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/"
     },
     {
       "date": "2026-12-05",
@@ -124,8 +210,7 @@
       "title": "HUNO Health Launches Personal Health Operating System at IAFMCON 2026 in Bengaluru",
       "desc": "Dr. Arjun Dang, CEO of Dr. Dangs Lab, unveiled HUNO Health, a Personal Health Operating System that aggregates hundreds of health data points from wearables, scans, prescriptions, biomarkers, and air quality readings into a unified health picture. Launched at IAFMCON 2026, the Indian Association of Functional Medicine conclave in Bengaluru. Represents the international expansion of personal health agents into India's consumer health market, addressing the gap between data abundance and actionable health wisdom. Vendor claim: personal health operating system, not a medical device.",
       "src": "The Tribune (ANI)",
-      "url": "https://www.tribuneindia.com/news/business/from-health-data-to-wisdom-dr-arjun-dang-launches-huno-health-at-iafmcon-2026-in-bengaluru/",
-      "new": true
+      "url": "https://www.tribuneindia.com/news/business/from-health-data-to-wisdom-dr-arjun-dang-launches-huno-health-at-iafmcon-2026-in-bengaluru/"
     },
     {
       "date": "2026-12-04",
@@ -133,8 +218,7 @@
       "title": "Apple Health Redesign Details: Three-Tab Structure, 'Health Age' Metric, and For You Suggestions",
       "desc": "iDropNews details the redesigned Apple Health app's three-tab structure: Insights (day-to-day AI summaries of heart, sleep, readiness, fitness, vitals, and cycle tracking, plus a For You section with personalized suggestions like nudging sleep routine changes), Longevity (months-to-years trends including a Health Age metric), and Browse (individual data categories). Educational videos from Apple clinical experts and at-home movement evaluations are also included. The redesign relies on Apple Intelligence, requiring AI-compatible iPhones (15 Pro and later). Adds concrete detail to the Nov 3 newsroom announcement. Vendor claim: product feature overview.",
       "src": "iDropNews",
-      "url": "https://www.idropnews.com/news/apples-redesigned-health-app-with-health-age-and-longevity-tab/272064/",
-      "new": true
+      "url": "https://www.idropnews.com/news/apples-redesigned-health-app-with-health-age-and-longevity-tab/272064/"
     },
     {
       "date": "2026-12-03",
@@ -1284,6 +1368,81 @@
   ],
   "players": [
     {
+      "name": "Ferry Health",
+      "type": "Consumer health AI · task automation",
+      "badge": "NEW ENTRANT",
+      "stats": [
+        {
+          "l": "Launched",
+          "v": "Sep 16, 2026"
+        },
+        {
+          "l": "Funding",
+          "v": "$9M seed (a16z, Index)"
+        },
+        {
+          "l": "Focus",
+          "v": "Finding/scheduling care"
+        },
+        {
+          "l": "Model",
+          "v": "AI personal assistant"
+        }
+      ],
+      "desc": "Ferry Health launched out of stealth with an AI personal assistant that handles healthcare tasks for patients, starting with finding medical providers and getting appointments. Backed by $9M in seed funding from Andreessen Horowitz (a16z) and Index Ventures. Represents the task-automation design pattern for personal health agents: focusing on healthcare logistics rather than clinical interpretation or coaching. Vendor claim: AI personal assistant for healthcare tasks, not a medical device.",
+      "url": "https://www.prnewswire.com/news-releases/ferry-health-launches-out-of-stealth-with-9m-in-funding-for-its-ai-powered-healthcare-personal-assistant-302880048.html"
+    },
+    {
+      "name": "Glass Health - Glass for Patients",
+      "type": "Consumer health AI · comprehensive agent",
+      "badge": "NEW ENTRANT",
+      "stats": [
+        {
+          "l": "Launched",
+          "v": "Jul 8, 2026"
+        },
+        {
+          "l": "Users",
+          "v": "120,000+"
+        },
+        {
+          "l": "Data",
+          "v": "Records, labs, wearables, meds"
+        },
+        {
+          "l": "Model",
+          "v": "AI agent + medical knowledge"
+        }
+      ],
+      "desc": "Glass Health launched Glass for Patients, a personal AI agent that reviews medical records, labs, wearables, medications, visit notes, and symptoms, then analyzes the data alongside medical knowledge to help users understand and optimize health. Can help interpret labs or imaging, explore symptoms, prepare for doctor visits, or provide AI second opinions. Launched with 120,000+ users. Represents the comprehensive personal health agent model: ingesting the full medical record alongside wearable data for a complete picture. Vendor claim: personal AI agent for health, not a medical device.",
+      "url": "https://www.linkedin.com/posts/glass-health-inc_today-were-launching-glass-for-patients-activity-7480687246938066944-Gpd6"
+    },
+    {
+      "name": "Oscar Health - Oswell",
+      "type": "Insurer-embedded AI · member agent",
+      "badge": "INSURER LANE",
+      "stats": [
+        {
+          "l": "Launched",
+          "v": "Mar 5, 2026"
+        },
+        {
+          "l": "Channel",
+          "v": "Oscar members"
+        },
+        {
+          "l": "Focus",
+          "v": "Care navigation + cost"
+        },
+        {
+          "l": "Model",
+          "v": "AI frontdoor to healthcare"
+        }
+      ],
+      "desc": "Oscar Health introduced Oswell, a personalized AI frontdoor to healthcare for Oscar members. Oswell guides members across the full care experience, answering questions about whether they need a doctor, who to see, what care will cost, and what happens next. Represents the insurer-embedded design pattern: the agent sits inside the health plan and steers members through coverage, cost, and care decisions rather than operating as a standalone consumer product. Vendor claim: AI health agent for members, not a medical device.",
+      "url": "https://www.hioscar.com/blog/introducing-oswell"
+    },
+    {
       "name": "Ren (formerly Qi)",
       "type": "Community-evidence app · condition-specific",
       "badge": "COMMUNITY EVIDENCE",
@@ -2018,6 +2177,51 @@
     }
   ],
   "research": [
+    {
+      "title": "AI Symptom Checker in South Africa's MomConnect Maternal Platform",
+      "type": "Peer-reviewed · prospective observational study",
+      "date": "Jun 16, 2026",
+      "venue": "Nature Health",
+      "finding": "A prospective, observational mixed-methods study evaluated a Diagnostic Decision Support System integrated into MomConnect, South Africa's government-led WhatsApp-based maternal health platform. 968 pregnant women and mothers enrolled, 86.3% faced multiple barriers to care. Found high acceptability and behavior change, demonstrating feasibility of AI symptom checking in low-resource settings via a platform women already use.",
+      "caveat": "Single-country deployment in South Africa; generalisability to other low-resource settings is not established. The DDSS was integrated into an existing platform, so adoption may not transfer to standalone deployments.",
+      "url": "https://www.nature.com/articles/s44360-026-00125-x"
+    },
+    {
+      "title": "From Advice to Action: Real-World Behavior of Patients Using an Integrated Diagnostic Decision Support System",
+      "type": "Peer-reviewed · prospective evaluation",
+      "date": "Mar 5, 2026",
+      "venue": "NEJM AI",
+      "finding": "The ESSENCE study prospectively evaluated an integrated diagnostic decision support system, tracking both stated care intent and real-world patient behavior after using the tool. Provides rare insight into what patients actually do after receiving AI triage advice, addressing the gap between stated intent and real-world action that most triage evaluations do not capture.",
+      "caveat": "Single-site evaluation; the gap between intent and action may vary by health system, insurance status, and access barriers. The AI configuration may have been updated since evaluation.",
+      "url": "https://doi.org/10.1056/AIoa2500833"
+    },
+    {
+      "title": "Toward Trustworthy Chatbots: A Protocol for Red Teaming Health-Related Conversations",
+      "type": "Peer-reviewed · safety evaluation framework",
+      "date": "Mar 31, 2026",
+      "venue": "Scientific Reports (Nature)",
+      "finding": "Proposes a red-teaming protocol for patient-facing AI chatbots structured around three pillars: error stratification, dual-pronged testing (single-turn and multi-turn), and vulnerability-informed mitigation. Distinguishes Document Adherence from Instruction Adherence. Applied to a RAG-based chatbot for health-related social needs, identifying layered mitigation opportunities.",
+      "caveat": "The protocol was validated on a single chatbot implementation; generalisability across different architectures and health domains requires further evaluation. The adversarial attacks may not cover all real-world misuse patterns.",
+      "url": "https://www.nature.com/articles/s41598-026-45719-3"
+    },
+    {
+      "title": "A Longitudinal Health Agent Framework",
+      "type": "arXiv preprint · agent architecture",
+      "date": "Apr 28, 2026",
+      "venue": "arXiv (cs.AI) - Columbia University",
+      "finding": "Presents a framework for longitudinal health AI agents that maintain context across multiple encounters. Addresses the problem that although AI agents are increasingly proposed for longitudinal health tasks, most operate in single-encounter settings and do not accumulate knowledge about the user over time. The framework defines how agents should manage evolving patient context.",
+      "caveat": "Preprint, not peer-reviewed. The framework is conceptual and has not been validated in a clinical deployment or with real patient interactions.",
+      "url": "https://arxiv.org/abs/2604.12019"
+    },
+    {
+      "title": "Prospective Clinical Feasibility Study of Conversational Diagnostic AI in Primary Care",
+      "type": "arXiv preprint · clinical feasibility",
+      "date": "Mar 9, 2026",
+      "venue": "arXiv (cs.HC)",
+      "finding": "A prospective, single-arm feasibility study of an LLM-based conversational AI (Articulate Medical Intelligence) deployed in an ambulatory primary care clinic with rigorous safety oversight. Reports on translating LLM-based diagnostic systems from simulated settings into clinical practice, a key step in the deployment pathway for consumer-facing symptom checkers.",
+      "caveat": "Preprint, not peer-reviewed. Single-arm design without a control comparator. Feasibility study with limited generalisability to other clinical settings.",
+      "url": "https://arxiv.org/abs/2603.08448v1"
+    },
     {
       "title": "Evaluating the accuracy of ChatGPT model versions for giving care-seeking advice",
       "type": "Peer-reviewed · accuracy evaluation",
@@ -2779,6 +2983,50 @@
     }
   ],
   "sources": [
+    {
+      "name": "PR Newswire - Ferry Health launches with $9M seed (Sep 16, 2026)",
+      "url": "https://www.prnewswire.com/news-releases/ferry-health-launches-out-of-stealth-with-9m-in-funding-for-its-ai-powered-healthcare-personal-assistant-302880048.html"
+    },
+    {
+      "name": "Glass Health - Glass for Patients launch (Jul 8, 2026)",
+      "url": "https://www.linkedin.com/posts/glass-health-inc_today-were-launching-glass-for-patients-activity-7480687246938066944-Gpd6"
+    },
+    {
+      "name": "Apple Newsroom - Siri AI launch with Health app access (Sep 14, 2026)",
+      "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/"
+    },
+    {
+      "name": "Ness Health - Apple AI Health Coach iOS 27.2 beta analysis (Sep 21, 2026)",
+      "url": "https://ness-health.com/blog/apple-ai-health-coach"
+    },
+    {
+      "name": "9to5Mac - Apple scales back AI health coach plans (Feb 5, 2026)",
+      "url": "https://9to5mac.com/2026/02/05/apple-reportedly-scales-back-plans-for-ai-powered-health-coach/"
+    },
+    {
+      "name": "Oscar Health - Introducing Oswell AI health agent (Mar 5, 2026)",
+      "url": "https://www.hioscar.com/blog/introducing-oswell"
+    },
+    {
+      "name": "Nature Health - AI symptom checker in MomConnect maternal platform (Jun 16, 2026)",
+      "url": "https://www.nature.com/articles/s44360-026-00125-x"
+    },
+    {
+      "name": "NEJM AI - From Advice to Action: ESSENCE study (Mar 5, 2026)",
+      "url": "https://doi.org/10.1056/AIoa2500833"
+    },
+    {
+      "name": "Scientific Reports - Red-teaming protocol for health chatbots (Mar 31, 2026)",
+      "url": "https://www.nature.com/articles/s41598-026-45719-3"
+    },
+    {
+      "name": "arXiv - Longitudinal health agent framework (Apr 28, 2026)",
+      "url": "https://arxiv.org/abs/2604.12019"
+    },
+    {
+      "name": "arXiv - Prospective clinical feasibility of conversational diagnostic AI (Mar 9, 2026)",
+      "url": "https://arxiv.org/abs/2603.08448v1"
+    },
     {
       "name": "Communications Medicine - ChatGPT model versions care-seeking advice accuracy (Feb 25, 2026)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13031804/"
