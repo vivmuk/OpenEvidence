@@ -1513,5 +1513,39 @@ var competitorsLongData = [
   "investors": "Undisclosed",
   "comparison": "Ad-free AI research workspace searching 100+ clinical and biomedical databases with line-level citations.",
   "url": "https://www.proufe.com/blog/introducing-proufe"
+ },
+ {
+  "company": "2026-12-22",
+  "founded": "Doximity",
+  "hq": "Partnership",
+  "type": "Doximity and Wolters Kluwer expand Ask integration - UpToDate and 90+ leading journals now in every Doximity Ask answer",
+  "focus": "expanding the Oct 20 partnership to include research content.",
+  "keyProduct": "https://www.businesswire.com/news/home/20261218212809/en/Doximity-and-",
+  "launchDate": "",
+  "revenue": "",
+  "valuation": "",
+  "physicians": "",
+  "healthSystems": "",
+  "funding": "",
+  "investors": "",
+  "comparison": "",
+  "url": ""
+ },
+ {
+  "company": "2026-12-18",
+  "founded": "Doximity",
+  "hq": "Partnership",
+  "type": "Doximity and Wolters Kluwer expand AI content partnership to bring trusted medical research into Ask answers.",
+  "focus": "https://www.fiercehealthcare.com/ai-and-machine-learning/doximity-wolters-kluwer-expand-partnership-bring-trusted-medical-research",
+  "keyProduct": "",
+  "launchDate": "",
+  "revenue": "",
+  "valuation": "",
+  "physicians": "",
+  "healthSystems": "",
+  "funding": "",
+  "investors": "",
+  "comparison": "",
+  "url": ""
  }
 ];
