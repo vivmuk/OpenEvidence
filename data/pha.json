@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -176,8 +176,7 @@
       "title": "CARE Unveils Hallee, a Whole-Person Health and Wellness Superintelligence",
       "desc": "CARE unveiled Hallee (pronounced HAL-ee), which it calls a health and wellness superintelligence: an AI that holds sleep, stress, movement, mood, relationships and purpose in one picture, notices patterns before the user does, and turns them into one clear daily action. Founded by Tevin Lucas after a college football injury left him temporarily paralyzed, Hallee reads wearable data alongside daily check-ins and is expert-informed by a multidisciplinary advisory board. It does not diagnose or prescribe, and redirects to clinicians when needed. Opens to everyone Jan 4, 2027. Represents the holistic, whole-person design pattern for personal health agents, extending beyond physical metrics to social connection and purpose dimensions. Vendor claim: health and wellness superintelligence, not a medical device.",
       "src": "Fitt Insider / CARE",
-      "url": "https://insider.fitt.co/press-release/care-reveals-hallee-a-health-and-wellness-superintelligence-at-private-event-in-austin/",
-      "new": true
+      "url": "https://insider.fitt.co/press-release/care-reveals-hallee-a-health-and-wellness-superintelligence-at-private-event-in-austin/"
     },
     {
       "date": "2026-12-03",
@@ -1364,6 +1363,62 @@
       "desc": "arXiv preprint from HKU and HKUST(GZ) presenting MedHarnessBench, a unified benchmark for healthcare agent evaluation. Healthcare agents must transform longitudinal clinical evidence into reliable actions through heterogeneous tools and stateful workflows, conditions under which model-centric systems may lose context, misuse tools, fail to verify consequential transitions, or cross authorization boundaries. Existing medical-agent benchmarks primarily emphasize terminal task outcomes, making it difficult to detect process-level failures. The benchmark addresses the evaluation gap between task completion and process safety in healthcare agents. Preprint, not peer-reviewed.",
       "src": "arXiv",
       "url": "https://arxiv.org/abs/2610.15714"
+    },
+    {
+      "date": "2026-10-26",
+      "cat": "Product",
+      "title": "Microsoft Copilot Health Temporarily Unavailable During Transition to Unified Copilot Experience",
+      "desc": "Microsoft's support page confirms Copilot Health is temporarily unavailable as the company transitions to a unified Copilot experience. Wearable connectivity and electronic health record access may not be available immediately when the feature returns. The interruption affects Microsoft 365 subscribers who had access to the health preview launched in May. Vendor claim: temporary service interruption.",
+      "src": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/microsoft-copilot/copilot-health"
+    },
+    {
+      "date": "2026-10-21",
+      "cat": "Research",
+      "title": "Google Research Publishes Landmark Nature Paper on the Anatomy of a Personal Health Agent",
+      "desc": "Google Research published a comprehensive personal health agent in Nature that reasons over multimodal data from consumer wellness devices and medical records. The system uses three specialist sub-agents and was evaluated across 11 benchmark tasks with over 7,000 annotations and about 1,350 hours of expert effort. Four user journeys guided the design: general health knowledge, personal data interpretation, wellness advice and symptom assessment. Released as an open-source multi-agent framework. Peer-reviewed.",
+      "src": "Nature / Google Research",
+      "url": "https://www.nature.com/articles/s41586-026-11161-8"
+    },
+    {
+      "date": "2026-09-28",
+      "cat": "Trend",
+      "title": "Ness Health Compares Nine AI Health Coaches Across Price, Hardware and Data Access",
+      "desc": "Ness Health published a comprehensive comparison of nine AI health coaches available in late 2026: Google, WHOOP, Apple, Oura, Athlytic, Vora, Lemon, Livity, and Ness. The comparison evaluates price, hardware requirements, and the data each coach can actually read. Highlights that most coaches only read their own maker devices, limiting portability of AI memory and history. Vendor claim: market analysis including the publisher's own product.",
+      "src": "Ness Health",
+      "url": "https://ness-health.com/blog/ai-health-coaches-compared"
+    },
+    {
+      "date": "2026-09-22",
+      "cat": "Research",
+      "title": "npj Digital Medicine: Patient Journey Evaluation Framework for Consumer AI Health Assistants",
+      "desc": "A Perspective published in npj Digital Medicine defines a journey-level evaluation and governance framework for record-linked patient education by consumer AI health assistants. Introduces the personal health workspace (PHW), a user-controlled setting for evaluating an assistant as a stateful system across a patient journey rather than isolated Q&A turns. Addresses the gap between isolated prompt evaluation and longitudinal behavior. Peer-reviewed.",
+      "src": "npj Digital Medicine",
+      "url": "https://www.nature.com/articles/s41746-026-03251-8"
+    },
+    {
+      "date": "2026-05-29",
+      "cat": "Product",
+      "title": "Microsoft Launches Copilot Health Preview for Microsoft 365 Subscribers",
+      "desc": "Microsoft launched Copilot Health in preview for Microsoft 365 Personal, Family, and Premium subscribers in the US. The feature connects medical records, wearables, and apps like Apple Health to provide personalized health insights, doctor finding, and data interpretation. Microsoft says it already responds to over 50 million health questions a day across consumer products. Represents Microsoft's entry into consumer health AI alongside OpenAI and Apple. Vendor claim: health insights, not a medical device.",
+      "src": "The Verge / Microsoft",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/939986/microsoft-launches-preview-of-copilot-health-ai-that-can-analyze-your-medical-records"
+    },
+    {
+      "date": "2026-04-30",
+      "cat": "Product",
+      "title": "Sonar Health Launches Sonar 4.0 with Sonar AI, a Personal Health Agent Grounded in User Data",
+      "desc": "Sonar Health released Sonar 4.0, including Sonar AI, a personal health agent grounded in the user's data. The release also includes a redesigned Home screen built around the user's current day, a new Trends experience, expanded customization, and performance improvements. Represents the dedicated health app model for personal health agents. Vendor claim: personal health agent, not a medical device.",
+      "src": "Sonar Health",
+      "url": "https://info.sonarhealth.co/release-notes/"
+    },
+    {
+      "date": "2026-01-21",
+      "cat": "Product",
+      "title": "Amazon One Medical Launches Agentic Health AI Assistant for 24/7 Health Guidance",
+      "desc": "Amazon One Medical launched an agentic Health AI assistant that provides 24/7 personalized health guidance based on medical records, explains lab results, books appointments, and manages medications with HIPAA-compliant security. Clinical safeguards ensure members connect with providers when needed. Represents Amazon's entry into consumer health AI through its primary care subsidiary. Vendor claim: AI health assistant, not a medical device.",
+      "src": "Amazon",
+      "url": "https://www.aboutamazon.com/news/retail/one-medical-ai-health-assistant"
     }
   ],
   "players": [
@@ -3770,6 +3825,26 @@
     {
       "name": "Applied Policy - States Move to Close Gaps in Health Data Privacy (Sep 6, 2026)",
       "url": "https://www.appliedpolicy.com/states-move-to-close-gaps-in-health-data-privacy/"
+    },
+    {
+      "name": "Sonar Health - Sonar 4.0 with Sonar AI personal health agent (Apr 30, 2026)",
+      "url": "https://info.sonarhealth.co/release-notes/"
+    },
+    {
+      "name": "Ness Health - Nine AI health coaches compared (Sep 28, 2026)",
+      "url": "https://ness-health.com/blog/ai-health-coaches-compared"
+    },
+    {
+      "name": "The Verge - Microsoft launches preview of Copilot Health AI (May 29, 2026)",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/939986/microsoft-launches-preview-of-copilot-health-ai-that-can-analyze-your-medical-records"
+    },
+    {
+      "name": "Microsoft Support - About Copilot Health (temporarily unavailable) (Oct 2026)",
+      "url": "https://support.microsoft.com/en-us/microsoft-copilot/copilot-health"
+    },
+    {
+      "name": "Amazon - One Medical agentic Health AI assistant launch (Jan 21, 2026)",
+      "url": "https://www.aboutamazon.com/news/retail/one-medical-ai-health-assistant"
     }
   ],
   "freeTierDefaults": [

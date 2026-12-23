@@ -197,4 +197,11 @@ var phaSourcesData = [
   {name:"Business Wire / Ren - AI Health App Launch (Dec 16, 2026)", url:"https://www.businesswire.com/news/home/20261216044715/en/Ren-Launches-AI-Health-App-Showing-What-Real-People-With-Your-Condition-Tried"},
   {name:"arXiv - Decision2Care: Auditable Clinical Support with Decision Agents (Nov 18, 2026)", url:"https://arxiv.org/abs/2611.23700"},
   {name:"Applied Policy - States Move to Close Gaps in Health Data Privacy (Sep 6, 2026)", url:"https://www.appliedpolicy.com/states-move-to-close-gaps-in-health-data-privacy/"},
+  {name:"Sonar Health - Sonar 4.0 with Sonar AI personal health agent (Apr 30, 2026)", url:"https://info.sonarhealth.co/release-notes/"},
+  {name:"Ness Health - Nine AI health coaches compared (Sep 28, 2026)", url:"https://ness-health.com/blog/ai-health-coaches-compared"},
+  {name:"The Verge - Microsoft launches preview of Copilot Health AI (May 29, 2026)", url:"https://www.theverge.com/ai-artificial-intelligence/939986/microsoft-launches-preview-of-copilot-health-ai-that-can-analyze-your-medical-records"},
+  {name:"Microsoft Support - About Copilot Health (temporarily unavailable) (Oct 2026)", url:"https://support.microsoft.com/en-us/microsoft-copilot/copilot-health"},
+  {name:"Amazon - One Medical agentic Health AI assistant launch (Jan 21, 2026)", url:"https://www.aboutamazon.com/news/retail/one-medical-ai-health-assistant"},
+
+
 ];
