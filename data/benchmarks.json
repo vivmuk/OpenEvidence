@@ -11177,5 +11177,58 @@
       "stacking ensemble"
     ],
     "id": "pmid:43223293"
+  },
+  {
+    "category": "llm_vs_expert_benchmark",
+    "date": "2026-12-22",
+    "id": "pmid:43228444",
+    "journal": "BMJ Open Qual",
+    "metric": "81.9% agreement (520 pairings); Cohen's kappa 0.42 (moderate); Gwet's AC1 0.74 (substantial); precision 0.58, recall 0.49, F1 0.53, mean Jaccard 0.38, mean Dice 0.53; perfect measurement method agreement (20/20); near-perfect outcome measure agreement (19/20)",
+    "pmid": "43228444",
+    "summary": "GPT-4o vs expert-selected QI tools/planning components across 20 psychiatric QI projects. 520 item-project pairings. GPT-4o matched experts in 81.9%. Countermeasures fully agreed in 10 projects; GPT-4o contributed additional options in 6. GPT-4o favors checklists, flow charts, stakeholder analyses; experts favor DMAIC, fishbone, control plans.",
+    "tags": [
+      "GPT-4o",
+      "quality improvement",
+      "LLM vs expert",
+      "psychiatry",
+      "comparative benchmark"
+    ],
+    "title": "GPT-4o vs expert-selected QI methods in psychology/psychiatry (520 pairings, kappa 0.42)"
+  },
+  {
+    "category": "cdss_rule_validation_benchmark",
+    "date": "2026-12-22",
+    "id": "pmid:43227419",
+    "journal": "IEEE J Biomed Health Inform",
+    "metric": "Zero encoded violations (full planner + rules-only engine) vs 83.4% for top-scoring action; LLM rule violations 3.0%/0.0%/0.3%, all caught by permissibility check; anti-TNF prediction AUC 0.817 (95% CI 0.683-0.927); validator corrected 5,000 faults, rolled back 1,000",
+    "pmid": "43227419",
+    "summary": "NutriPlan-CD: 14 ECCO-ESPGHAN/ESPEN rules as answer-set programming for pediatric Crohn's disease CDS. 6,000 synthetic conflict-enriched cases, 3 LLM arms on 300 cases, 12,000 FHIR bundles (half fault-injected). Logic solver matched independent planner on all 6,000 permitted sets. Permissibility check caught every LLM violation.",
+    "tags": [
+      "clinical decision support",
+      "rule verification",
+      "pediatric Crohn's disease",
+      "FHIR",
+      "answer-set programming",
+      "LLM safety benchmark"
+    ],
+    "title": "NutriPlan-CD: rule-verified CDS vs LLM and top-scoring action (6,000 cases, 14 rules)"
+  },
+  {
+    "category": "cdss_rct_benchmark",
+    "date": "2026-12-22",
+    "id": "pmid:43226695",
+    "journal": "Infect Control Hosp Epidemiol",
+    "metric": "OR 0.77 (95% CI 0.528-1.112) for appropriate CD testing in treatment vs control; CD test IRR 1.12 (95% CI 0.82-1.54); HO-CDI IRR 1.47 (95% CI 0.43-5.01); no statistically significant improvement",
+    "pmid": "43226695",
+    "summary": "Pragmatic RCT (9 hospitals) of enhanced CDS orderset vs preexisting CDS alert for C. difficile testing. Enhanced CDS did not improve CD test appropriateness or utilization. Negative result for CDS enhancement.",
+    "tags": [
+      "clinical decision support",
+      "C. difficile",
+      "randomized trial",
+      "negative result",
+      "testing stewardship",
+      "CDS benchmark"
+    ],
+    "title": "Enhanced CDS vs preexisting alert for C. difficile testing (9-hospital RCT, OR 0.77)"
   }
 ]

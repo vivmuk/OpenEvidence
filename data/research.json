@@ -27941,5 +27941,160 @@
     "source": "PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43219776/",
     "id": "pmid:43219776"
+  },
+  {
+    "authors": "Narvaez RA, Al-Mahdaly AA, Topacio R, Peco RA, Ferrer M",
+    "category": "clinical_ai_safety",
+    "date": "2026-12-23",
+    "doi": "10.1111/jnu.70165",
+    "id": "pmid:43229586",
+    "journal": "J Nurs Scholarsh",
+    "pmid": "43229586",
+    "source": "PubMed",
+    "summary": "Scoping review (20 empirical reports) mapping clinical override as a spectrum of nursing responses to discordant AI output in AI-supported nursing practice. Override encompassed recognition of discordance, verification, context appraisal, risk assessment, proportionate response selection, communication, and organizational learning. Clinical experience, transparency, workflow fit, psychological safety, and accountability shaped whether disagreement led to reassessment, consultation, escalation, or documented non-use. Correct AI advice improved decisions; misleading recommendations, poorly timed alerts, and excessive alert burden reduced accuracy or prompted dismissal. Clinical override is a patient-safety function within AI-supported practice.",
+    "tags": [
+      "clinical AI safety",
+      "clinical override",
+      "nursing",
+      "AI-supported practice",
+      "patient safety",
+      "alert burden",
+      "scoping review"
+    ],
+    "title": "Clinical Override in Artificial Intelligence-Supported Nursing Practice: A Scoping Review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229586/"
+  },
+  {
+    "authors": "Yousufuddin M, Murad ST, Fleti F, Bethel HM, Akambase JA, Williams MD, Hasan B",
+    "category": "llm_vs_expert_evaluation",
+    "date": "2026-12-22",
+    "doi": "10.1136/bmjoq-2025-003814",
+    "id": "pmid:43228444",
+    "journal": "BMJ Open Qual",
+    "pmid": "43228444",
+    "source": "PubMed",
+    "summary": "Comparative analysis of GPT-4o vs expert-selected quality improvement (QI) methods across 520 item-project pairings in psychology/psychiatry. GPT-4o matched experts in 81.9% of pairings; Cohen's kappa 0.42 (moderate), Gwet's AC1 0.74 (substantial). Perfect agreement on measurement methods (20/20), near-perfect on outcome measures (19/20). GPT-4o favored checklists, flow charts, stakeholder analyses; experts used DMAIC, fishbone diagrams, control plans. Countermeasures showed full agreement in 10 projects; GPT-4o suggested additional options in 6. GPT-4o shows promise as adjunct in early QI planning with expert oversight.",
+    "tags": [
+      "GPT-4o",
+      "quality improvement",
+      "LLM evaluation",
+      "psychiatry",
+      "clinical decision support",
+      "comparative analysis",
+      "expert comparison"
+    ],
+    "title": "Artificial intelligence in quality improvement: a comparative analysis of large language model and expert-selected methods in psychology and psychiatry",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228444/"
+  },
+  {
+    "authors": "Zhao J, Yi J",
+    "category": "cdss_evaluation",
+    "date": "2026-12-22",
+    "doi": "10.1109/JBHI.2026.3767015",
+    "id": "pmid:43227419",
+    "journal": "IEEE J Biomed Health Inform",
+    "pmid": "43227419",
+    "source": "PubMed",
+    "summary": "NutriPlan-CD: clinical decision support for pediatric Crohn's disease separating permissibility (14 ECCO-ESPGHAN/ESPEN rules encoded as answer-set programming) from prediction. Logic solver derives permitted action set; scores rank only within it. Validated FHIR R4 transaction commits whole plan or nothing. Evaluated 6,000 synthetic conflict-enriched cases, 3 LLM arms on 300 cases, 12,000 FHIR bundles (half fault-injected), anti-TNF response prediction (37 GSE16879 biopsies, AUC 0.817). Full planner and rules-only engine produced zero encoded violations vs 83.4% for top-scoring action. Permissibility check caught every LLM rule violation (3.0%, 0.0%, 0.3%). Validator corrected 5,000 faults, rolled back 1,000.",
+    "tags": [
+      "clinical decision support",
+      "pediatric Crohn's disease",
+      "rule-verified",
+      "FHIR",
+      "answer-set programming",
+      "permissibility checking",
+      "LLM safety"
+    ],
+    "title": "NutriPlan-CD: Rule-Verified Permissibility and Validated FHIR Execution for Clinical Decision Support in Pediatric Crohn's Disease",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227419/"
+  },
+  {
+    "authors": "Yu H, Huang Z, Song B",
+    "category": "clinical_ai_methodology",
+    "date": "2026-12-22",
+    "doi": "10.2196/112250",
+    "id": "pmid:43226748",
+    "journal": "J Med Internet Res",
+    "pmid": "43226748",
+    "source": "PubMed",
+    "summary": "Viewpoint arguing medical AI agents (systems chaining perception with generative reasoning) are evaluated as single-task models, creating evidence mismatch. Component validity does not establish chain validity. Audit of 6 purposively sampled systems revealed gaps in blinding verification, stochasticity reporting, and grounding audits. Proposes 4 inherited requirements (design-matched inference, conditional blinding, stochasticity/stability reporting, comparator discipline) and 3 chain-level requirements (interface fidelity, perturbation-propagation testing, orchestration failure testing). Maps requirements onto TRIPOD-LLM, CHART, DECIDE-AI. Proposes 2-phase pilot: shadow-mode testing then visible-use phase with independently adjudicated decision quality.",
+    "tags": [
+      "medical AI agents",
+      "evaluation methodology",
+      "clinical AI safety",
+      "TRIPOD-LLM",
+      "CHART",
+      "DECIDE-AI",
+      "prospective validation",
+      "chain validity"
+    ],
+    "title": "Medical AI Agents: Evidence Gaps, Methodological Standards, and a Roadmap to Prospective Validation",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226748/"
+  },
+  {
+    "authors": "Roberts K, Bedrick S, Miller K, Hersh WR, Liu H",
+    "category": "rag_clinical_ai",
+    "date": "2026-12-22",
+    "doi": "10.2196/106207",
+    "id": "pmid:43226735",
+    "journal": "JMIR AI",
+    "pmid": "43226735",
+    "source": "PubMed",
+    "summary": "Viewpiece arguing recall errors in retrieval of patient-level data, not precision errors (hallucinations), will be the limiting factor for LLM-based clinical AI tools. Outlines types of recall errors and mitigation strategies, research directions for LLMs and retrieval, and retrieval evaluation overview. Primary conclusions: (1) greater awareness needed of recall errors affecting clinical safety; (2) increased research focus on retrieval in clinical AI, including methodological improvements and rigorous evaluation of retrieval errors on downstream LLM outputs.",
+    "tags": [
+      "retrieval",
+      "recall errors",
+      "RAG",
+      "clinical AI",
+      "LLM",
+      "hallucinations",
+      "patient-level data",
+      "clinical safety"
+    ],
+    "title": "Retrieval, Not Hallucinations, Will Be the Limiting Factor for Large Language Model-Based Clinical AI Tools",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226735/"
+  },
+  {
+    "authors": "Galdys AL, Liu J, Dahlquist T, Webber B, Heller JA, Botsford C, Linden E, Beebe TJ, Melton GB, Pestka DL, Koopmeiners JS",
+    "category": "cdss_evaluation",
+    "date": "2026-12-22",
+    "doi": "10.1017/ice.2026.10626",
+    "id": "pmid:43226695",
+    "journal": "Infect Control Hosp Epidemiol",
+    "pmid": "43226695",
+    "source": "PubMed",
+    "summary": "Pragmatic randomized trial (9 hospitals) evaluating enhanced CDS orderset vs preexisting CDS alert for C. difficile testing stewardship. Primary endpoint: appropriate CD testing (\u22653 loose stools/24h, \u22651 colitis symptom, off laxatives \u226548h). Treatment hospitals had 0.77x odds of appropriate testing vs control (CI 0.528-1.112, not significant). CD testing rate and HO-CDI rate higher in treatment but not significant. Enhanced CDS did not improve CD test utilization compared to preexisting alert.",
+    "tags": [
+      "clinical decision support",
+      "C. difficile",
+      "testing stewardship",
+      "randomized trial",
+      "CDS evaluation",
+      "negative result"
+    ],
+    "title": "Enhancements to clinical decision support for optimized Clostridioides difficile testing: a pragmatic randomized trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226695/"
+  },
+  {
+    "authors": "Castro H, Soin A, Sanapati MR, Pampati V, Knezevic NN, Janapala RN, Manchikanti L",
+    "category": "clinical_ai_implementation",
+    "date": "2026-12-23",
+    "doi": "",
+    "id": "pmid:43226391",
+    "journal": "Pain Physician",
+    "pmid": "43226391",
+    "source": "PubMed",
+    "summary": "Narrative review and implementation checklist for AI readiness in interventional pain practices, covering ambient AI scribes, chart summarization, prior authorization, coding, and clinical decision support. Largest randomized trial showed only one of two ambient scribe products significantly reduced documentation time. Error audits report omissions, hallucinations, medication/allergy errors in meaningful fraction of AI-drafted notes. No study established improved procedural outcomes. Procedural hazards: noise, masks, sedation, multiple clinicians. Implementation: defined use case, accountable physician, privacy/security review, vendor due diligence, local validation, staff competency, monitored deployment. High-consequence procedure fields from verified structured sources. Mandatory implementation gates over unvalidated numerical readiness score.",
+    "tags": [
+      "ambient AI scribes",
+      "clinical AI implementation",
+      "interventional pain",
+      "documentation burden",
+      "AI safety",
+      "implementation checklist",
+      "procedural safety"
+    ],
+    "title": "Artificial Intelligence Readiness in Interventional Pain Practices, Including Ambient AI Scribes in the Procedure Suite and Operating Room: A Narrative Review and Implementation Checklist",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226391/"
   }
 ]
