@@ -109,5 +109,6 @@ var abridgeSourcesData = [
   {name:"Abridge - Jefferson Health partnership via SeedOps (Dec 9, 2026)",url:"https://www.seedops.co/activities/abridgehq/partnered-with-jefferson-health-to-support-clinician-wellbeing-and-documentation-load-for-5-234-provisioned-clinicians-and-more-than-283-000-ambulatory-encounte-9410588"},
   {name:"Abridge - MemorialCare Visit Dx case study (Dec 2, 2026)",url:"https://www.abridge.com/blog/visit-dx-at-memorialcare"},
   {name:"Agora Intelligence - Mayo Clinic AI nurse scribe analysis (Dec 19, 2026)",url:"https://agora-intelligence.com/en/blog/mayo-clinic-abridge-nurse-ai-scribe-seven-units/"},
-  {name:"Becker's - KLAS says ambient speech AI is 'nothing like' any healthcare tech since the EHR (Mar 10, 2026)",url:"https://www.beckershospitalreview.com/rankings-and-ratings/klas-says-ambient-speech-ai-is-nothing-like-any-healthcare-tech-since-the-ehr-heres-why/"}
+  {name:"Becker's - KLAS says ambient speech AI is 'nothing like' any healthcare tech since the EHR (Mar 10, 2026)",url:"https://www.beckershospitalreview.com/rankings-and-ratings/klas-says-ambient-speech-ai-is-nothing-like-any-healthcare-tech-since-the-ehr-heres-why/"},
+  {name:"Abridge - CHOP / Dr. Gregory Lawton case study (Dec 18, 2026)",url:"https://www.abridge.com/blog/reshaping-clinical-practice-gregory-lawton"}
 ];

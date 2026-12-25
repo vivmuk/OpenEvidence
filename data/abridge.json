@@ -407,6 +407,13 @@
       "new": false
     },
     {
+      "name": "Children's Hospital of Philadelphia (CHOP)",
+      "type": "Health system · 31 primary care sites, Local Pathways partner",
+      "date": "Dec 18, 2026",
+      "url": "https://www.abridge.com/blog/reshaping-clinical-practice-gregory-lawton",
+      "new": false
+    },
+    {
       "name": "Epic Systems",
       "type": "EHR · Partners and Pals, Workshop co-development",
       "date": "2019-2026",
@@ -702,6 +709,15 @@
   ],
   "timeline": [
     {
+      "date": "2026-12-18",
+      "cat": "Partnership",
+      "title": "CHOP Pediatrician Dr. Gregory Lawton on Using Abridge Assistant Across 31 Primary Care Sites",
+      "desc": "Abridge published a case study with Dr. Gregory Lawton, a pediatrician and EHR medical director at Children's Hospital of Philadelphia, where primary care runs across 31 sites. Lawton describes using the Abridge Assistant to summarize charts for patients he has never met, integrating CHOP's own Local Pathways into clinical recommendations, and building a custom prompt to review labs ordered by other clinicians by retrieving the original ordering encounter's rationale. The case study is the first dedicated feature on a named CHOP physician and confirms CHOP's active use of Local Pathways in production across its primary care network.",
+      "src": "Abridge",
+      "url": "https://www.abridge.com/blog/reshaping-clinical-practice-gregory-lawton",
+      "new": true
+    },
+    {
       "date": "2026-12-19",
       "cat": "Research",
       "title": "Mayo Clinic Reports AI Nurse Scribe Built With Abridge Across Seven Units",
@@ -716,8 +732,7 @@
       "title": "Jefferson Health Partners With Abridge for 5,234 Clinicians",
       "desc": "Jefferson Health deployed Abridge to support clinician wellbeing and reduce documentation load across 5,234 provisioned clinicians and more than 283,000 ambulatory encounters. Becker's reported ambient AI is buying back clinician time in the deployment, including in surgical settings.",
       "src": "SeedOps / Becker's Hospital Review",
-      "url": "https://www.seedops.co/activities/abridgehq/partnered-with-jefferson-health-to-support-clinician-wellbeing-and-documentation-load-for-5-234-provisioned-clinicians-and-more-than-283-000-ambulatory-encounte-9410588",
-      "new": true
+      "url": "https://www.seedops.co/activities/abridgehq/partnered-with-jefferson-health-to-support-clinician-wellbeing-and-documentation-load-for-5-234-provisioned-clinicians-and-more-than-283-000-ambulatory-encounte-9410588"
     },
     {
       "date": "2026-12-02",
@@ -725,8 +740,7 @@
       "title": "MemorialCare Reports Visit Dx Integration Reducing Clicks and Cognitive Load",
       "desc": "MemorialCare, a nonprofit integrated health system with four hospitals and 200+ sites in Los Angeles and Orange County, shared results from integrating Abridge's Visit Dx capability. CMIO Dr. Vinh Nguyen reported decreased clicks, stress, and cognitive load for clinicians and coders, with more concordant notes.",
       "src": "Abridge",
-      "url": "https://www.abridge.com/blog/visit-dx-at-memorialcare",
-      "new": true
+      "url": "https://www.abridge.com/blog/visit-dx-at-memorialcare"
     },
     {
       "date": "2026-11-16",
@@ -734,8 +748,7 @@
       "title": "Wiley and Abridge Partner to Bring Clinical Guideline Evidence Into Abridge Assistant",
       "desc": "Abridge and Wiley announced a partnership to bring the evidence that informs clinical guidelines worldwide into the Abridge Assistant. Wiley joins existing evidence sources including UpToDate, NEJM, JAMA Network, Cochrane, DynaMed, ADA, AAFP, Neurology, and JCO.",
       "src": "Abridge",
-      "url": "https://www.abridge.com/press-release/abridge-wiley-cochrane-partnership",
-      "new": true
+      "url": "https://www.abridge.com/press-release/abridge-wiley-cochrane-partnership"
     },
     {
       "date": "2026-11-13",
@@ -743,8 +756,7 @@
       "title": "Abridge and NACHC Make Abridge Assistant Available to 108,000 Community Health Center Clinicians",
       "desc": "Abridge and the National Association of Community Health Centers announced that 108,000 clinicians at NACHC member centers are eligible for the Abridge Assistant at no cost. The offer removes a price barrier to evidence-based clinical decision support for community and rural health centers.",
       "src": "Abridge / Business Wire",
-      "url": "https://www.abridge.com/press-release/abridge-national-association-community-health-centers",
-      "new": true
+      "url": "https://www.abridge.com/press-release/abridge-national-association-community-health-centers"
     },
     {
       "date": "2026-12-16",
@@ -797,8 +809,7 @@
       "title": "Doximity: The Best Ambient AI Scribes in 2026",
       "desc": "Doximity Medical Director Dr. Alex Blau published an independent comparison of ambient AI scribes evaluating Abridge, Microsoft Dragon Copilot, Epic, Suki, Nabla, Ambience Healthcare, DeepScribe, and Freed. The piece cites the JAMA Network Open study showing burnout dropped from 51.9% to 38.8% after 30 days of ambient scribe use across six health systems. Blau frames the category as moving from pilot projects to everyday clinical infrastructure, with enterprise-grade integration and evidence-based decision support as emerging differentiators.",
       "src": "Doximity",
-      "url": "https://blog.doximity.com/articles/the-best-ambient-ai-scribes-in-2026",
-      "new": true
+      "url": "https://blog.doximity.com/articles/the-best-ambient-ai-scribes-in-2026"
     },
     {
       "date": "2026-12-10",
@@ -806,8 +817,7 @@
       "title": "Geisinger Sued Over Abridge AI Recordings of Patient Conversations",
       "desc": "Wisevoter reports a wiretapping class action filed Dec. 2, 2026 in Dauphin County Court of Common Pleas against Geisinger Health and Geisinger Clinic by plaintiff R.S., alleging the system used Abridge to record patient conversations without adequate notice. The suit alleges violation of Pennsylvania's Wiretapping and Electronic Surveillance and Control Act, claiming some patients were told nothing about the AI program while others received only a passing reference. Geisinger's CMIO Dr. Ben Hohmuth reported doctors saved 45 minutes every eight hours on notes. The case extends AI scribe recording lawsuits to a sixth filing across four states and adds Geisinger as another major Abridge enterprise customer facing legal exposure.",
       "src": "Wisevoter",
-      "url": "https://wisevoter.com/world/us/pa/harrisburg/2026/12/10/geisinger-sued-abridge-ai-patient-recordings",
-      "new": true
+      "url": "https://wisevoter.com/world/us/pa/harrisburg/2026/12/10/geisinger-sued-abridge-ai-patient-recordings"
     },
     {
       "date": "2026-12-10",
@@ -815,8 +825,7 @@
       "title": "Endpoints News: AI Scribes Lost Their Edge - Now They're Trying on New Identities",
       "desc": "Endpoints News reports that ambient AI scribe companies are evolving in increasingly similar ways and searching for new identities beyond notetaking as the core scribing capability commoditizes. The article frames the category as at an inflection point where differentiation has shifted from transcription quality to workflow orchestration, clinical decision support, and revenue cycle integration. The piece signals that the ambient AI market is entering a post-scribing phase where vendors must redefine their value proposition or risk being subsumed by EHR-native alternatives.",
       "src": "Endpoints News",
-      "url": "https://endpoints.news/ai-scribes-lost-their-edge-now-theyre-trying-on-new-identities/",
-      "new": true
+      "url": "https://endpoints.news/ai-scribes-lost-their-edge-now-theyre-trying-on-new-identities/"
     },
     {
       "date": "2026-12-10",
@@ -824,8 +833,7 @@
       "title": "Abridge Case Study: Kristina Troutman of Deaconess Health on Rural Practice and the Abridge Assistant",
       "desc": "Abridge published a case study with Kristina Troutman, a nurse practitioner at a rural Deaconess Health clinic in southern Indiana where the nearest hospital is 35 minutes away. Troutman reports using the Abridge Assistant in about 95% of visits, relying on it for contextual clinical reasoning, decision support, and second opinions when no collaborating physician is physically available. The case study highlights how Abridge Assistant extends specialist-level clinical intelligence to rural and understaffed practices.",
       "src": "Abridge",
-      "url": "https://www.abridge.com/blog/reshaping-clinical-practice-kristina-troutman",
-      "new": true
+      "url": "https://www.abridge.com/blog/reshaping-clinical-practice-kristina-troutman"
     },
     {
       "date": "2026-12-08",
@@ -833,8 +841,7 @@
       "title": "Abridge Brings Dictation and the Abridge Assistant Together on the Desktop",
       "desc": "Abridge announced a new desktop experience combining traditional dictation with the Abridge Assistant. Clinicians dictate directly into EHR fields using handheld mics (PowerMic, SpeechMike), voice commands, and reusable templates, then ask clinical questions with cited evidence in the same workflow. Supports Citrix virtual desktops. WVU Medicine CMIO Dr. David Rich and Duke Health CHIO Dr. Eric Poon endorsed consolidating standalone tools onto one platform. Abridge updated its scale to 140 million encounters across 300+ health systems in the coming year, up from 120 million reported four days earlier.",
       "src": "BusinessWire",
-      "url": "https://www.businesswire.com/news/home/20261208674325/en/Abridge-Brings-Dictation-and-the-Abridge-Assistant-Together-on-the-Desktop",
-      "new": true
+      "url": "https://www.businesswire.com/news/home/20261208674325/en/Abridge-Brings-Dictation-and-the-Abridge-Assistant-Together-on-the-Desktop"
     },
     {
       "date": "2026-12-04",
@@ -858,8 +865,7 @@
       "title": "MedCity News: Ambience Healthcare Bets on Care Orchestration Over Scribing",
       "desc": "MedCity News publishes an in-depth interview with Ambience Healthcare CEO Nikhil Buduma, who argues the company's deep Epic integration and underlying platform layer differentiate it from Abridge, Suki, Nabla, and Nuance. Buduma frames Ambience as building care orchestration rather than a recording device, positioning the company for health system success beyond ambient note generation. The piece signals competitor positioning shifting from note quality to workflow orchestration as the scribe market commoditizes.",
       "src": "MedCity News",
-      "url": "https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/",
-      "new": true
+      "url": "https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/"
     },
     {
       "date": "2026-12-03",
@@ -867,8 +873,7 @@
       "title": "Clinical AI Weekly: Scribe Recording Lawsuits Reach Children's and Psychiatric Care",
       "desc": "Clinical AI Weekly surveys two new proposed class actions filed in five weeks against health systems using Abridge, one in Pennsylvania involving mental health and addiction treatment visits and one in Ohio concerning a children's hospital. Both allege conversations were recorded without meaningful consent and used to train AI models. The analysis frames patient consent as the defining legal question for the ambient AI category, noting courts will test whether health systems obtained informed consent for recording, transmission, and model training before deploying scribes.",
       "src": "Clinical AI Weekly",
-      "url": "https://www.clinicalaiweekly.com/blog/scribe-recording-suits-consent",
-      "new": true
+      "url": "https://www.clinicalaiweekly.com/blog/scribe-recording-suits-consent"
     },
     {
       "date": "2026-12-03",
@@ -876,8 +881,7 @@
       "title": "Weber Gallagher: AI Scribes, Documentation Errors, and Medical Malpractice Risks",
       "desc": "Law firm Weber Gallagher published a legal analysis examining malpractice risks from AI scribe documentation errors, citing the Allegheny Health Network class action over Abridge recordings. The piece argues that inaccurate AI-generated documentation could create physician liability distinct from privacy claims, and that health systems must verify note accuracy before signature. The analysis extends legal risk beyond wiretapping and consent into clinical negligence.",
       "src": "Weber Gallagher",
-      "url": "https://www.wglaw.com/news/ai-in-the-exam-room-ai-scribes-documentation-errors-and-medical-malpractice-risks/",
-      "new": true
+      "url": "https://www.wglaw.com/news/ai-in-the-exam-room-ai-scribes-documentation-errors-and-medical-malpractice-risks/"
     },
     {
       "date": "2026-12-02",
@@ -2046,7 +2050,11 @@
     {
       "name": "Becker's - KLAS says ambient speech AI is 'nothing like' any healthcare tech since the EHR (Mar 10, 2026)",
       "url": "https://www.beckershospitalreview.com/rankings-and-ratings/klas-says-ambient-speech-ai-is-nothing-like-any-healthcare-tech-since-the-ehr-heres-why/"
+    },
+    {
+      "name": "Abridge - CHOP / Dr. Gregory Lawton case study (Dec 18, 2026)",
+      "url": "https://www.abridge.com/blog/reshaping-clinical-practice-gregory-lawton"
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-25"
 }
