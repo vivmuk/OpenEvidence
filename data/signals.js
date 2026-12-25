@@ -336,18 +336,6 @@ var signalsData = [
   "comparative": false
  },
  {
-  "date": "2026-12-10",
-  "cat": "Partnership",
-  "title": "OpenEvidence and Gastro Health Partner to Improve Digestive and Liver Care Nationwide",
-  "desc": "OpenEvidence and Gastro Health, one of the nation's largest gastroenterology practices, announced a partnership bringing OpenEvidence enterprise deployment and EHR integration to all Gastro Health providers across 150 locations nationwide (~650 clinicians).",
-  "src": "OpenEvidence",
-  "url": "https://www.openevidence.com/announcements/openevidence-and-gastro-health-partner-to-improve-digestive-and-liver-care-nationwide",
-  "score": 81,
-  "confidence": "confirmed",
-  "competitors": [],
-  "comparative": false
- },
- {
   "date": "2026-09-24",
   "cat": "Funding",
   "title": "OpenEvidence Raises $250M at $15B Valuation, Pivots Into Drug Development",
@@ -392,6 +380,18 @@ var signalsData = [
   "url": "https://www.cnbc.com/2025/02/19/ai-startup-openevidence-secures-sequoia-funding-1-billion-valuation.html",
   "score": 79,
   "confidence": "reported",
+  "competitors": [],
+  "comparative": false
+ },
+ {
+  "date": "2026-12-10",
+  "cat": "Partnership",
+  "title": "OpenEvidence and Gastro Health Partner to Improve Digestive and Liver Care Nationwide",
+  "desc": "OpenEvidence and Gastro Health, one of the nation's largest gastroenterology practices, announced a partnership bringing OpenEvidence enterprise deployment and EHR integration to all Gastro Health providers across 150 locations nationwide (~650 clinicians).",
+  "src": "OpenEvidence",
+  "url": "https://www.openevidence.com/announcements/openevidence-and-gastro-health-partner-to-improve-digestive-and-liver-care-nationwide",
+  "score": 77,
+  "confidence": "confirmed",
   "competitors": [],
   "comparative": false
  },

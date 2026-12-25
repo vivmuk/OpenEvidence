@@ -11230,5 +11230,123 @@
       "CDS benchmark"
     ],
     "title": "Enhanced CDS vs preexisting alert for C. difficile testing (9-hospital RCT, OR 0.77)"
+  },
+  {
+    "category": "cdss_rct_benchmark",
+    "date": "2026-12-24",
+    "id": "pmid:43241124",
+    "journal": "RMD Open",
+    "metric": "Top-1 diagnostic accuracy: intervention 22.2%->33.3% vs control 23.3%->35.0%, adjusted OR 0.99 (95% CI 0.45-2.19, p=0.979, NS). Case processing time 94s vs 206s (adjusted mean diff -112s, p<0.001). No significant diagnostic accuracy improvement; overconfidence and AI over-reliance persisted.",
+    "pmid": "43241124",
+    "summary": "Multicenter open-label RCT of certified LLM-based CDS (Prof. Valmed) for rheumatology diagnosis vs conventional resources. 82 physicians, 7 hospitals. LLM support shortened processing time and improved perceived quality but did not improve diagnostic accuracy. Negative result for diagnostic accuracy; identified AI over-reliance.",
+    "tags": [
+      "LLM",
+      "clinical decision support",
+      "rheumatology",
+      "RCT",
+      "diagnostic accuracy",
+      "negative result",
+      "AI over-reliance",
+      "certified LLM"
+    ],
+    "title": "Certified LLM diagnostic DSS in rheumatology RCT (82 physicians, 7 hospitals, OR 0.99 NS)"
+  },
+  {
+    "category": "llm_benchmark_review",
+    "date": "2026-12-24",
+    "id": "pmid:43239985",
+    "journal": "J Med Internet Res",
+    "metric": "173 mental health benchmarks identified (Jan 2012-Feb 2026, 70% from 2024+). Risk/safety 40%, therapeutic skills 30%, diagnosis 30%. Social media 39% data source, LLM-simulated 32%, clinical interviews 12%, clinical records 6%. Ethics review 30%, human baselines 16%, demographics 14%, hidden test sets 2%. LLM-as-judge 27.2%.",
+    "pmid": "43239985",
+    "summary": "Systematic scoping review of 173 publicly available mental health benchmarks for LLMs. Landscape shaped more by data availability and ease of scoring than clinical relevance. Limited reporting on development and scoring methods. Calls for shared reporting standards, clinically grounded data, and stronger methodological safeguards.",
+    "tags": [
+      "LLM benchmark",
+      "mental health",
+      "systematic review",
+      "scoping review",
+      "evaluation standards",
+      "LLM-as-judge",
+      "clinical relevance gap"
+    ],
+    "title": "Mental health benchmarks for LLMs: systematic scoping review (173 benchmarks, 70% from 2024+)"
+  },
+  {
+    "category": "llm_comparative_evaluation",
+    "date": "2026-12-15",
+    "id": "pmid:43238877",
+    "journal": "J Pers Med",
+    "metric": "Mean 3-clinician weighted scores: No Scaffold 82.3, Basic Prompt 83.2, Advanced System Prompt 85.2, +MCP 86.3, +RAG 86.1. Overall comparison NS (Friedman p=0.147). No contrast significant after Holm correction. MCP highest citation accuracy (adjusted p=0.041).",
+    "pmid": "43238877",
+    "summary": "Comparative evaluation of AI agent CASSIE for chronic pelvic pain across 5 LLM configurations (Claude Opus 4.8). 20 vignettes, 14-item rubric, LLM judge. Scaffolding and RAG/MCP did not significantly improve composite scores in low-evidence domain. MCP improved citation accuracy. Tests whether specialist scaffolding helps in thin-evidence clinical domains.",
+    "tags": [
+      "LLM evaluation",
+      "CASSIE",
+      "chronic pelvic pain",
+      "low-evidence domain",
+      "Claude Opus",
+      "RAG",
+      "MCP",
+      "scaffolding",
+      "negative result"
+    ],
+    "title": "CASSIE AI agent comparative evaluation in chronic pelvic pain (5 configs, Friedman p=0.147 NS)"
+  },
+  {
+    "category": "hybrid_llm_cdss_validation",
+    "date": "2026-12-12",
+    "id": "pmid:43238059",
+    "journal": "Curr Oncol",
+    "metric": "Physician-verified extraction: weighted kappa 0.973 (95% CI 0.965-0.981), 92.4% complete agreement. Fully automated best model: kappa 0.944 (95% CI 0.931-0.956). Radical prostatectomy kappa 0.78 (substantial).",
+    "pmid": "43238059",
+    "summary": "Internal validation of hybrid LLM-rule-based CDS for non-metastatic prostate cancer. 934 patients. On-premises LLMs extract structured data; rule engine generates treatment recommendations. Near-perfect agreement under physician-verified extraction, very high under fully automated. Radical prostatectomy lower due to comorbidities.",
+    "tags": [
+      "LLM",
+      "clinical decision support",
+      "prostate cancer",
+      "hybrid system",
+      "rule-based",
+      "internal validation",
+      "kappa",
+      "on-premises"
+    ],
+    "title": "Hybrid LLM-rule-based CDS for prostate cancer validation (934 patients, kappa 0.973)"
+  },
+  {
+    "category": "rag_agent_benchmark",
+    "date": "2026-12-20",
+    "id": "pmid:43241409",
+    "journal": "Nan Fang Yi Ke Da Xue Xue Bao",
+    "metric": "Comprehensive score: Our Agent 97.8 vs ChatGPT-5.2 94.8. Knowledge database and RAG mechanism main contributors. Hybrid RAG and ReAct framework further improved performance.",
+    "pmid": "43241409",
+    "summary": "RAG-enhanced LLM agent (Our Agent) for CVD follow-up plan generation. LangChain framework, semantic-keyword hybrid RAG, ReAct reasoning. 100 MIMIC-IV cases. Outperformed ChatGPT-5.2. Ablation shows knowledge base and RAG are main performance drivers.",
+    "tags": [
+      "RAG",
+      "LLM agent",
+      "cardiovascular",
+      "ReAct",
+      "comparative evaluation",
+      "ablation study",
+      "LangChain"
+    ],
+    "title": "RAG-enhanced LLM agent for CVD follow-up plans (Our Agent 97.8 vs ChatGPT-5.2 94.8)"
+  },
+  {
+    "category": "explainable_ai_rct",
+    "date": "2026-12-18",
+    "id": "pmid:43239264",
+    "journal": "Nurs Rep",
+    "metric": "Appropriate reliance: explainable 82.9% vs opaque 71.3% (adjusted diff 9.3 pp, 95% CI 4.7-14.0, p<0.001). Automation bias 25.5% vs 37.8% (p=0.005). Under-reliance 11.2% vs 22.1% (p<0.001).",
+    "pmid": "43239264",
+    "summary": "Randomized vignette study of 146 nurses testing explainable vs opaque AI deterioration alerts. Brief explanations with feature attribution and confidence statement improved appropriate reliance, reduced automation bias and under-reliance. Alert fatigue associated with poorer reliance.",
+    "tags": [
+      "explainable AI",
+      "AI alerts",
+      "nurses",
+      "RCT",
+      "automation bias",
+      "appropriate reliance",
+      "alert fatigue"
+    ],
+    "title": "Explainable AI alerts and nurses' reliance RCT (146 nurses, 82.9% vs 71.3% appropriate reliance)"
   }
 ]
