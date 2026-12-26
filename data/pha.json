@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -22,6 +22,81 @@
     "safety": "independent coverage reported safety gaps in a meaningful share of generated summaries"
   },
   "timeline": [
+    {
+      "date": "2026-12-26",
+      "cat": "Product",
+      "title": "Ragav AI Launches Doctor-Backed Guided Health Assessment App in India",
+      "desc": "Ragav AI, a doctor-backed healthcare AI application, launched officially in New Delhi. Users describe their symptoms and answer a guided assessment to get a better sense of what may be wrong, taking a structured approach to making health information more accessible and understandable. Represents the guided-assessment design pattern for consumer health AI in the Indian market, distinct from the conversational agent model used by ChatGPT Health and Apple Health. Vendor claim: health information app, not a medical device.",
+      "src": "The Tribune (ANI)",
+      "url": "https://www.tribuneindia.com/news/business/ragav-ai-launches-to-makes-health-information-accessible-through-guided-ai-assessments/",
+      "new": true
+    },
+    {
+      "date": "2026-12-22",
+      "cat": "Trend",
+      "title": "9to5Mac Rounds Up Apple Health's 2026 Evolution and What's Coming Next",
+      "desc": "9to5Mac published a comprehensive roundup of Apple Health's 2026 evolution following the iOS 27.3 redesigned Health app launch. Covers the three-tab structure (Insights, Longevity, Browse), Health Age metric, Siri Health queries, Apple Fitness+ Gym Strength, and outlines what features are still coming. Notes that many Apple Health and Fitness features require an Apple Watch or AirPods Pro 3, and the revamped Health app requires an Apple Intelligence-compatible iPhone. Vendor claim: product roundup.",
+      "src": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/22/apple-health-keeps-evolving-heres-whats-new-and-coming-next/",
+      "new": true
+    },
+    {
+      "date": "2026-12-16",
+      "cat": "Trend",
+      "title": "Nelson Advisors Analyzes Whether Apple Is Preparing New Healthcare Products and Services for 2027",
+      "desc": "Nelson Advisors published an analysis separating three kinds of claims about Apple's 2027 healthcare plans: things Apple has announced or shipped, Bloomberg reporter Mark Gurman's reporting (strong record but dates have slipped), and analyst speculation. Asks which new AI features will arrive in Apple Health in 2027, how conversational they will be, and whether Apple will charge for them. Provides a framework for evaluating the maturity of Apple's health AI pipeline heading into 2027. Vendor claim: analyst analysis.",
+      "src": "Nelson Advisors / Healthcare Digital",
+      "url": "https://www.healthcare.digital/single-post/nelson-advisors-is-apple-preparing-a-series-of-new-products-and-services-for-healthcare-in-2027",
+      "new": true
+    },
+    {
+      "date": "2026-11-27",
+      "cat": "Research",
+      "title": "ICUGuardian: Proactive Longitudinal Clinical Agent for ICU Monitoring",
+      "desc": "arXiv preprint introducing ICUGuardian, a longitudinal clinical agentic assistant for ICU monitoring powered by LLMs. A multi-agent system with chronological clinical memory that coordinates ICU-specific tools to address the gap between conventional alarm systems and the contextual integration needed for patient-specific adaptability. Addresses the alarm fatigue problem in ICU monitoring by providing comprehensive contextual explanations. Preprint, not peer-reviewed.",
+      "src": "arXiv",
+      "url": "https://arxiv.org/abs/2611.37906"
+    },
+    {
+      "date": "2026-05-21",
+      "cat": "Research",
+      "title": "Towards a General Intelligence and Interface for Wearable Health Data",
+      "desc": "arXiv preprint addressing the challenge of converting low-level wearable sensor data into representations capable of characterizing higher-level health states. Tackles high phenotypic diversity and variation in individual baselines that limit one-size-fits-all approaches. 13 citations. Represents the foundational research layer for personal health agents that need to reason over heterogeneous wearable signals. Preprint, not peer-reviewed.",
+      "src": "arXiv",
+      "url": "https://arxiv.org/abs/2605.22759"
+    },
+    {
+      "date": "2026-04-14",
+      "cat": "Research",
+      "title": "Real-World Performance of Eye+Dot Online Eye Symptom Triage Tool in Emergency Eye Clinic",
+      "desc": "JMIR Human Factors published a mixed-methods evaluation of Eye+Dot, an online eye symptom triage tool, in an emergency eye clinic setting. Real-world performance evaluation of a domain-specific symptom triage tool in ophthalmology, extending the evidence base for AI triage beyond general symptom checkers into specialty care. Peer-reviewed.",
+      "src": "JMIR Human Factors",
+      "url": "https://humanfactors.jmir.org/2026/1/e81343/"
+    },
+    {
+      "date": "2026-03-14",
+      "cat": "Research",
+      "title": "Interpretable ML for In-Home Mild Cognitive Impairment Detection via Ambient Sensors",
+      "desc": "AAAI 2026 paper introducing an interpretable ML system for in-home cognitive health assessment using ambient sensors to detect mild cognitive impairment (MCI). The model explains which aspects of daily life led to the prediction while reliably detecting MCI despite limited data. Extends ambient home health monitoring from physical safety to cognitive health, addressing the gap between clinic-based cognitive assessment and continuous in-home monitoring. Peer-reviewed.",
+      "src": "AAAI 2026",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41487"
+    },
+    {
+      "date": "2026-02-27",
+      "cat": "Research",
+      "title": "AI-Supported Triage Systems in ED Management: Infermedica Compared to ESI and Manchester Triage",
+      "desc": "Western Journal of Emergency Medicine published a comparison of AI-supported triage system Infermedica against the Emergency Severity Index (ESI) and Manchester Triage System in emergency department management. Provides comparative real-world evidence on how commercial AI triage performs against established manual triage standards, addressing the gap between vendor accuracy claims and independent comparative evaluation. Peer-reviewed.",
+      "src": "Western Journal of Emergency Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13016067/"
+    },
+    {
+      "date": "2026-01-12",
+      "cat": "Research",
+      "title": "Audio-Driven Multi-Modal Unobtrusive Health Monitoring for Smart Eldercare at Home",
+      "desc": "IEEE Journal of Biomedical and Health Informatics published an audio-driven multi-modal system for unobtrusive home health monitoring of elderly individuals. Addresses privacy concerns and dependence on unreliable wearable devices in existing in-home monitoring. Uses audio and multi-modal sensing to detect health changes in smart eldercare settings. Extends ambient home health monitoring into the audio modality, complementing radar, WiFi and thermal approaches. Peer-reviewed.",
+      "src": "IEEE JBHI",
+      "url": "https://doi.org/10.1109/jbhi.2026.3651261"
+    },
     {
       "date": "2026-09-21",
       "cat": "Product",
@@ -192,8 +267,7 @@
       "title": "ChatGPT Health Adds Labcorp and Quest Diagnostics Integration Plus Appointment Search",
       "desc": "Digital Trends reports that ChatGPT Health now links to Labcorp and Quest Diagnostics accounts to explain lab results and show how they change between visits. OpenAI says ChatGPT can also help users find doctor and lab appointments. The feature rolled out on December 9 and is available to Free, Go, Plus, and Pro users in the US. Extends Health in ChatGPT from passive data aggregation and interpretation to active lab integration with the two largest US clinical lab chains, plus appointment scheduling. Vendor claim: health data interpretation, not a medical device.",
       "src": "Digital Trends",
-      "url": "https://www.digitaltrends.com/computing/chatgpt-health-wants-to-read-your-lab-results-now-and-it-can-do-more-than-explain-them/",
-      "new": true
+      "url": "https://www.digitaltrends.com/computing/chatgpt-health-wants-to-read-your-lab-results-now-and-it-can-do-more-than-explain-them/"
     },
     {
       "date": "2026-12-07",
@@ -3035,6 +3109,60 @@
       "finding": "A year-end analysis of health AI laws enacted or taking effect in 2026 identifies three themes: (1) guardrails for AI chatbots, including disclosure requirements and crisis-response protocols; (2) transparency and consent when AI touches patient care, with states requiring disclosure of AI involvement and patient consent; and (3) protecting clinical judgment from AI substitution, with laws requiring human oversight of AI-driven clinical decisions. With no overarching federal framework governing health care AI, states have filled the gap, building a growing patchwork that providers and developers must navigate.",
       "caveat": "Legal analysis by a law firm; summarises enacted legislation but does not assess enforcement capacity or practical impact on consumer health AI products. State laws are evolving rapidly and the analysis reflects a point-in-time snapshot.",
       "url": "https://www.jdsupra.com/legalnews/on-the-third-day-of-data-health-ai-laws-8127064/"
+    },
+    {
+      "title": "ICUGuardian: A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+      "type": "arXiv preprint · clinical agent",
+      "date": "Nov 27, 2026",
+      "venue": "arXiv (cs.AI)",
+      "finding": "Introduces ICUGuardian, a longitudinal clinical agentic assistant for ICU monitoring powered by LLMs. A multi-agent system with chronological clinical memory that coordinates ICU-specific tools to provide contextual explanations and patient-specific adaptability, addressing alarm fatigue and the gap between conventional alarms and comprehensive clinical context integration.",
+      "caveat": "Preprint, not peer-reviewed. ICU monitoring is a clinical setting, not consumer-facing. The system has not been validated in a prospective clinical trial.",
+      "url": "https://arxiv.org/abs/2611.37906"
+    },
+    {
+      "title": "Real-World Performance of Eye+Dot Online Eye Symptom Triage Tool",
+      "type": "Peer-reviewed · mixed-methods evaluation",
+      "date": "Apr 14, 2026",
+      "venue": "JMIR Human Factors",
+      "finding": "A mixed-methods evaluation of Eye+Dot, an online eye symptom triage tool, in an emergency eye clinic setting. Provides real-world performance data for a domain-specific AI triage tool in ophthalmology, extending the evidence base for AI triage beyond general symptom checkers into specialty care.",
+      "caveat": "Single-site evaluation in an emergency eye clinic. Domain-specific (ophthalmology), so generalisability to other specialty triage tools is not established. Tool configuration may have been updated since evaluation.",
+      "url": "https://humanfactors.jmir.org/2026/1/e81343/"
+    },
+    {
+      "title": "AI-Supported Triage Systems in ED Management: Infermedica vs ESI vs Manchester Triage",
+      "type": "Peer-reviewed · comparative evaluation",
+      "date": "Feb 27, 2026",
+      "venue": "Western Journal of Emergency Medicine",
+      "finding": "Compares AI-supported triage system Infermedica against the Emergency Severity Index (ESI) and Manchester Triage System in emergency department management. Provides independent comparative evidence on how a commercial AI triage tool performs against established manual triage standards, addressing the gap between vendor accuracy claims and independent comparative evaluation.",
+      "caveat": "Single-center study. Comparing triage systems at a single ED may not reflect performance at other sites with different patient populations or triage protocols. Infermedica configuration may have been updated since evaluation.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13016067/"
+    },
+    {
+      "title": "Interpretable ML for In-Home Mild Cognitive Impairment Detection via Ambient Sensors",
+      "type": "Peer-reviewed · ambient sensing",
+      "date": "Mar 14, 2026",
+      "venue": "AAAI 2026",
+      "finding": "Introduces an interpretable ML system for in-home cognitive health assessment using ambient sensors to detect mild cognitive impairment (MCI). The model provides explanations of which aspects of daily life led to the prediction, addressing the interpretability gap in ambient health monitoring. Reliably detects MCI despite limited available data.",
+      "caveat": "Evaluated in a controlled in-home setting, not a large-scale deployment. MCI detection from ambient sensors may not generalise across different home layouts, sensor configurations, and populations. The system is a research prototype.",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41487"
+    },
+    {
+      "title": "Audio-Driven Multi-Modal Unobtrusive Health Monitoring for Smart Eldercare at Home",
+      "type": "Peer-reviewed · ambient sensing",
+      "date": "Jan 12, 2026",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "finding": "Presents an audio-driven multi-modal system for unobtrusive home health monitoring of elderly individuals. Addresses privacy concerns and wearable device limitations in existing in-home monitoring by using audio and multi-modal sensing to detect health changes in smart eldercare settings. Extends ambient home health monitoring into the audio modality.",
+      "caveat": "Privacy concerns around audio monitoring in home settings remain, even with unobtrusive design. The system was evaluated in a smart eldercare testbed, not a real-world deployment with actual elderly residents over extended periods.",
+      "url": "https://doi.org/10.1109/jbhi.2026.3651261"
+    },
+    {
+      "title": "Towards a General Intelligence and Interface for Wearable Health Data",
+      "type": "arXiv preprint · foundational framework",
+      "date": "May 21, 2026",
+      "venue": "arXiv (cs.AI)",
+      "finding": "Addresses the challenge of converting low-level wearable sensor data into representations capable of characterizing higher-level health states. Tackles high phenotypic diversity and variation in individual baselines that limit one-size-fits-all approaches. 13 citations, making it a well-cited foundational work for personal health agent architectures that need to reason over heterogeneous wearable signals.",
+      "caveat": "Preprint, not peer-reviewed. The framework is evaluated on existing datasets, not prospective real-world deployment. Generalisability across different wearable platforms and health conditions is not fully established.",
+      "url": "https://arxiv.org/abs/2605.22759"
     }
   ],
   "sources": [
@@ -3845,6 +3973,42 @@
     {
       "name": "Amazon - One Medical agentic Health AI assistant launch (Jan 21, 2026)",
       "url": "https://www.aboutamazon.com/news/retail/one-medical-ai-health-assistant"
+    },
+    {
+      "name": "The Tribune / ANI - Ragav AI guided health assessment launch (Dec 26, 2026)",
+      "url": "https://www.tribuneindia.com/news/business/ragav-ai-launches-to-makes-health-information-accessible-through-guided-ai-assessments/"
+    },
+    {
+      "name": "9to5Mac - Apple Health keeps evolving: what's new and coming next (Dec 22, 2026)",
+      "url": "https://9to5mac.com/2026/12/22/apple-health-keeps-evolving-heres-whats-new-and-coming-next/"
+    },
+    {
+      "name": "Nelson Advisors / Healthcare Digital - Apple healthcare 2027 analysis (Dec 16, 2026)",
+      "url": "https://www.healthcare.digital/single-post/nelson-advisors-is-apple-preparing-a-series-of-new-products-and-services-for-healthcare-in-2027"
+    },
+    {
+      "name": "arXiv - ICUGuardian: Proactive Longitudinal Clinical Agent for ICU Monitoring (Nov 27, 2026)",
+      "url": "https://arxiv.org/abs/2611.37906"
+    },
+    {
+      "name": "arXiv - Towards a General Intelligence and Interface for Wearable Health Data (May 21, 2026)",
+      "url": "https://arxiv.org/abs/2605.22759"
+    },
+    {
+      "name": "JMIR Human Factors - Eye+Dot online eye symptom triage evaluation (Apr 14, 2026)",
+      "url": "https://humanfactors.jmir.org/2026/1/e81343/"
+    },
+    {
+      "name": "AAAI 2026 - Interpretable ML for In-Home MCI Detection (Mar 14, 2026)",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41487"
+    },
+    {
+      "name": "Western Journal of Emergency Medicine - AI triage comparison: Infermedica vs ESI vs Manchester (Feb 27, 2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13016067/"
+    },
+    {
+      "name": "IEEE JBHI - Audio-Driven Multi-Modal Health Monitoring for Smart Eldercare (Jan 12, 2026)",
+      "url": "https://doi.org/10.1109/jbhi.2026.3651261"
     }
   ],
   "freeTierDefaults": [

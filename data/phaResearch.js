@@ -388,4 +388,34 @@ var phaResearchData = [
    caveat:"Legal analysis by a law firm; summarises enacted legislation but does not assess enforcement capacity or practical impact on consumer health AI products. State laws are evolving rapidly and the analysis reflects a point-in-time snapshot.",
    url:"https://www.jdsupra.com/legalnews/on-the-third-day-of-data-health-ai-laws-8127064/"},
 
+  {title:"ICUGuardian: A Proactive Longitudinal Clinical Agent for ICU Monitoring", type:"arXiv preprint \u00b7 clinical agent", date:"Nov 27, 2026", venue:"arXiv (cs.AI)",
+   finding:"Introduces ICUGuardian, a longitudinal clinical agentic assistant for ICU monitoring powered by LLMs. A multi-agent system with chronological clinical memory that coordinates ICU-specific tools to provide contextual explanations and patient-specific adaptability, addressing alarm fatigue and the gap between conventional alarms and comprehensive clinical context integration.",
+   caveat:"Preprint, not peer-reviewed. ICU monitoring is a clinical setting, not consumer-facing. The system has not been validated in a prospective clinical trial.",
+   url:"https://arxiv.org/abs/2611.37906"},
+
+  {title:"Real-World Performance of Eye+Dot Online Eye Symptom Triage Tool", type:"Peer-reviewed \u00b7 mixed-methods evaluation", date:"Apr 14, 2026", venue:"JMIR Human Factors",
+   finding:"A mixed-methods evaluation of Eye+Dot, an online eye symptom triage tool, in an emergency eye clinic setting. Provides real-world performance data for a domain-specific AI triage tool in ophthalmology, extending the evidence base for AI triage beyond general symptom checkers into specialty care.",
+   caveat:"Single-site evaluation in an emergency eye clinic. Domain-specific (ophthalmology), so generalisability to other specialty triage tools is not established. Tool configuration may have been updated since evaluation.",
+   url:"https://humanfactors.jmir.org/2026/1/e81343/"},
+
+  {title:"AI-Supported Triage Systems in ED Management: Infermedica vs ESI vs Manchester Triage", type:"Peer-reviewed \u00b7 comparative evaluation", date:"Feb 27, 2026", venue:"Western Journal of Emergency Medicine",
+   finding:"Compares AI-supported triage system Infermedica against the Emergency Severity Index (ESI) and Manchester Triage System in emergency department management. Provides independent comparative evidence on how a commercial AI triage tool performs against established manual triage standards, addressing the gap between vendor accuracy claims and independent comparative evaluation.",
+   caveat:"Single-center study. Comparing triage systems at a single ED may not reflect performance at other sites with different patient populations or triage protocols. Infermedica configuration may have been updated since evaluation.",
+   url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC13016067/"},
+
+  {title:"Interpretable ML for In-Home Mild Cognitive Impairment Detection via Ambient Sensors", type:"Peer-reviewed \u00b7 ambient sensing", date:"Mar 14, 2026", venue:"AAAI 2026",
+   finding:"Introduces an interpretable ML system for in-home cognitive health assessment using ambient sensors to detect mild cognitive impairment (MCI). The model provides explanations of which aspects of daily life led to the prediction, addressing the interpretability gap in ambient health monitoring. Reliably detects MCI despite limited available data.",
+   caveat:"Evaluated in a controlled in-home setting, not a large-scale deployment. MCI detection from ambient sensors may not generalise across different home layouts, sensor configurations, and populations. The system is a research prototype.",
+   url:"https://ojs.aaai.org/index.php/AAAI/article/view/41487"},
+
+  {title:"Audio-Driven Multi-Modal Unobtrusive Health Monitoring for Smart Eldercare at Home", type:"Peer-reviewed \u00b7 ambient sensing", date:"Jan 12, 2026", venue:"IEEE Journal of Biomedical and Health Informatics",
+   finding:"Presents an audio-driven multi-modal system for unobtrusive home health monitoring of elderly individuals. Addresses privacy concerns and wearable device limitations in existing in-home monitoring by using audio and multi-modal sensing to detect health changes in smart eldercare settings. Extends ambient home health monitoring into the audio modality.",
+   caveat:"Privacy concerns around audio monitoring in home settings remain, even with unobtrusive design. The system was evaluated in a smart eldercare testbed, not a real-world deployment with actual elderly residents over extended periods.",
+   url:"https://doi.org/10.1109/jbhi.2026.3651261"},
+
+  {title:"Towards a General Intelligence and Interface for Wearable Health Data", type:"arXiv preprint \u00b7 foundational framework", date:"May 21, 2026", venue:"arXiv (cs.AI)",
+   finding:"Addresses the challenge of converting low-level wearable sensor data into representations capable of characterizing higher-level health states. Tackles high phenotypic diversity and variation in individual baselines that limit one-size-fits-all approaches. 13 citations, making it a well-cited foundational work for personal health agent architectures that need to reason over heterogeneous wearable signals.",
+   caveat:"Preprint, not peer-reviewed. The framework is evaluated on existing datasets, not prospective real-world deployment. Generalisability across different wearable platforms and health conditions is not fully established.",
+   url:"https://arxiv.org/abs/2605.22759"},
+
 ]

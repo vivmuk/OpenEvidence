@@ -203,5 +203,14 @@ var phaSourcesData = [
   {name:"Microsoft Support - About Copilot Health (temporarily unavailable) (Oct 2026)", url:"https://support.microsoft.com/en-us/microsoft-copilot/copilot-health"},
   {name:"Amazon - One Medical agentic Health AI assistant launch (Jan 21, 2026)", url:"https://www.aboutamazon.com/news/retail/one-medical-ai-health-assistant"},
 
+  {name:"The Tribune / ANI - Ragav AI guided health assessment launch (Dec 26, 2026)", url:"https://www.tribuneindia.com/news/business/ragav-ai-launches-to-makes-health-information-accessible-through-guided-ai-assessments/"},
+  {name:"9to5Mac - Apple Health keeps evolving: what's new and coming next (Dec 22, 2026)", url:"https://9to5mac.com/2026/12/22/apple-health-keeps-evolving-heres-whats-new-and-coming-next/"},
+  {name:"Nelson Advisors / Healthcare Digital - Apple healthcare 2027 analysis (Dec 16, 2026)", url:"https://www.healthcare.digital/single-post/nelson-advisors-is-apple-preparing-a-series-of-new-products-and-services-for-healthcare-in-2027"},
+  {name:"arXiv - ICUGuardian: Proactive Longitudinal Clinical Agent for ICU Monitoring (Nov 27, 2026)", url:"https://arxiv.org/abs/2611.37906"},
+  {name:"arXiv - Towards a General Intelligence and Interface for Wearable Health Data (May 21, 2026)", url:"https://arxiv.org/abs/2605.22759"},
+  {name:"JMIR Human Factors - Eye+Dot online eye symptom triage evaluation (Apr 14, 2026)", url:"https://humanfactors.jmir.org/2026/1/e81343/"},
+  {name:"AAAI 2026 - Interpretable ML for In-Home MCI Detection (Mar 14, 2026)", url:"https://ojs.aaai.org/index.php/AAAI/article/view/41487"},
+  {name:"Western Journal of Emergency Medicine - AI triage comparison: Infermedica vs ESI vs Manchester (Feb 27, 2026)", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC13016067/"},
+  {name:"IEEE JBHI - Audio-Driven Multi-Modal Health Monitoring for Smart Eldercare (Jan 12, 2026)", url:"https://doi.org/10.1109/jbhi.2026.3651261"},
 
 ];
