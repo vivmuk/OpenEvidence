@@ -727,6 +727,15 @@
       "new": true
     },
     {
+      "date": "2026-12-17",
+      "cat": "Company",
+      "title": "VA Details Consent and Data Retention for Abridge AI Scribes at Federal Facilities",
+      "desc": "LikiWeeks reports the first operational details of Abridge's VA deployment across multiple facilities. The VA requires providers to ask veterans for verbal consent before recording; veterans can decline or opt out mid-visit without affecting care. Abridge holds audio and drafts in its cloud for up to 30 days before deletion, per a VA privacy assessment. At the Ozarks VA, 46 providers wrote more than 22,600 notes by Oct 27. Walter Reed, Minneapolis, Southern Nevada, and Greater Los Angeles VA facilities are also using the technology.",
+      "src": "LikiWeeks / VA",
+      "url": "https://likiweeks.com/it-technology/va-ai-scribes-veterans-consent/",
+      "new": true
+    },
+    {
       "date": "2026-12-09",
       "cat": "Partnership",
       "title": "Jefferson Health Partners With Abridge for 5,234 Clinicians",
@@ -2052,9 +2061,13 @@
       "url": "https://www.beckershospitalreview.com/rankings-and-ratings/klas-says-ambient-speech-ai-is-nothing-like-any-healthcare-tech-since-the-ehr-heres-why/"
     },
     {
+      "name": "LikiWeeks - VA consent and data retention for AI scribes (Dec 17, 2026)",
+      "url": "https://likiweeks.com/it-technology/va-ai-scribes-veterans-consent/"
+    },
+    {
       "name": "Abridge - CHOP / Dr. Gregory Lawton case study (Dec 18, 2026)",
       "url": "https://www.abridge.com/blog/reshaping-clinical-practice-gregory-lawton"
     }
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }
