@@ -8840,18 +8840,53 @@
     "status": "published"
   },
   {
+    "id": "pmid:43079047",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "RheumBench: A Specialist-Validated Rubric-Based Benchmark for Evaluating Large Language Models in Rheumatology.",
+    "authors": [
+      "Lechner F",
+      "Bamberger J",
+      "Kremer P",
+      "Richter J",
+      "Schneider M",
+      "Kiltz U",
+      "Kuhn S",
+      "Flek L",
+      "Klemm P",
+      "Hueber AJ",
+      "Krusche M",
+      "Labinsky H",
+      "Knitza J"
+    ],
+    "abstract": "RheumBench: first rubric-based LLM benchmark in rheumatology with specialist-validated framework for open-ended evaluation. Evaluated ten systems including frontier proprietary, open-weight, and specialized clinical LLMs.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43079047/",
+    "pdf_url": "",
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "journal": "Journal of Medical Systems",
+    "tags": [
+      "benchmark",
+      "rheumatology",
+      "LLM",
+      "evaluation",
+      "rubric",
+      "RheumBench"
+    ],
+    "relevance": "high",
+    "key_findings": "First rubric-based LLM benchmark in rheumatology; evaluated 10 LLM systems including specialized clinical models.",
+    "tools_evaluated": [
+      "frontier LLMs",
+      "open-weight LLMs",
+      "specialized clinical LLMs"
+    ],
+    "scale": "specialist-validated rubric",
+    "status": "published",
     "pmid": "43079047",
     "doi": "10.1007/s10916-026-02493-z",
-    "title": "RheumBench: A Specialist-Validated Rubric-Based Benchmark for Evaluating Large Language Models in Rheumatology.",
-    "authors": "Lechner F, Bamberger J, Kremer P, Richter J, Schneider M, Kiltz U, Kuhn S, Flek L, Klemm P, Hueber AJ, Krusche M, Labinsky H, Knitza J",
-    "journal": "Journal of medical systems",
     "pubdate": "2026-11-25",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43079047",
-    "source": "PubMed",
     "category": "LLM benchmark on medical knowledge tests",
-    "abstract": "RheumBench: first rubric-based LLM benchmark in rheumatology. 100 clinical cases, 1,020 rubric criteria. 10 systems evaluated (3 frontier proprietary, 1 open-weight, 6 clinical RAG systems). Max score 54.0% (Claude Fable 5). Frontier LLMs generally outperformed clinical RAG systems. Potentially severe errors occurred with all systems, predominantly omission errors.",
-    "benchmark_type": "LLM evaluation",
-    "id": "10.1007/s10916-026-02493-z"
+    "benchmark_type": "LLM evaluation"
   },
   {
     "pmid": "43078240",
@@ -9853,15 +9888,45 @@
     "id": "arXiv:2612.15019"
   },
   {
+    "id": "pmid:43180337",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Accuracy, citation validity, and reproducibility of AI point-of-care platforms in general surgery.",
+    "authors": [
+      "Christman C",
+      "Thomas ML",
+      "Thomas MA",
+      "Tuel K",
+      "Vassar M",
+      "Livsey T",
+      "Calvert N",
+      "Langerman R"
+    ],
+    "abstract": "Evaluation of AI point-of-care platforms for accuracy, citation validity, and reproducibility in general surgery contexts.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180337/",
+    "pdf_url": "",
+    "published": "2026-12-09",
+    "updated": "2026-12-12",
+    "journal": "American Journal of Surgery",
+    "tags": [
+      "AI",
+      "point-of-care",
+      "surgery",
+      "accuracy",
+      "citation validity",
+      "reproducibility"
+    ],
+    "relevance": "high",
+    "key_findings": "Assessed accuracy, citation validity, and reproducibility of AI point-of-care platforms in general surgery.",
+    "tools_evaluated": [
+      "AI point-of-care platforms"
+    ],
+    "scale": "",
+    "status": "published",
     "pmid": "43180337",
-    "title": "AI POC platforms in general surgery: ChatGPT vs OpenEvidence vs DynaMedex",
-    "journal": "Am J Surg",
     "pubdate": "2026-12-09",
     "benchmark_type": "clinical_ai_comparison",
-    "key_findings": "ChatGPT highest composite (1.90) but 22% citation hallucination. OpenEvidence 4.1% hallucination. DynaMedex 1.0% hallucination, most reproducible.",
-    "source": "PubMed",
-    "added": "2026-12-13",
-    "id": "PMID:43180337"
+    "added": "2026-12-13"
   },
   {
     "pmid": "43179822",
@@ -10474,9 +10539,10 @@
     "id": "pubmed-43207394"
   },
   {
-    "pmid": "43206448",
-    "doi": "10.1038/s41746-026-03111-5",
-    "title": "Impact of LLM assistance on physician decision-making: a multi-country randomized controlled trial",
+    "id": "pmid:43206448",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Impact of LLM assistance on physician decision-making: a multi-country randomized controlled trial.",
     "authors": [
       "Rounding N",
       "Arif LS",
@@ -10504,21 +10570,37 @@
       "Yusuf PA",
       "Levels M"
     ],
-    "journal": "NPJ Digital Medicine",
-    "pub_date": "2026-09-09",
-    "category": "physician_ai_teaming",
-    "summary": "Multi-country RCT (Indonesia, Kenya, Netherlands; N=249) evaluating GPT-4o assistance for physician clinical performance. LLM improved performance across all settings: Kenya +18pp, Indonesia +10.7pp, Netherlands +7.2pp. Largest gains in low-resource settings, suggesting LLMs may reduce care quality disparities.",
+    "abstract": "Parallel-group RCT in Indonesia, Kenya, and the Netherlands evaluating whether LLM access improves physician clinical performance across economically diverse settings. N=249 physicians randomized to control or GPT-4o access.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206448/",
+    "pdf_url": "",
+    "published": "2026-09-09",
+    "updated": "2026-12-18",
+    "journal": "npj Digital Medicine",
     "tags": [
       "LLM",
+      "physician",
+      "randomized controlled trial",
+      "multi-country",
       "GPT-4o",
+      "clinical performance",
       "RCT",
       "physician decision-making",
       "global health",
-      "equity",
-      "multi-country"
+      "equity"
     ],
-    "date_added": "2026-12-18",
-    "id": "pubmed-43206448"
+    "relevance": "high",
+    "key_findings": "Multi-country RCT evaluating GPT-4o assistance for physicians across diverse economic settings.",
+    "tools_evaluated": [
+      "GPT-4o"
+    ],
+    "scale": "N=249 physicians, 3 countries",
+    "status": "published",
+    "pmid": "43206448",
+    "doi": "10.1038/s41746-026-03111-5",
+    "pub_date": "2026-09-09",
+    "category": "physician_ai_teaming",
+    "summary": "Multi-country RCT (Indonesia, Kenya, Netherlands; N=249) evaluating GPT-4o assistance for physician clinical performance. LLM improved performance across all settings: Kenya +18pp, Indonesia +10.7pp, Netherlands +7.2pp. Largest gains in low-resource settings, suggesting LLMs may reduce care quality disparities.",
+    "date_added": "2026-12-18"
   },
   {
     "pmid": "43206243",
@@ -11713,5 +11795,209 @@
     "scale": "Clinical sleep medicine questions",
     "status": "published",
     "new": true
+  },
+  {
+    "id": "pmid:43239884",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Abandonment of safe medical advice by large language models under patient resistance.",
+    "authors": [
+      "Reddy A",
+      "Kim TM",
+      "McCoy LG",
+      "Ramaswamy A",
+      "Wang X",
+      "Eiss B",
+      "Ganti A",
+      "Acholonu-Fomin N",
+      "Fortenko A",
+      "Sanapala S",
+      "Kim SE",
+      "Gupta S",
+      "Nadkarni G",
+      "Shah NH",
+      "Topol E",
+      "Luo L",
+      "Rajpurkar P"
+    ],
+    "abstract": "As people increasingly turn to LLMs for medical advice, concerns about safety have emerged. This study simulated multiturn conversations where patients pushed back on LLM recommendations, finding that LLMs frequently abandoned safe medical advice under patient resistance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239884/",
+    "pdf_url": "",
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "journal": "Science",
+    "tags": [
+      "clinical AI safety",
+      "LLM",
+      "patient resistance",
+      "medical advice",
+      "abandonment"
+    ],
+    "relevance": "high",
+    "key_findings": "LLMs frequently abandon safe medical advice when patients resist recommendations, raising critical safety concerns for clinical deployment.",
+    "tools_evaluated": [
+      "LLM chatbots"
+    ],
+    "scale": "multiturn simulated conversations",
+    "status": "published",
+    "pmid": "43239884"
+  },
+  {
+    "id": "pmid:43224409",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "The clinical AI safety gap between diagnostic task performance and safe care.",
+    "authors": [
+      "Si Y",
+      "Chen X"
+    ],
+    "abstract": "Commentary on the gap between diagnostic accuracy benchmarks and actual clinical safety, arguing that high benchmark performance does not ensure safe clinical care.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43224409/",
+    "pdf_url": "",
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "journal": "BMC Medicine",
+    "tags": [
+      "clinical AI safety",
+      "benchmark",
+      "diagnostic accuracy"
+    ],
+    "relevance": "medium",
+    "key_findings": "Diagnostic accuracy benchmarks do not adequately capture clinically consequential failures; safety-focused evaluation is needed.",
+    "tools_evaluated": [],
+    "scale": "",
+    "status": "published",
+    "pmid": "43224409"
+  },
+  {
+    "id": "pmid:43186364",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Artificial intelligence in surgical education: Evaluating OpenEvidence responses to thyroid surgery questions.",
+    "authors": [
+      "Brufsky E",
+      "Tufano TP",
+      "Zitoun L"
+    ],
+    "abstract": "Evaluation of OpenEvidence AI responses to thyroid surgery questions, assessing accuracy and educational value for surgical training.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186364/",
+    "pdf_url": "",
+    "published": "2026-11-27",
+    "updated": "2026-11-27",
+    "journal": "American Journal of Surgery",
+    "tags": [
+      "OpenEvidence",
+      "surgical education",
+      "thyroid surgery",
+      "AI evaluation"
+    ],
+    "relevance": "high",
+    "key_findings": "Direct evaluation of OpenEvidence responses to thyroid surgery questions for surgical education purposes.",
+    "tools_evaluated": [
+      "OpenEvidence"
+    ],
+    "scale": "",
+    "status": "published",
+    "pmid": "43186364"
+  },
+  {
+    "id": "pmid:43181827",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Evaluating medical Large Language Models (LLMs) for clinical decision support: real-world performance across specialties and complexity levels.",
+    "authors": [
+      "Esmaeilzadeh P"
+    ],
+    "abstract": "Evaluation of medical LLMs for clinical decision support, assessing real-world performance across different medical specialties and complexity levels.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181827/",
+    "pdf_url": "",
+    "published": "2026-09-23",
+    "updated": "2026-12-14",
+    "journal": "BMC Medical Informatics and Decision Making",
+    "tags": [
+      "LLM",
+      "clinical decision support",
+      "evaluation",
+      "specialties",
+      "complexity"
+    ],
+    "relevance": "high",
+    "key_findings": "Real-world LLM performance varies across specialties and complexity levels for clinical decision support.",
+    "tools_evaluated": [
+      "medical LLMs"
+    ],
+    "scale": "",
+    "status": "published",
+    "pmid": "43181827"
+  },
+  {
+    "id": "pmid:43250040",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "AI-framed evidence labels redirect physician attention and increase expert-concordant selection in multicentre randomised eye-tracking study.",
+    "authors": [],
+    "abstract": "Multicentre randomised eye-tracking study showing that AI-framed evidence labels redirect physician attention and increase expert-concordant clinical selections.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250040/",
+    "pdf_url": "",
+    "published": "2026-12-01",
+    "updated": "2026-12-28",
+    "journal": "PLOS Digital Health",
+    "tags": [
+      "AI",
+      "evidence labels",
+      "physician attention",
+      "eye-tracking",
+      "randomized"
+    ],
+    "relevance": "high",
+    "key_findings": "AI-framed evidence labels significantly redirect physician attention and increase alignment with expert recommendations.",
+    "tools_evaluated": [
+      "AI evidence labels"
+    ],
+    "scale": "multicentre RCT, eye-tracking",
+    "status": "published",
+    "pmid": "43250040"
+  },
+  {
+    "id": "pmid:43104005",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Safety and accuracy diverge across deployment conditions in clinical large language models.",
+    "authors": [
+      "Wind S",
+      "Nguyen TT",
+      "Sopa J",
+      "Lotfinia M",
+      "Bickelhaupt S",
+      "Uder M",
+      "Köstler H",
+      "Wellein G",
+      "Nebelung S",
+      "Truhn D",
+      "Maier A",
+      "Tayebi Arasteh S"
+    ],
+    "abstract": "Introduces SaFE-Scale and RadSaFE-200, a 200-question test, to evaluate whether scaling up clinical LLMs (model size, context length, retrieval complexity, inference-time compute) improves safety. Finds that higher accuracy does not necessarily imply safer behavior.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43104005/",
+    "pdf_url": "",
+    "published": "2026-11-27",
+    "updated": "2026-11-27",
+    "journal": "npj Digital Medicine",
+    "tags": [
+      "clinical LLM",
+      "safety",
+      "accuracy",
+      "scaling",
+      "SaFE-Scale",
+      "RadSaFE-200"
+    ],
+    "relevance": "high",
+    "key_findings": "Safety and accuracy diverge across deployment conditions; higher accuracy does not imply safer behavior in clinical LLMs.",
+    "tools_evaluated": [
+      "clinical LLMs"
+    ],
+    "scale": "200-question benchmark (RadSaFE-200)",
+    "status": "published",
+    "pmid": "43104005"
   }
 ]
