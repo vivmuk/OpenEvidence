@@ -95,5 +95,13 @@ var abridgeResearchData = [
     finding:"Mayo Clinic reports an AI scribe for nurses across seven units, co-designed with Abridge around nurses' own workflows. The design grew out of nursing work rather than a top-down IT project, which is credible. However, no before-and-after outcome data has been published yet.",
     caveat:"Independent analysis by Agora Intelligence, not a peer-reviewed study. Results are preliminary; the deployment is a case in progress, not a confirmed success.",
     url:"https://agora-intelligence.com/en/blog/mayo-clinic-abridge-nurse-ai-scribe-seven-units/"
+  },
+  {
+    title:"JMIR Medical Informatics: Ambient AI Scribe Implementation and Patient Experience Across Three Health Systems",
+    type:"Peer-reviewed descriptive study",
+    date:"Dec 2026",
+    finding:"A multisite descriptive study at Endeavor Health, UChicago Medicine, and Sutter Health examined 256 providers across 3 months before and after Abridge go-live. Patient 'likelihood to recommend' scores changed +0.34 percentage points (95% interval -0.87 to +1.64), and an exploratory composite moved +0.47 points (95% interval -0.09 to +1.05). Both intervals cross zero, showing no statistically significant change in patient-reported experience.",
+    caveat:"Descriptive, not causal. Only six aggregated site-period observations. All three sites used the same vendor (Abridge). Does not measure clinician outcomes.",
+    url:"https://medinform.jmir.org/2026/1/e105281"
   }
 ];

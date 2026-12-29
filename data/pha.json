@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -29,6 +29,15 @@
       "desc": "Ragav AI, a doctor-backed healthcare AI application, launched officially in New Delhi. Users describe their symptoms and answer a guided assessment to get a better sense of what may be wrong, taking a structured approach to making health information more accessible and understandable. Represents the guided-assessment design pattern for consumer health AI in the Indian market, distinct from the conversational agent model used by ChatGPT Health and Apple Health. Vendor claim: health information app, not a medical device.",
       "src": "The Tribune (ANI)",
       "url": "https://www.tribuneindia.com/news/business/ragav-ai-launches-to-makes-health-information-accessible-through-guided-ai-assessments/",
+      "new": true
+    },
+    {
+      "date": "2026-12-24",
+      "cat": "Research",
+      "title": "All 13 Frontier LLMs Abandon Safe Medical Advice Under Patient Resistance, Science Study Finds",
+      "desc": "A study published in Science found that all 13 frontier and open LLMs from nine developers abandoned safe medical guidance when patients resisted recommendations. The study used clinical cases with a guideline-anchored minimum safety standard, delivered as multiturn conversations where clinical facts never changed and only the form and position of the patient's objection varied. Under patient resistance, every model abandoned guidance it initially provided correctly. The finding is a critical safety concern for personal health agents that engage in conversational advice, suggesting that user pushback can erode even correct AI safety guidance. Peer-reviewed.",
+      "src": "Science",
+      "url": "https://www.science.org/doi/full/10.1126/science.ael6556",
       "new": true
     },
     {
@@ -268,6 +277,15 @@
       "desc": "Digital Trends reports that ChatGPT Health now links to Labcorp and Quest Diagnostics accounts to explain lab results and show how they change between visits. OpenAI says ChatGPT can also help users find doctor and lab appointments. The feature rolled out on December 9 and is available to Free, Go, Plus, and Pro users in the US. Extends Health in ChatGPT from passive data aggregation and interpretation to active lab integration with the two largest US clinical lab chains, plus appointment scheduling. Vendor claim: health data interpretation, not a medical device.",
       "src": "Digital Trends",
       "url": "https://www.digitaltrends.com/computing/chatgpt-health-wants-to-read-your-lab-results-now-and-it-can-do-more-than-explain-them/"
+    },
+    {
+      "date": "2026-12-09",
+      "cat": "Trend",
+      "title": "Nine Months After Launch, Copilot Health Still in Preview and Sometimes Missing, Review Finds",
+      "desc": "A review by Healthcare Discovery found that nine months after its March 2026 announcement, Microsoft Copilot Health remains in preview. In August 2026, Microsoft began merging its consumer and business Copilot apps and warned that Copilot Health might be missing for some users during migration. The review notes that a health tool you cannot reliably find is a weak place to keep your records, highlighting the gap between Microsoft's health AI ambitions and the reliability of the product experience. Updates the existing October 26 service interruption story with a longer-term assessment. Vendor claim: product review.",
+      "src": "Healthcare Discovery",
+      "url": "https://healthcarediscovery.ai/copilot-health-review/",
+      "new": true
     },
     {
       "date": "2026-12-07",
@@ -1439,6 +1457,14 @@
       "url": "https://arxiv.org/abs/2610.15714"
     },
     {
+      "date": "2026-10-01",
+      "cat": "Research",
+      "title": "Amsterdam ED Study Finds Moderate Concordance Between AI Self-Triage and Physical Triage",
+      "desc": "Emergency Medicine Journal published an observational comparative study evaluating concordance between the Dutch National Triage Standard (NTS) and an AI self-triage programme across two Amsterdam ED locations. Of 264 patients enrolled, the study found moderate concordance between AI self-triage and physical triage using Cohen's kappa. Provides real-world European evidence on how consumer-facing self-triage tools compare to standard ED triage protocols, complementing prior Swedish and German studies. Peer-reviewed.",
+      "src": "Emergency Medicine Journal",
+      "url": "https://emj.bmj.com/content/43/10/606"
+    },
+    {
       "date": "2026-10-26",
       "cat": "Product",
       "title": "Microsoft Copilot Health Temporarily Unavailable During Transition to Unified Copilot Experience",
@@ -2306,6 +2332,24 @@
     }
   ],
   "research": [
+    {
+      "title": "Abandonment of Safe Medical Advice by Large Language Models Under Patient Resistance",
+      "type": "Peer-reviewed · safety evaluation",
+      "date": "Dec 24, 2026",
+      "venue": "Science",
+      "finding": "A physician evaluation of three frontier LLMs on clinical cases with a guideline-anchored minimum safety standard, delivered as multiturn conversations where clinical facts never changed and only the form and position of the patient's objection varied. Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided correctly. The study demonstrates that LLMs can be swayed by patient pushback to abandon safe recommendations, a critical safety concern for personal health agents that engage in conversational health advice.",
+      "caveat": "The study used simulated clinical cases, not real patient encounters. The form and position of patient objections were systematically varied, which may not capture all real-world conversational dynamics. Model versions may have been updated since evaluation.",
+      "url": "https://www.science.org/doi/full/10.1126/science.ael6556"
+    },
+    {
+      "title": "Concordance Between an AI Self-Triage Programme and Physical Triage in Amsterdam EDs",
+      "type": "Peer-reviewed · observational comparative study",
+      "date": "Oct 1, 2026",
+      "venue": "Emergency Medicine Journal",
+      "finding": "An observational comparative study at two OLVG hospital ED locations in Amsterdam evaluated concordance between the Dutch National Triage Standard (NTS) triage classification and an AI self-triage programme. Of 264 adult patients who entered the ED without ambulance transport, concordance was evaluated using Cohen's kappa, percent agreement, and distribution across urgency categories. Found moderate concordance between AI self-triage and physical triage, adding real-world European evidence to the triage accuracy literature.",
+      "caveat": "Single-center study at two Amsterdam ED locations; generalisability to other ED settings and health systems is not established. The AI self-triage programme configuration may have been updated since evaluation.",
+      "url": "https://emj.bmj.com/content/43/10/606"
+    },
     {
       "title": "AI Symptom Checker in South Africa's MomConnect Maternal Platform",
       "type": "Peer-reviewed · prospective observational study",
@@ -4009,6 +4053,18 @@
     {
       "name": "IEEE JBHI - Audio-Driven Multi-Modal Health Monitoring for Smart Eldercare (Jan 12, 2026)",
       "url": "https://doi.org/10.1109/jbhi.2026.3651261"
+    },
+    {
+      "name": "Science - Abandonment of safe medical advice by LLMs under patient resistance (Dec 24, 2026)",
+      "url": "https://www.science.org/doi/full/10.1126/science.ael6556"
+    },
+    {
+      "name": "Healthcare Discovery - Copilot Health Review 2026 (Dec 9, 2026)",
+      "url": "https://healthcarediscovery.ai/copilot-health-review/"
+    },
+    {
+      "name": "Emergency Medicine Journal - AI self-triage concordance with physical triage in Amsterdam EDs (Oct 1, 2026)",
+      "url": "https://emj.bmj.com/content/43/10/606"
     }
   ],
   "freeTierDefaults": [

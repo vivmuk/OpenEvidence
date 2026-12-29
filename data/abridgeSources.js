@@ -111,5 +111,6 @@ var abridgeSourcesData = [
   {name:"Agora Intelligence - Mayo Clinic AI nurse scribe analysis (Dec 19, 2026)",url:"https://agora-intelligence.com/en/blog/mayo-clinic-abridge-nurse-ai-scribe-seven-units/"},
   {name:"Becker's - KLAS says ambient speech AI is 'nothing like' any healthcare tech since the EHR (Mar 10, 2026)",url:"https://www.beckershospitalreview.com/rankings-and-ratings/klas-says-ambient-speech-ai-is-nothing-like-any-healthcare-tech-since-the-ehr-heres-why/"},
   {name:"LikiWeeks - VA consent and data retention for AI scribes (Dec 17, 2026)",url:"https://likiweeks.com/it-technology/va-ai-scribes-veterans-consent/"},
-  {name:"Abridge - CHOP / Dr. Gregory Lawton case study (Dec 18, 2026)",url:"https://www.abridge.com/blog/reshaping-clinical-practice-gregory-lawton"}
+  {name:"Abridge - CHOP / Dr. Gregory Lawton case study (Dec 18, 2026)",url:"https://www.abridge.com/blog/reshaping-clinical-practice-gregory-lawton"},
+  {name:"JMIR Medical Informatics - Abridge patient experience study (Dec 2026)",url:"https://medinform.jmir.org/2026/1/e105281"}
 ];

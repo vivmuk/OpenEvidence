@@ -213,4 +213,7 @@ var phaSourcesData = [
   {name:"Western Journal of Emergency Medicine - AI triage comparison: Infermedica vs ESI vs Manchester (Feb 27, 2026)", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC13016067/"},
   {name:"IEEE JBHI - Audio-Driven Multi-Modal Health Monitoring for Smart Eldercare (Jan 12, 2026)", url:"https://doi.org/10.1109/jbhi.2026.3651261"},
 
+  {name:"Science - Abandonment of safe medical advice by LLMs under patient resistance (Dec 24, 2026)", url:"https://www.science.org/doi/full/10.1126/science.ael6556"},
+  {name:"Healthcare Discovery - Copilot Health Review 2026 (Dec 9, 2026)", url:"https://healthcarediscovery.ai/copilot-health-review/"},
+  {name:"Emergency Medicine Journal - AI self-triage concordance with physical triage in Amsterdam EDs (Oct 1, 2026)", url:"https://emj.bmj.com/content/43/10/606"},
 ];
