@@ -1,6 +1,14 @@
 // Independent evaluation and research relevant to Abridge and ambient clinical AI.
 var abridgeResearchData = [
   {
+    title:"NEJM Catalyst: Jefferson Health Abridge Deployment — Chart Closure and After-Hours Documentation",
+    type:"Peer-reviewed quasi-experimental study",
+    date:"Dec 9, 2026",
+    finding:"A study published in NEJM Catalyst spans 5,234 provisioned clinicians and more than 283,000 ambulatory encounters at Jefferson Health. Clinicians who used Abridge regularly closed charts 25-39% faster than non-users. After-hours documentation fell 9-17%. Clinicians with the heaviest documentation load gained the most.",
+    caveat:"Quasi-experimental design at a single health system. Usage was self-selected rather than randomized.",
+    url:"https://www.linkedin.com/posts/abridgehq_jefferson-health-nejm-catalyst-activity-7536446565645987840-SZ--"
+  },
+  {
     title:"JAMIA: Rapid Comparative Evaluation of Abridge and Nabla at OHSU",
     type:"Peer-reviewed comparative study",
     date:"Nov 24, 2026",

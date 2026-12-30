@@ -153,4 +153,8 @@ var phaPlayersData = [
    stats:[{l:"Launched",v:"Aug 6, 2026"},{l:"Platforms",v:"iOS, Android, Web, Medicare"},{l:"Pricing",v:"Free"},{l:"Data",v:"Medical history, health plan, location"}],
    desc:"Sharecare's AskMD is a free AI-powered health navigation experience that turns any health question into a clear next step, grounded in each individual's medical history, health plan, and location. Available nationwide on the App Store, Google Play, the web, and the Medicare App Library. Represents the free, insurance-aware navigation design pattern for consumer health AI: lowering friction by meeting people where they are with context-aware guidance. Vendor claim: health navigation, not a medical device.",
    url:"https://about.sharecare.com/press-releases/sharecare-launches-askmd-nationwide-to-turn-any-health-question-into-a-personalized-plan/"},
+  {name:"Kicker", type:"Consumer health AI \u00b7 personal health agent", badge:"NEW ENTRANT",
+   stats:[{l:"Launched",v:"Oct 27, 2026"},{l:"Users",v:"150,000+"},{l:"Focus",v:"Proactive health assistance"},{l:"Benchmark",v:"#1 Proactivity & Permission"}],
+   desc:"Kicker launched as what it calls the first personal health agent, already used by 150,000 people. Ranked #1 for both Proactivity and Permission on the Assistant Benchmark. The product focuses on proactive health assistance rather than productivity. An arXiv preprint describing Kicker's Safe Personal RSI for instruction updates was published Nov 18, 2026. Vendor claim: personal health agent, not a medical device.",
+   url:"https://relvehq.com/launchfeed/launch/x_2115108225087590707"},
 ];

@@ -607,9 +607,24 @@
       "date": "Dec 15, 2026",
       "url": "https://www.linkedin.com/posts/ebsco-cd_dynamed-abridge-clinicaldecisionsupport-activity-7538663359039074304-SY6Z",
       "new": false
+    },
+    {
+      "name": "UChicago Medicine",
+      "type": "Health system · 800+ clinicians, ambient AI deployment",
+      "date": "Dec 29, 2026",
+      "url": "https://aivio.news/news/uchicago-medicine-sued-abridge-ai-scribe-recordings/",
+      "new": false
     }
   ],
   "research": [
+    {
+      "title": "NEJM Catalyst: Jefferson Health Abridge Deployment — Chart Closure and After-Hours Documentation",
+      "type": "Peer-reviewed quasi-experimental study",
+      "date": "Dec 9, 2026",
+      "finding": "A study published in NEJM Catalyst spans 5,234 provisioned clinicians and more than 283,000 ambulatory encounters at Jefferson Health. Clinicians who used Abridge regularly closed charts 25-39% faster than non-users. After-hours documentation fell 9-17%. Clinicians with the heaviest documentation load gained the most.",
+      "caveat": "Quasi-experimental design at a single health system. Usage was self-selected rather than randomized.",
+      "url": "https://www.linkedin.com/posts/abridgehq_jefferson-health-nejm-catalyst-activity-7536446565645987840-SZ--"
+    },
     {
       "title": "JAMIA: Rapid Comparative Evaluation of Abridge and Nabla at OHSU",
       "type": "Peer-reviewed comparative study",
@@ -717,6 +732,15 @@
   ],
   "timeline": [
     {
+      "date": "2026-12-29",
+      "cat": "Company",
+      "title": "UChicago Medicine Sued Over Abridge AI Scribe Recordings Without Patient Consent",
+      "desc": "A patient filed a 56-page class action complaint on Dec 28 in the Northern District of Illinois against The University of Chicago Medical Center for letting Abridge record exam-room conversations without adequately informing patients. Illinois is an all-party consent state for recordings. The complaint says a pilot of 200 physicians grew to 800+ clinicians, and that recordings became training data for the vendor's models. The case follows similar lawsuits against Geisinger, Dayton Children's, and Allegheny Health Network, expanding the legal risk to Illinois and a major academic medical center previously studied in the JMIR patient-experience research.",
+      "src": "aivio.news",
+      "url": "https://aivio.news/news/uchicago-medicine-sued-abridge-ai-scribe-recordings/",
+      "new": true
+    },
+    {
       "date": "2026-12-26",
       "cat": "Research",
       "title": "JMIR: Patients Barely Noticed Abridge Scribes Across Three Health Systems",
@@ -799,8 +823,7 @@
       "title": "Abridge Adds DynaMed from EBSCO Clinical Decisions to Abridge Assistant Sources",
       "desc": "Abridge announced that DynaMed from EBSCO Clinical Decisions is now part of the evidence sources the Abridge Assistant draws on for clinical decision support. EBSCO confirmed the partnership on LinkedIn, describing DynaMed's rigorously reviewed, continuously updated clinical content combined with Abridge's context-aware AI capabilities. DynaMed joins existing sources including UpToDate, NEJM, JAMA Network, Cochrane, ADA, AAFP, Neurology, and JCO.",
       "src": "Abridge / EBSCO",
-      "url": "https://www.linkedin.com/posts/ebsco-cd_dynamed-abridge-clinicaldecisionsupport-activity-7538663359039074304-SY6Z",
-      "new": true
+      "url": "https://www.linkedin.com/posts/ebsco-cd_dynamed-abridge-clinicaldecisionsupport-activity-7538663359039074304-SY6Z"
     },
     {
       "date": "2026-12-16",
@@ -817,8 +840,7 @@
       "title": "Fierce Healthcare: Abridge Brings Traditional Dictation and Clinical AI Together in New Desktop Tool",
       "desc": "Fierce Healthcare's Heather Landi provides the first major independent trade media analysis of Abridge's desktop launch. The piece positions Abridge as competing directly with established medical dictation vendors while offering health systems a path to consolidate multiple clinical technology tools onto a single platform. Clinicians can dictate into EHR fields using handheld mics, voice commands, and templates, then ask the Abridge Assistant clinical questions without switching tools.",
       "src": "Fierce Healthcare",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/abridge-brings-traditional-dictation-clinical-ai-together-new-desktop-tool",
-      "new": true
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/abridge-brings-traditional-dictation-clinical-ai-together-new-desktop-tool"
     },
     {
       "date": "2026-12-14",
@@ -826,8 +848,7 @@
       "title": "Steamboat Pilot: UCHealth Clinicians Use Abridge to Spend More Time Focused on Patients",
       "desc": "The Steamboat Pilot published a patient-facing feature on UCHealth's use of Abridge, describing how the documentation tool listens to conversations during appointments and creates draft notes so clinicians can focus on patients rather than screens. The piece highlights patient experience as a benefit alongside clinician efficiency. UCHealth is an existing Abridge enterprise partner with 2,300+ providers.",
       "src": "Steamboat Pilot",
-      "url": "https://www.steamboatpilot.com/news/weekly-wellness-note-taking-tool-helps-providers-spend-more-time-focused-on-patients/",
-      "new": true
+      "url": "https://www.steamboatpilot.com/news/weekly-wellness-note-taking-tool-helps-providers-spend-more-time-focused-on-patients/"
     },
     {
       "date": "2026-12-10",
@@ -2088,7 +2109,15 @@
     {
       "name": "JMIR Medical Informatics - Abridge patient experience study (Dec 2026)",
       "url": "https://medinform.jmir.org/2026/1/e105281"
+    },
+    {
+      "name": "aivio.news - UChicago Medicine sued over Abridge AI scribe recordings (Dec 29, 2026)",
+      "url": "https://aivio.news/news/uchicago-medicine-sued-abridge-ai-scribe-recordings/"
+    },
+    {
+      "name": "LinkedIn - Jefferson Health NEJM Catalyst study (Dec 9, 2026)",
+      "url": "https://www.linkedin.com/posts/abridgehq_jefferson-health-nejm-catalyst-activity-7536446565645987840-SZ--"
     }
   ],
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }

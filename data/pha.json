@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -242,8 +242,7 @@
       "title": "Redesigned Apple Health App Is Now Available with iOS 27.3, Bringing AI Insights, Health Age and Siri Health Queries",
       "desc": "Apple announced the redesigned Health app is now available on iPhone and iPad with iOS 27.3 and iPadOS 27.3. The app uses Apple Intelligence for deeper insights through three tabs: Insights (day-to-day AI summaries of heart, sleep, readiness, fitness, vitals, and cycle tracking plus a For You section with personalized recommendations), Longevity (months-to-years trends including a Health Age metric derived from Apple Heart and Movement Study data on 200,000+ participants), and Browse (individual data categories). Siri AI can now retrieve health insights and log medications and menstrual cycle details via on-device processing and Private Cloud Compute. Health Age is presented as a trend indicator, not a medical diagnosis. Apple Fitness+ adds Gym Strength. Marks the consumer launch of Apple's most significant Health app redesign, previously previewed in Nov 3 and Sep 15 announcements. Vendor claim: product feature, not a medical device.",
       "src": "Apple Newsroom",
-      "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
-      "new": true
+      "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/"
     },
     {
       "date": "2026-12-14",
@@ -251,8 +250,7 @@
       "title": "ProPHA: Reinforcement Learning Method for Training Health Agents to Proactively Understand Users",
       "desc": "arXiv preprint introducing ProPHA, a reinforcement learning method for training health agents to proactively gather information and understand users' health context during multi-turn dialogue. Current agents excel at being perceived as empathetic but often fail to proactively collect the information needed to understand users' goals, needs, and concerns. ProPHA trains agents to ask proactive questions that build health context efficiently. Addresses the gap between perceived empathy and actual user understanding in personal health agents, a key challenge for wearable-based coaches and symptom checkers that need longitudinal context. Preprint, not peer-reviewed.",
       "src": "arXiv",
-      "url": "https://arxiv.org/abs/2612.21495",
-      "new": true
+      "url": "https://arxiv.org/abs/2612.21495"
     },
     {
       "date": "2026-12-08",
@@ -284,8 +282,7 @@
       "title": "Nine Months After Launch, Copilot Health Still in Preview and Sometimes Missing, Review Finds",
       "desc": "A review by Healthcare Discovery found that nine months after its March 2026 announcement, Microsoft Copilot Health remains in preview. In August 2026, Microsoft began merging its consumer and business Copilot apps and warned that Copilot Health might be missing for some users during migration. The review notes that a health tool you cannot reliably find is a weak place to keep your records, highlighting the gap between Microsoft's health AI ambitions and the reliability of the product experience. Updates the existing October 26 service interruption story with a longer-term assessment. Vendor claim: product review.",
       "src": "Healthcare Discovery",
-      "url": "https://healthcarediscovery.ai/copilot-health-review/",
-      "new": true
+      "url": "https://healthcarediscovery.ai/copilot-health-review/"
     },
     {
       "date": "2026-12-07",
@@ -1519,6 +1516,14 @@
       "desc": "Amazon One Medical launched an agentic Health AI assistant that provides 24/7 personalized health guidance based on medical records, explains lab results, books appointments, and manages medications with HIPAA-compliant security. Clinical safeguards ensure members connect with providers when needed. Represents Amazon's entry into consumer health AI through its primary care subsidiary. Vendor claim: AI health assistant, not a medical device.",
       "src": "Amazon",
       "url": "https://www.aboutamazon.com/news/retail/one-medical-ai-health-assistant"
+    },
+    {
+      "date": "2026-10-27",
+      "cat": "Product",
+      "title": "Kicker Launches as First Personal Health Agent with 150,000 Users",
+      "desc": "Kicker launched as what it calls the first personal health agent, already used by 150,000 people and ranked #1 for both Proactivity and Permission on the Assistant Benchmark. The product focuses on proactive health assistance rather than productivity, representing the health-first design pattern for personal agents. An arXiv preprint describing Kicker's Safe Personal RSI for instruction updates was published Nov 18, 2026. Vendor claim: personal health agent, not a medical device.",
+      "src": "LaunchFeed / Relve",
+      "url": "https://relvehq.com/launchfeed/launch/x_2115108225087590707"
     }
   ],
   "players": [
@@ -2329,6 +2334,31 @@
       ],
       "desc": "Sharecare's AskMD is a free AI-powered health navigation experience that turns any health question into a clear next step, grounded in each individual's medical history, health plan, and location. Available nationwide on the App Store, Google Play, the web, and the Medicare App Library. Represents the free, insurance-aware navigation design pattern for consumer health AI: lowering friction by meeting people where they are with context-aware guidance. Vendor claim: health navigation, not a medical device.",
       "url": "https://about.sharecare.com/press-releases/sharecare-launches-askmd-nationwide-to-turn-any-health-question-into-a-personalized-plan/"
+    },
+    {
+      "name": "Kicker",
+      "type": "Consumer health AI · personal health agent",
+      "badge": "NEW ENTRANT",
+      "stats": [
+        {
+          "l": "Launched",
+          "v": "Oct 27, 2026"
+        },
+        {
+          "l": "Users",
+          "v": "150,000+"
+        },
+        {
+          "l": "Focus",
+          "v": "Proactive health assistance"
+        },
+        {
+          "l": "Benchmark",
+          "v": "#1 Proactivity & Permission"
+        }
+      ],
+      "desc": "Kicker launched as what it calls the first personal health agent, already used by 150,000 people. Ranked #1 for both Proactivity and Permission on the Assistant Benchmark. The product focuses on proactive health assistance rather than productivity. An arXiv preprint describing Kicker's Safe Personal RSI for instruction updates was published Nov 18, 2026. Vendor claim: personal health agent, not a medical device.",
+      "url": "https://relvehq.com/launchfeed/launch/x_2115108225087590707"
     }
   ],
   "research": [
@@ -4065,6 +4095,10 @@
     {
       "name": "Emergency Medicine Journal - AI self-triage concordance with physical triage in Amsterdam EDs (Oct 1, 2026)",
       "url": "https://emj.bmj.com/content/43/10/606"
+    },
+    {
+      "name": "LaunchFeed / Relve - Kicker personal health agent launch (Oct 27, 2026)",
+      "url": "https://relvehq.com/launchfeed/launch/x_2115108225087590707"
     }
   ],
   "freeTierDefaults": [
