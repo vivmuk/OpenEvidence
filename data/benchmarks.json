@@ -11999,5 +11999,191 @@
     "scale": "200-question benchmark (RadSaFE-200)",
     "status": "published",
     "pmid": "43104005"
+  },
+  {
+    "id": "arxiv:2612.43744",
+    "source": "arxiv",
+    "type": "benchmark",
+    "title": "Healing Without Forgetting: Uncovering and Mitigating Catastrophic Forgetting in Multilingual and Low Resource Medical Language Models",
+    "authors": [
+      "Adrián Sánchez-Freire",
+      "Mikel Idoyaga",
+      "Maitane Urruela",
+      "Ane G. Domingo-Aldama",
+      "Iker De la Iglesia",
+      "Ander Barrena"
+    ],
+    "abstract": "Introduces Med2DBench, a two-dimensional evaluation framework for medical LLMs combining adversarial MCQA and a Medical Arena. Proposes instruction-following gap (IFgap) and Catastrophic Forgetting Degradation (CFD) metrics. Develops Qwen-3.5-based multilingual medical LLMs (4B and 27B) achieving SOTA across medical Basque, English, Spanish, and Chinese while preserving instruction-following capabilities.",
+    "url": "https://arxiv.org/abs/2612.43744",
+    "pdf_url": "https://arxiv.org/pdf/2612.43744",
+    "published": "2026-12-27",
+    "updated": "2026-12-27",
+    "journal": "arXiv preprint",
+    "tags": [
+      "medical LLM",
+      "benchmark",
+      "Med2DBench",
+      "catastrophic forgetting",
+      "multilingual",
+      "MCQA"
+    ],
+    "relevance": "high",
+    "key_findings": "Relaxed MCQA accuracy hides large differences between models; medical adaptation risks catastrophic forgetting. Continued pretraining with general instructions and model merging preserves instruction-following. New Qwen-3.5-based medical LLMs achieve SOTA across 4 languages.",
+    "tools_evaluated": [
+      "Qwen-3.5 4B",
+      "Qwen-3.5 27B"
+    ],
+    "scale": "Multiple medical datasets across 4 languages",
+    "status": "preprint",
+    "arxiv_id": "2612.43744"
+  },
+  {
+    "id": "pmid:43255842",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Operationalizing eight-dimensional patient-safety risk scoring at scale: A multi-model large language model reliability study.",
+    "authors": [
+      "Lin HM",
+      "Lyu J",
+      "Wang IL"
+    ],
+    "abstract": "Extends 3D FMEA to 8-dimensional patient-safety risk framework with multi-model LLM extraction pipeline (GPT-5.4, Gemini 3.1 Pro, Grok-4.1 Fast). Seven of eight dimensions reached Fair or better reliability (ICC 0.53-0.83). Variance-constrained integer program provides reproducible tie-breaking for prioritization.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255842/",
+    "pdf_url": "",
+    "published": "2026-12-17",
+    "updated": "2026-12-30",
+    "journal": "Digital Health",
+    "tags": [
+      "patient safety",
+      "risk scoring",
+      "LLM",
+      "FMEA",
+      "multi-model",
+      "reliability"
+    ],
+    "relevance": "medium",
+    "key_findings": "Three LLM families produced reproducible scores on most dimensions (ICC 0.53-0.83), but agreement reflects reproducibility not clinical correctness.",
+    "tools_evaluated": [
+      "GPT-5.4",
+      "Gemini 3.1 Pro",
+      "Grok-4.1 Fast"
+    ],
+    "scale": "213 synthetic + 196 authentic patient-safety narratives",
+    "status": "published",
+    "pmid": "43255842"
+  },
+  {
+    "id": "pmid:43255354",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026.",
+    "authors": [
+      "Velez XA",
+      "Weigle A",
+      "Li Q",
+      "Koscova Z",
+      "Sun H",
+      "Wen S",
+      "Katwa U",
+      "Thomas R",
+      "Hwang D",
+      "Trotti LM",
+      "Mignot E",
+      "Sameni R",
+      "Nasiri S",
+      "Westover MB",
+      "Kiarashi Y",
+      "Reyna MA",
+      "Clifford GD"
+    ],
+    "abstract": "Analyzes 41 submissions to PhysioNet Challenge 2026 predicting cognitive impairment 1-6 years after PSG. Classical ML + custom neural networks achieved highest AC-AUROC (0.70 vs 0.61-0.65). Custom representation learning strongest positive association; frozen foundation models showed no detectable association.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255354/",
+    "pdf_url": "",
+    "published": "2026-12-17",
+    "updated": "2026-12-30",
+    "journal": "ArXiv",
+    "tags": [
+      "PhysioNet Challenge",
+      "cognitive impairment",
+      "sleep studies",
+      "PSG",
+      "benchmark",
+      "clinical AI"
+    ],
+    "relevance": "medium",
+    "key_findings": "Classical ML + custom neural networks outperformed foundation models for cognitive impairment screening from PSG. Best AC-AUROC below 0.75.",
+    "tools_evaluated": [
+      "41 PhysioNet Challenge submissions"
+    ],
+    "scale": "41 submissions, 5-class architectural taxonomy",
+    "status": "preprint",
+    "pmid": "43255354"
+  },
+  {
+    "id": "pmid:43253524",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Colposcopy-Based Cervical Precancer Management: Large Language Models Versus Obstetricians and Gynecologists.",
+    "authors": [
+      "Bulat Cim H",
+      "Donmez NH",
+      "Altug Inan M",
+      "Satir Ozel C",
+      "Ar N",
+      "Turgut A"
+    ],
+    "abstract": "Compares LLMs vs 161 OB/GYN clinicians on 10 colposcopy vignettes for CIN management. LLMs achieved higher mean accuracy (8.4±0.8 vs 6.4±1.6). Clinicians tended toward overtriage. LLMs showed high internal consistency but model/scenario variability.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253524/",
+    "pdf_url": "",
+    "published": "2026-12-25",
+    "updated": "2026-12-30",
+    "journal": "Journal of Lower Genital Tract Disease",
+    "tags": [
+      "LLM",
+      "colposcopy",
+      "cervical precancer",
+      "benchmark",
+      "guideline concordance",
+      "clinical decision support"
+    ],
+    "relevance": "medium",
+    "key_findings": "LLMs outperformed 161 OB/GYN clinicians on guideline-concordant colposcopy management (8.4 vs 6.4 mean accuracy), but with model/scenario variability.",
+    "tools_evaluated": [
+      "multiple LLM configurations"
+    ],
+    "scale": "10 vignettes, 161 clinicians",
+    "status": "published",
+    "pmid": "43253524"
+  },
+  {
+    "id": "pmid:43251610",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Balancing Clinical Accuracy, Readability, and Understandability of Artificial Intelligence-Generated Breastfeeding Information for Parents and Caretakers of Preterm Infants.",
+    "authors": [
+      "Serce Pehlevan O",
+      "Yildiz Silahli N",
+      "Livaoglu Say B",
+      "Dönmez T"
+    ],
+    "abstract": "Evaluates AI-generated breastfeeding information for clinical accuracy, readability, and understandability for parents of preterm infants.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251610/",
+    "pdf_url": "",
+    "published": "2026-12-28",
+    "updated": "2026-12-29",
+    "journal": "Breastfeeding Medicine",
+    "tags": [
+      "AI",
+      "breastfeeding",
+      "clinical accuracy",
+      "readability",
+      "evaluation"
+    ],
+    "relevance": "low",
+    "key_findings": "Evaluates the balance of clinical accuracy, readability, and understandability of AI-generated breastfeeding information.",
+    "tools_evaluated": [],
+    "scale": "",
+    "status": "published",
+    "pmid": "43251610"
   }
 ]

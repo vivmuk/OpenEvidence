@@ -29746,5 +29746,634 @@
     "scale": "",
     "status": "published",
     "pmid": "43106913"
+  },
+  {
+    "id": "arxiv:2612.43744",
+    "source": "arxiv",
+    "type": "benchmark",
+    "title": "Healing Without Forgetting: Uncovering and Mitigating Catastrophic Forgetting in Multilingual and Low Resource Medical Language Models",
+    "authors": [
+      "Adrián Sánchez-Freire",
+      "Mikel Idoyaga",
+      "Maitane Urruela",
+      "Ane G. Domingo-Aldama",
+      "Iker De la Iglesia",
+      "Ander Barrena"
+    ],
+    "abstract": "Introduces Med2DBench, a two-dimensional evaluation framework for medical LLMs combining adversarial MCQA and a Medical Arena. Proposes instruction-following gap (IFgap) and Catastrophic Forgetting Degradation (CFD) metrics. Develops Qwen-3.5-based multilingual medical LLMs (4B and 27B) achieving SOTA across medical Basque, English, Spanish, and Chinese while preserving instruction-following capabilities.",
+    "url": "https://arxiv.org/abs/2612.43744",
+    "pdf_url": "https://arxiv.org/pdf/2612.43744",
+    "published": "2026-12-27",
+    "updated": "2026-12-27",
+    "journal": "arXiv preprint",
+    "tags": [
+      "medical LLM",
+      "benchmark",
+      "Med2DBench",
+      "catastrophic forgetting",
+      "multilingual",
+      "MCQA"
+    ],
+    "relevance": "high",
+    "key_findings": "Relaxed MCQA accuracy hides large differences between models; medical adaptation risks catastrophic forgetting. Continued pretraining with general instructions and model merging preserves instruction-following. New Qwen-3.5-based medical LLMs achieve SOTA across 4 languages.",
+    "tools_evaluated": [
+      "Qwen-3.5 4B",
+      "Qwen-3.5 27B"
+    ],
+    "scale": "Multiple medical datasets across 4 languages",
+    "status": "preprint",
+    "arxiv_id": "2612.43744"
+  },
+  {
+    "id": "pmid:43255843",
+    "source": "pubmed",
+    "type": "study",
+    "title": "A dual terminology gap in digital health: Definitional practice and vocabulary coverage across telemedicine and clinical AI in primary care.",
+    "authors": [
+      "Stummer FO",
+      "Noll R",
+      "Müller A",
+      "Thulesius H",
+      "Schaaf J",
+      "Frese T"
+    ],
+    "abstract": "Measures terminology gaps in telemedicine and clinical AI across European primary care. Finds 79.3% of clinical-AI terms lack definitions at first use, SNOMED CT has no concept for AI/ML, and 6 terms have no representation in either SNOMED CT or MeSH.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255843/",
+    "pdf_url": "",
+    "published": "2026-12-18",
+    "updated": "2026-12-30",
+    "journal": "Digital Health",
+    "tags": [
+      "clinical AI",
+      "terminology",
+      "SNOMED CT",
+      "MeSH",
+      "primary care"
+    ],
+    "relevance": "medium",
+    "key_findings": "Dual terminology gap exists for clinical AI: 79.3% of terms undefined at first use, SNOMED CT has no concept for AI/ML.",
+    "tools_evaluated": [],
+    "scale": "45 clinical-AI terms from 2023-2026 literature",
+    "status": "published",
+    "pmid": "43255843"
+  },
+  {
+    "id": "pmid:43255842",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Operationalizing eight-dimensional patient-safety risk scoring at scale: A multi-model large language model reliability study.",
+    "authors": [
+      "Lin HM",
+      "Lyu J",
+      "Wang IL"
+    ],
+    "abstract": "Extends 3D FMEA to 8-dimensional patient-safety risk framework with multi-model LLM extraction pipeline (GPT-5.4, Gemini 3.1 Pro, Grok-4.1 Fast). Seven of eight dimensions reached Fair or better reliability (ICC 0.53-0.83). Variance-constrained integer program provides reproducible tie-breaking for prioritization.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255842/",
+    "pdf_url": "",
+    "published": "2026-12-17",
+    "updated": "2026-12-30",
+    "journal": "Digital Health",
+    "tags": [
+      "patient safety",
+      "risk scoring",
+      "LLM",
+      "FMEA",
+      "multi-model",
+      "reliability"
+    ],
+    "relevance": "medium",
+    "key_findings": "Three LLM families produced reproducible scores on most dimensions (ICC 0.53-0.83), but agreement reflects reproducibility not clinical correctness.",
+    "tools_evaluated": [
+      "GPT-5.4",
+      "Gemini 3.1 Pro",
+      "Grok-4.1 Fast"
+    ],
+    "scale": "213 synthetic + 196 authentic patient-safety narratives",
+    "status": "published",
+    "pmid": "43255842"
+  },
+  {
+    "id": "pmid:43255531",
+    "source": "pubmed",
+    "type": "study",
+    "title": "Interpretable machine learning for identifying isolated viral infection and supporting antibiotic reassessment in fever-clinic patients with acute respiratory infection.",
+    "authors": [
+      "Niu B",
+      "Wang R",
+      "Wang Y",
+      "Wang Y",
+      "Zhang C",
+      "Ren J",
+      "Zhang L"
+    ],
+    "abstract": "Develops interpretable ML framework for distinguishing isolated viral infection in ARI patients. Model 3 (clinical+lab+imaging) achieved AUC 0.833. 74% of isolated viral infection patients received antibiotics, highlighting antimicrobial stewardship potential.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255531/",
+    "pdf_url": "",
+    "published": "2026-12-15",
+    "updated": "2026-12-30",
+    "journal": "Frontiers in Medicine",
+    "tags": [
+      "interpretable ML",
+      "viral infection",
+      "antibiotic stewardship",
+      "clinical decision support",
+      "ARI"
+    ],
+    "relevance": "medium",
+    "key_findings": "Model 3 achieved AUC 0.833 for isolated viral infection; 74% of these patients received antibiotics, supporting stewardship interventions.",
+    "tools_evaluated": [],
+    "scale": "174 fever-clinic patients",
+    "status": "published",
+    "pmid": "43255531"
+  },
+  {
+    "id": "pmid:43255354",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026.",
+    "authors": [
+      "Velez XA",
+      "Weigle A",
+      "Li Q",
+      "Koscova Z",
+      "Sun H",
+      "Wen S",
+      "Katwa U",
+      "Thomas R",
+      "Hwang D",
+      "Trotti LM",
+      "Mignot E",
+      "Sameni R",
+      "Nasiri S",
+      "Westover MB",
+      "Kiarashi Y",
+      "Reyna MA",
+      "Clifford GD"
+    ],
+    "abstract": "Analyzes 41 submissions to PhysioNet Challenge 2026 predicting cognitive impairment 1-6 years after PSG. Classical ML + custom neural networks achieved highest AC-AUROC (0.70 vs 0.61-0.65). Custom representation learning strongest positive association; frozen foundation models showed no detectable association.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255354/",
+    "pdf_url": "",
+    "published": "2026-12-17",
+    "updated": "2026-12-30",
+    "journal": "ArXiv",
+    "tags": [
+      "PhysioNet Challenge",
+      "cognitive impairment",
+      "sleep studies",
+      "PSG",
+      "benchmark",
+      "clinical AI"
+    ],
+    "relevance": "medium",
+    "key_findings": "Classical ML + custom neural networks outperformed foundation models for cognitive impairment screening from PSG. Best AC-AUROC below 0.75.",
+    "tools_evaluated": [
+      "41 PhysioNet Challenge submissions"
+    ],
+    "scale": "41 submissions, 5-class architectural taxonomy",
+    "status": "preprint",
+    "pmid": "43255354"
+  },
+  {
+    "id": "pmid:43254580",
+    "source": "pubmed",
+    "type": "study",
+    "title": "Clinician perspectives on point-of-care biomarkers and artificial intelligence for mild traumatic brain injury in UK emergency departments: a reflexive thematic analysis.",
+    "authors": [
+      "Smith BG",
+      "Hobbs L",
+      "Kohler K",
+      "Forsyth F",
+      "Lecky F",
+      "Bashford T",
+      "Newcombe V"
+    ],
+    "abstract": "13 interviews with ED clinicians on mTBI management and AI/biomarker CDSTs. Four themes: CT as imperfect basis, diagnostic uncertainty, resource pressures, cautiously open to AI with evidence and guideline endorsement. Barriers include costs, training, reliability concerns.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254580/",
+    "pdf_url": "",
+    "published": "2026-12-29",
+    "updated": "2026-12-30",
+    "journal": "Emergency Medicine Journal",
+    "tags": [
+      "clinician perspectives",
+      "AI",
+      "mTBI",
+      "emergency medicine",
+      "clinical decision support"
+    ],
+    "relevance": "medium",
+    "key_findings": "Clinicians cautiously open to AI/biomarker tools for mTBI triage; barriers include costs, training, reliability, and workflow integration concerns.",
+    "tools_evaluated": [],
+    "scale": "13 clinician interviews",
+    "status": "published",
+    "pmid": "43254580"
+  },
+  {
+    "id": "pmid:43254568",
+    "source": "pubmed",
+    "type": "commentary",
+    "title": "Beyond automation bias: large language model-specific risks to clinical reasoning in emergency medicine.",
+    "authors": [
+      "Paslı S",
+      "Ayar Ş"
+    ],
+    "abstract": "Proposes three LLM-specific risk mechanisms: verification atrophy, pseudo-empathy displacement, and prompt-anchored reasoning. Stratifies EM LLM use cases by deskilling and dehumanisation risk. Proposes independent-then-compare protocol for LLM-assisted reasoning.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254568/",
+    "pdf_url": "",
+    "published": "2026-12-29",
+    "updated": "2026-12-30",
+    "journal": "Emergency Medicine Journal",
+    "tags": [
+      "LLM",
+      "automation bias",
+      "clinical reasoning",
+      "emergency medicine",
+      "safety"
+    ],
+    "relevance": "high",
+    "key_findings": "LLMs pose distinct risks beyond classical automation bias: verification atrophy, pseudo-empathy displacement, prompt-anchored reasoning. Proposes independent-then-compare governance protocol.",
+    "tools_evaluated": [],
+    "scale": "",
+    "status": "published",
+    "pmid": "43254568"
+  },
+  {
+    "id": "pmid:43254435",
+    "source": "pubmed",
+    "type": "review",
+    "title": "Advancing Out-of-Hospital Cardiac Arrest Care: Integrating Artificial Intelligence Into the Delivery and Management of Extracorporeal Cardiopulmonary Resuscitation.",
+    "authors": [
+      "Sebastian PS",
+      "Benjamin Leung KH",
+      "Felix A",
+      "Gandhi M",
+      "Jaeger Mountain A",
+      "Sadeghi A",
+      "Catsulis S",
+      "Giannakis G",
+      "Yannopoulos D",
+      "Gottula A"
+    ],
+    "abstract": "Narrative review of AI applications across ECPR pathway: earlier recognition, smart defibrillators, resource allocation, intra-arrest resuscitation, cannulation assistance, and post-arrest ECMO management. Highlights ML, closed-loop control, and remote clinical decision support.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254435/",
+    "pdf_url": "",
+    "published": "2026-12-29",
+    "updated": "2026-12-30",
+    "journal": "Air Medical Journal",
+    "tags": [
+      "AI",
+      "ECPR",
+      "cardiac arrest",
+      "clinical decision support",
+      "review"
+    ],
+    "relevance": "low",
+    "key_findings": "AI may improve each stage of ECPR pathway; highlights ML, closed-loop control, intelligent resource allocation, and AI-assisted cannulation.",
+    "tools_evaluated": [],
+    "scale": "",
+    "status": "published",
+    "pmid": "43254435"
+  },
+  {
+    "id": "pmid:43254210",
+    "source": "pubmed",
+    "type": "study",
+    "title": "Endoscopy Report Large Language Model Phenotyping May Outperform Diagnosis Codes for Acute Variceal Hemorrhage.",
+    "authors": [
+      "Chung S",
+      "Ghazi R",
+      "Rajashekar N",
+      "Kim R",
+      "Laine L"
+    ],
+    "abstract": "Compares LLM classifier with ICD-10 for acute variceal hemorrhage (AVH). LLM sensitivity 89.6% and PPV 87.4% vs ICD 78.5% and 67.6%. LLM phenotyping showed higher PPV and less distortion of treatment estimates.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254210/",
+    "pdf_url": "",
+    "published": "2026-12-29",
+    "updated": "2026-12-30",
+    "journal": "Clinical Gastroenterology and Hepatology",
+    "tags": [
+      "LLM",
+      "phenotyping",
+      "ICD-10",
+      "variceal hemorrhage",
+      "endoscopy",
+      "clinical AI"
+    ],
+    "relevance": "medium",
+    "key_findings": "LLM phenotyping showed higher PPV (87.4% vs 67.6%) and less treatment estimate distortion than ICD-10 for AVH.",
+    "tools_evaluated": [
+      "LLM classifier",
+      "ICD-10"
+    ],
+    "scale": "12,030 GI bleeding encounters (Yale) + 3,273 (Emory)",
+    "status": "published",
+    "pmid": "43254210"
+  },
+  {
+    "id": "pmid:43253823",
+    "source": "pubmed",
+    "type": "study",
+    "title": "TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in clinical decision support system.",
+    "authors": [
+      "Mannocci L",
+      "Naretto F",
+      "Monreale A"
+    ],
+    "abstract": "Proposes TRIAGE framework combining traditional ML with LLM-based RAG for clinical decision support. Selector abstains when evidence insufficient. Traditional ML achieves better F1 (0.673 vs 0.476) than LLM/RAG enhancers on 5 healthcare datasets.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253823/",
+    "pdf_url": "",
+    "published": "2026-12-26",
+    "updated": "2026-12-30",
+    "journal": "Artificial Intelligence in Medicine",
+    "tags": [
+      "RAG",
+      "clinical decision support",
+      "explainability",
+      "abstention",
+      "LLM",
+      "framework"
+    ],
+    "relevance": "high",
+    "key_findings": "Traditional ML outperforms LLM/RAG-based enhancers for clinical predictions (F1 0.673 vs 0.476). Selector regulates component contribution based on evidence sufficiency.",
+    "tools_evaluated": [],
+    "scale": "5 healthcare classification datasets",
+    "status": "published",
+    "pmid": "43253823"
+  },
+  {
+    "id": "pmid:43253524",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Colposcopy-Based Cervical Precancer Management: Large Language Models Versus Obstetricians and Gynecologists.",
+    "authors": [
+      "Bulat Cim H",
+      "Donmez NH",
+      "Altug Inan M",
+      "Satir Ozel C",
+      "Ar N",
+      "Turgut A"
+    ],
+    "abstract": "Compares LLMs vs 161 OB/GYN clinicians on 10 colposcopy vignettes for CIN management. LLMs achieved higher mean accuracy (8.4±0.8 vs 6.4±1.6). Clinicians tended toward overtriage. LLMs showed high internal consistency but model/scenario variability.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253524/",
+    "pdf_url": "",
+    "published": "2026-12-25",
+    "updated": "2026-12-30",
+    "journal": "Journal of Lower Genital Tract Disease",
+    "tags": [
+      "LLM",
+      "colposcopy",
+      "cervical precancer",
+      "benchmark",
+      "guideline concordance",
+      "clinical decision support"
+    ],
+    "relevance": "medium",
+    "key_findings": "LLMs outperformed 161 OB/GYN clinicians on guideline-concordant colposcopy management (8.4 vs 6.4 mean accuracy), but with model/scenario variability.",
+    "tools_evaluated": [
+      "multiple LLM configurations"
+    ],
+    "scale": "10 vignettes, 161 clinicians",
+    "status": "published",
+    "pmid": "43253524"
+  },
+  {
+    "id": "pmid:43253196",
+    "source": "pubmed",
+    "type": "study",
+    "title": "General-Purpose Large Language Models for Mental Health Support: Mixed Methods Analysis of Online Discussions.",
+    "authors": [
+      "Mirzaei T",
+      "Esmaeilzadeh P"
+    ],
+    "abstract": "Mixed methods analysis of 3,142 Reddit posts on general-purpose LLM use for mental health. 12-topic LDA solution across 4 domains. Most frequent theme: Therapy and Professional Support Seeking. Benefits: availability, anonymity, nonjudgmental. Concerns: accuracy, personalization, complex conditions.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253196/",
+    "pdf_url": "",
+    "published": "2026-12-29",
+    "updated": "2026-12-30",
+    "journal": "Journal of Medical Internet Research",
+    "tags": [
+      "LLM",
+      "mental health",
+      "ChatGPT",
+      "mixed methods",
+      "online communities"
+    ],
+    "relevance": "low",
+    "key_findings": "General-purpose LLMs used as supplements or alternatives to professional mental health care; concerns about accuracy, personalization, and complex conditions.",
+    "tools_evaluated": [
+      "ChatGPT"
+    ],
+    "scale": "3,142 Reddit posts",
+    "status": "published",
+    "pmid": "43253196"
+  },
+  {
+    "id": "pmid:43253045",
+    "source": "pubmed",
+    "type": "study",
+    "title": "Transforming Mental Health and Substance Use Disorder Screening and Management in India via a Clinical Decision Support System: Implementation Study.",
+    "authors": [
+      "Verma P",
+      "Balhara YPS",
+      "Dahiya N",
+      "Grover A",
+      "Chauhan AP",
+      "Ghosh A",
+      "Jamir L",
+      "Majumdar A",
+      "Ruben JP",
+      "Parmar A",
+      "Kumar N",
+      "Jaiswal V",
+      "Kulshrestha S",
+      "Jain G",
+      "Singh G",
+      "Das R",
+      "Prasad D",
+      "Goud Bhooma R",
+      "Mohapatra D",
+      "Parmar C",
+      "Philip S",
+      "Pillai RR",
+      "Sarkar S",
+      "Sutar RF"
+    ],
+    "abstract": "ICMR-MINDS mobile CDSS for mental health and substance use disorders across 7 Indian states. 541 health workers, 165,205 entries for 156,919 patients. Role-specific workflows for ASHAs, CHOs, MOs, psychiatrists. 24,361 MSUD entries with 54.2% referrals.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253045/",
+    "pdf_url": "",
+    "published": "2026-12-29",
+    "updated": "2026-12-30",
+    "journal": "JMIR Mental Health",
+    "tags": [
+      "CDSS",
+      "mental health",
+      "substance use disorder",
+      "implementation study",
+      "India",
+      "task shifting"
+    ],
+    "relevance": "medium",
+    "key_findings": "Mobile CDSS successfully implemented across 7 Indian states; 541 health workers, 165,205 patient entries, 24,361 MSUD entries with 54.2% referrals.",
+    "tools_evaluated": [
+      "ICMR-MINDS CDSS"
+    ],
+    "scale": "541 health workers, 156,919 patients across 7 states",
+    "status": "published",
+    "pmid": "43253045"
+  },
+  {
+    "id": "pmid:43252739",
+    "source": "pubmed",
+    "type": "review",
+    "title": "Validation, Comparability, and Vigilance: A Staged Framework for Clinical AI Evidence and Evaluation.",
+    "authors": [
+      "Dinc R",
+      "Ardic N"
+    ],
+    "abstract": "Proposes Validation-Comparability-Vigilance (VCV) framework for clinical AI evidence lifecycle. Progression between stages depends on explicit transition criteria. Uses Epic Sepsis Model and IBM Watson for Oncology as illustrative cases.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43252739/",
+    "pdf_url": "",
+    "published": "2026-12-23",
+    "updated": "2026-12-30",
+    "journal": "British Journal of Hospital Medicine",
+    "tags": [
+      "clinical AI",
+      "evaluation framework",
+      "validation",
+      "post-deployment",
+      "VCV"
+    ],
+    "relevance": "medium",
+    "key_findings": "VCV framework links validation, comparative evaluation, and post-deployment monitoring as interconnected stages with explicit transition criteria.",
+    "tools_evaluated": [
+      "Epic Sepsis Model",
+      "IBM Watson for Oncology"
+    ],
+    "scale": "",
+    "status": "published",
+    "pmid": "43252739"
+  },
+  {
+    "id": "pmid:43252440",
+    "source": "pubmed",
+    "type": "study",
+    "title": "LLM and blockchain-based solution for superior clinical decision support systems.",
+    "authors": [
+      "Islayem R",
+      "Musamih A",
+      "Salah K",
+      "Ellaham S",
+      "Alhindawi N",
+      "Jayaraman R"
+    ],
+    "abstract": "Proposes combining LLMs with blockchain for clinical decision support. Addresses data integrity, traceability, and trust in CDSS through decentralized architecture.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43252440/",
+    "pdf_url": "",
+    "published": "2026-12-29",
+    "updated": "2026-12-30",
+    "journal": "Informatics for Health & Social Care",
+    "tags": [
+      "LLM",
+      "blockchain",
+      "clinical decision support",
+      "CDSS"
+    ],
+    "relevance": "low",
+    "key_findings": "Combines LLMs with blockchain for enhanced CDSS trust, data integrity, and traceability.",
+    "tools_evaluated": [],
+    "scale": "",
+    "status": "published",
+    "pmid": "43252440"
+  },
+  {
+    "id": "pmid:43252123",
+    "source": "pubmed",
+    "type": "study",
+    "title": "Surgical Alignment in Knowledge Graph Training for Clinical Diagnosis with Large Language Models.",
+    "authors": [
+      "Khatwani S",
+      "Cheng H",
+      "Afshar M",
+      "Dligach D",
+      "Gao Y"
+    ],
+    "abstract": "Trains knowledge graphs for clinical diagnosis with LLMs using surgical alignment. Published in Findings of ACL EMNLP 2026.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43252123/",
+    "pdf_url": "",
+    "published": "2026-12-29",
+    "updated": "2026-12-30",
+    "journal": "Findings of ACL EMNLP",
+    "tags": [
+      "knowledge graph",
+      "LLM",
+      "clinical diagnosis",
+      "surgical alignment"
+    ],
+    "relevance": "medium",
+    "key_findings": "Surgical alignment in knowledge graph training improves LLM clinical diagnosis capabilities.",
+    "tools_evaluated": [],
+    "scale": "",
+    "status": "published",
+    "pmid": "43252123"
+  },
+  {
+    "id": "pmid:43251634",
+    "source": "pubmed",
+    "type": "review",
+    "title": "Human-Artificial Intelligence Collaboration in Psychiatric and Mental Health Nursing: Nursing Roles, Clinical Accountability, and Person-Centred Care-A Scoping Review.",
+    "authors": [
+      "Al-Qadimi FYH",
+      "Badawy W"
+    ],
+    "abstract": "Scoping review of human-AI collaboration in psychiatric/mental health nursing. Examines nursing roles, clinical accountability, and person-centred care in AI-assisted practice.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251634/",
+    "pdf_url": "",
+    "published": "2026-12-14",
+    "updated": "2026-12-29",
+    "journal": "Journal of Nursing Scholarship",
+    "tags": [
+      "AI",
+      "psychiatric nursing",
+      "mental health",
+      "human-AI collaboration",
+      "scoping review"
+    ],
+    "relevance": "low",
+    "key_findings": "Examines nursing roles, clinical accountability, and person-centred care in AI-assisted psychiatric nursing practice.",
+    "tools_evaluated": [],
+    "scale": "",
+    "status": "published",
+    "pmid": "43251634"
+  },
+  {
+    "id": "pmid:43251610",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Balancing Clinical Accuracy, Readability, and Understandability of Artificial Intelligence-Generated Breastfeeding Information for Parents and Caretakers of Preterm Infants.",
+    "authors": [
+      "Serce Pehlevan O",
+      "Yildiz Silahli N",
+      "Livaoglu Say B",
+      "Dönmez T"
+    ],
+    "abstract": "Evaluates AI-generated breastfeeding information for clinical accuracy, readability, and understandability for parents of preterm infants.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251610/",
+    "pdf_url": "",
+    "published": "2026-12-28",
+    "updated": "2026-12-29",
+    "journal": "Breastfeeding Medicine",
+    "tags": [
+      "AI",
+      "breastfeeding",
+      "clinical accuracy",
+      "readability",
+      "evaluation"
+    ],
+    "relevance": "low",
+    "key_findings": "Evaluates the balance of clinical accuracy, readability, and understandability of AI-generated breastfeeding information.",
+    "tools_evaluated": [],
+    "scale": "",
+    "status": "published",
+    "pmid": "43251610"
   }
 ]
