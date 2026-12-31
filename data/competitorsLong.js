@@ -1802,5 +1802,22 @@ var competitorsLongData = [
   "investors": "N/A",
   "comparison": "Undisclosed",
   "url": "Undisclosed"
+ },
+ {
+  "company": "Amorphous",
+  "founded": "2026",
+  "hq": "Oxford, UK",
+  "type": "Private",
+  "focus": "AI-driven clinical analytics for healthcare systems",
+  "keyProduct": "Amorphous",
+  "launchDate": "2026-12-28",
+  "revenue": "N/A",
+  "valuation": "N/A",
+  "physicians": "N/A",
+  "healthSystems": "N/A",
+  "funding": "$2.3M",
+  "investors": "Specialist VC; Calm/Storm Ventures",
+  "comparison": "Early-stage clinical analytics AI for health systems vs OpenEvidence evidence search.",
+  "url": "https://www.finsmes.com/2026/12/amorphous-raises-2-3m-in-pre-seed-funding-2.html"
  }
 ];

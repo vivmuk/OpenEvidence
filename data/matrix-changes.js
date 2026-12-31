@@ -6,13 +6,77 @@ var matrixChangesData = {
  "baselineWeek": "2026-W52",
  "baselineDate": "2026-12-25",
  "statusChangeCount": 0,
- "newPlatformCount": 2,
+ "newPlatformCount": 3,
  "newPlatforms": [
+  "Amorphous",
   "Solavia Decision Suite",
   "Eviplex (FOMF)"
  ],
- "changeCount": 18,
+ "changeCount": 27,
  "changes": [
+  {
+   "platform": "Amorphous",
+   "region": "us",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Amorphous",
+   "region": "eu",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Amorphous",
+   "region": "uk",
+   "from": null,
+   "to": "partial",
+   "kind": "added"
+  },
+  {
+   "platform": "Amorphous",
+   "region": "cn",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Amorphous",
+   "region": "in",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Amorphous",
+   "region": "jp",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Amorphous",
+   "region": "sea",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Amorphous",
+   "region": "latam",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
+  {
+   "platform": "Amorphous",
+   "region": "mea",
+   "from": null,
+   "to": "no",
+   "kind": "added"
+  },
   {
    "platform": "Solavia Decision Suite",
    "region": "us",

@@ -13044,6 +13044,17 @@
    "week": "2026-W53",
    "date": "2026-12-31",
    "state": {
+    "Amorphous": {
+     "us": "no",
+     "eu": "no",
+     "uk": "partial",
+     "cn": "no",
+     "in": "no",
+     "jp": "no",
+     "sea": "no",
+     "latam": "no",
+     "mea": "no"
+    },
     "Medinous MedJini": {
      "us": "no",
      "eu": "no",
