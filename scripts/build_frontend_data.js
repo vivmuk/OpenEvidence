@@ -265,6 +265,10 @@ function buildScoreboard(benchmarks, research) {
     // mentioning OpenEvidence is not a result, and counting those inflated
     // the "mixed" bucket to 50 of 58.
     if (!COMPARATIVE.test(blob)) continue;
+    // Attitude/adoption surveys describe what clinicians say, not head-to-head
+    // results. They mention tools and comparison words but belong in research,
+    // not in the competitive standing tally.
+    if (/survey/i.test(b.type || '')) continue;
     const pos = positionOf(blob);
     if (!pos) continue;
     rows.push({

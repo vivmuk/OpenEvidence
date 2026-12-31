@@ -12139,7 +12139,7 @@
     "url": "https://www.nature.com/articles/s41746-026-03077-4",
     "pdf_url": "",
     "doi": "10.1038/s41746-026-03077-4",
-    "published": "2026",
+    "published": "2026-08-12",
     "updated": "2026-10-18",
     "journal": "npj Digital Medicine",
     "volume": "",
@@ -12164,7 +12164,8 @@
       "general-purpose LLMs"
     ],
     "scale": "11 studies (systematic review)",
-    "status": "published"
+    "status": "published",
+    "pubdate": "2026-08-12"
   },
   {
     "id": "arxiv:2610.23721",
@@ -13592,7 +13593,7 @@
       "Aronoff N",
       "Mueller L"
     ],
-    "abstract": "We explored which point of care (POC) resources medical residents at the University at Buffalo use in clinical settings. Thirty-nine residents (8.8%) completed the survey. Nearly 90% of respondents reported that they frequently use UpToDate, followed by 59.0% that use OpenEvidence, and 43.6% that use MDCalc. The residents we surveyed were inclined to recommend similar resources to medical students. Results highlight the continued popularity of UpToDate among medical trainees but also suggest that residents frequently use OpenEvidence in clinical settings.",
+    "abstract": "Eight-question survey (June 2025, ~445 residents emailed across 11 residency programs at University at Buffalo; 39 completed, 8.8%). 35/39 (~90%) reported frequent use of UpToDate, 23 (59.0%) used OpenEvidence, 17 (43.6%) used MDCalc. Residents were inclined to recommend similar resources to students and most often heard about new resources from other residents and attendings, social media/podcasts, grand rounds and conferences.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42889761/",
     "pdf_url": null,
     "published": "2026-10-01",
@@ -13606,8 +13607,8 @@
       "resident survey",
       "point of care"
     ],
-    "relevance": "medium",
-    "key_findings": "90% of residents use UpToDate, 59% use OpenEvidence, 43.6% use MDCalc. OpenEvidence has significant adoption among medical trainees but UpToDate remains dominant.",
+    "relevance": "high",
+    "key_findings": "39 Buffalo residents (8.8% response): UpToDate 90%, OpenEvidence 59%, MDCalc 43.6% frequent use. Small self-selected sample; point-of-care resource use among trainees.",
     "tools_evaluated": [
       "UpToDate",
       "OpenEvidence",
@@ -24882,7 +24883,7 @@
   {
     "id": "pmid:43165806",
     "source": "pubmed",
-    "type": "research",
+    "type": "adoption_survey",
     "title": "Use of Large Language Models by Clinicians in the Department of Medicine at a Large Academic Medical Center: Cross-Sectional Survey.",
     "authors": [
       "Borgonovo F",
@@ -24893,7 +24894,7 @@
       "Kashiwagi DT",
       "Berbari EF"
     ],
-    "abstract": "Cross-sectional survey of LLM use by clinicians in a large academic medical center's Department of Medicine, examining adoption patterns and use cases.",
+    "abstract": "Cross-sectional survey (Dec 16 2025 - Feb 1 2026) of attendings, NPs/PAs, residents and fellows in the Department of Medicine at Mayo Clinic Rochester. Of 2186 invited clinicians, 254 (11.6%) responded; 92.1% completed. Among respondents 97.6% were aware of LLMs and 92.3% had used one clinically; among users 46.4% reported daily use and 88.3% at least weekly. OpenEvidence was the most frequently reported clinical tool (187/227, 82.4%); ChatGPT led administrative tasks (84/218, 38.5%). Top reason for clinical use: rapid access to evidence-based answers (174/220, 79.1%); use more common outpatient (75.9%) than inpatient (54.5%). 91.8% agreed LLM use was ethically appropriate and 79.5% considered outputs reliable, but only 53.0% were confident entered data was secure and 55.3% always or often verified outputs. Compared with traditional tools, 58.4% rated their most-used LLM better than UpToDate and 63.8% better than PubMed. Authors note low response rate and self-selection: findings describe respondents, not department-wide adoption.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43165806/",
     "pdf_url": "",
     "published": "2026-12-10",
@@ -24906,8 +24907,8 @@
       "adoption",
       "academic medical center"
     ],
-    "relevance": "medium",
-    "key_findings": "Cross-sectional survey of clinician LLM adoption at a large academic medical center.",
+    "relevance": "high",
+    "key_findings": "Mayo Clinic Dept of Medicine survey (254/2186 respondents, 11.6%): OpenEvidence was the most-reported clinical LLM (82.4%); 58.4% rated their top LLM better than UpToDate and 63.8% better than PubMed. Trust high (79.5% reliable; 91.8% ethical) but only 53% confident on data security and 55.3% consistently verify outputs. Self-reported attitudes, not observed usage.",
     "tools_evaluated": [
       "LLMs"
     ],

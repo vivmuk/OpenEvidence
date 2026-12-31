@@ -2,10 +2,10 @@
 // Head-to-head standing derived from evaluation studies.
 var scoreboardData = {
  "generated": "2026-12-31",
- "total": 59,
+ "total": 58,
  "tally": {
   "oe": 5,
-  "mixed": 49,
+  "mixed": 48,
   "competitor": 5
  },
  "rows": [
@@ -327,6 +327,19 @@ var scoreboardData = {
    "finding": "OpenEvidence served as the AI evidence stream in a three-stream Augmented Evidence Review"
   },
   {
+   "title": "OpenEvidence clinical question-answering platform: systematic review of early evaluations.",
+   "journal": "npj Digital Medicine",
+   "published": "2026-08-12",
+   "tools": [
+    "OpenEvidence",
+    "general-purpose LLMs"
+   ],
+   "position": "mixed",
+   "confidence": "confirmed",
+   "url": "https://www.nature.com/articles/s41746-026-03077-4",
+   "finding": "Eleven studies included. OpenEvidence generated clinically relevant, evidence-supported responses with lower fabricated citation rates than general-purpose LLMs. First systematic review of OpenEvidence evaluations."
+  },
+  {
    "title": "Concordance of ChatGPT, Gemini, Claude, and OpenEvidence with the 2024 AAOS guidelines on acute isolated meniscal pathology.",
    "journal": "The Knee",
    "published": "2026-08-01",
@@ -541,16 +554,6 @@ var scoreboardData = {
    "confidence": "reported",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42203638/",
    "finding": "OpenEvidence total CLEAR 17.82/25 (\"average\" tier) — highest of 5 AI chatbots tested"
-  },
-  {
-   "title": "Large Language Model Hallucinations in Spine Surgery: A Comparative Analysis of Clinician vs Patient-Level Prompts",
-   "journal": "Neurosurg Pract",
-   "published": "2026-06-01",
-   "tools": "ChatGPT, Gemini, Claude, Microsoft Copilot, OpenEvidence",
-   "position": "mixed",
-   "confidence": "reported",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42232526/",
-   "finding": "Five LLMs evaluated: ChatGPT, Gemini, Claude, Microsoft Copilot, OpenEvidence"
   }
  ]
 };
