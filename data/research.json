@@ -30533,5 +30533,684 @@
     ],
     "scale": "clinical validation study",
     "status": "preprint"
+  },
+  {
+    "id": "arxiv:2612.48158",
+    "source": "arxiv",
+    "type": "study",
+    "title": "Detecting and Mitigating Confabulation in Long-Form Biomedical Summaries.",
+    "authors": [
+      "Simhi A",
+      "Haklay T",
+      "Verma V",
+      "Robarts D",
+      "Noy K",
+      "Khanna M",
+      "Hsueh PYS",
+      "Belinkov Y",
+      "Luuk H"
+    ],
+    "abstract": "LLMs paired with RAG are deployed to synthesize biomedical literature for drug development and clinical decision support. Confabulation taxonomy with mutually exclusive subtypes (injection of out-of-context entities, unsupported recombination). Automated faithfulness adjudication pipeline validated against 221 statements from 5 reviewers (83.6% concordance). Subtype-specific mitigation instructions significantly reduced unfaithful statements. Finds functional distinction between injection and recombination confabulation types.",
+    "url": "http://arxiv.org/abs/2612.48158v1",
+    "pdf_url": "http://arxiv.org/pdf/2612.48158v1",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "journal": "arXiv (Pfizer Open Source)",
+    "tags": [
+      "RAG",
+      "confabulation",
+      "faithfulness",
+      "biomedical summarization",
+      "clinical decision support",
+      "cs.CL"
+    ],
+    "relevance": "high",
+    "key_findings": "Confabulation taxonomy with injection vs recombination subtypes. 83.6% faithfulness agreement with human reviewers. Subtype-specific mitigation instructions outperform generic instructions. Verbose instructions increase unfaithful statements without improving per-statement quality.",
+    "tools_evaluated": [
+      "LLM with RAG"
+    ],
+    "scale": "1,403 gene-function queries, 221 statements validated",
+    "status": "preprint"
+  },
+  {
+    "id": "pmid:43259038",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Beyond benchmark performance: safety, complexity stratification and methodological comparability for clinical readiness of perioperative large language models.",
+    "authors": [
+      "de Rocquigny G",
+      "Dubost C",
+      "Boussen S",
+      "Jarrassier A"
+    ],
+    "abstract": "Proposes that clinical readiness of LLMs for perioperative decision support requires prespecified safety outcomes, complexity stratification, and methodological comparability. Favourable benchmark performance can be misleading as aggregate accuracy can conceal unsafe recommendations, average results obscure failures in high-risk patients, and apparent performance depends on reference standards and test populations.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259038/",
+    "pdf_url": "",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "journal": "British Journal of Anaesthesia",
+    "tags": [
+      "LLM",
+      "clinical readiness",
+      "benchmark",
+      "safety",
+      "perioperative",
+      "methodology"
+    ],
+    "relevance": "high",
+    "key_findings": "Benchmark performance is misleading for clinical readiness. Proposes three requirements: prespecified safety outcomes, complexity stratification, and methodological comparability. Limitations are distinct and cumulative.",
+    "tools_evaluated": [
+      "LLMs (general)"
+    ],
+    "scale": "framework/proposal",
+    "status": "published",
+    "pmid": "43259038",
+    "doi": "10.1016/j.bja.2026.11.026"
+  },
+  {
+    "id": "pmid:43258127",
+    "source": "pubmed",
+    "type": "study",
+    "title": "Evaluating the Use of an AI Ambient Scribe in a Swiss Psychiatric Clinic-Efficiency, Documentation Quality, and Therapeutic Alliance: Protocol for a Nonrandomized Controlled Trial.",
+    "authors": [
+      "Dobelsek M"
+    ],
+    "abstract": "Protocol for first controlled evaluation of an AI ambient scribe (AlpineAI Listener Tool) in routine psychiatric care. Nonrandomized controlled trial with staggered difference-in-differences design. Primary outcomes: documentation time, PDQI-9 quality, WAI-SR therapeutic alliance. 44 clinicians across 8 sites. Evaluates efficiency, documentation quality, and therapeutic relationship.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258127/",
+    "pdf_url": "",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "journal": "JMIR Research Protocols",
+    "tags": [
+      "AI ambient scribe",
+      "LLM",
+      "psychiatry",
+      "documentation",
+      "therapeutic alliance",
+      "clinical tool evaluation"
+    ],
+    "relevance": "medium",
+    "key_findings": "First controlled trial protocol of AI ambient scribe in psychiatry. Evaluates efficiency, documentation quality (PDQI-9), and therapeutic relationship (WAI-SR). 44 clinicians, 8 sites, staggered DiD design.",
+    "tools_evaluated": [
+      "AlpineAI Listener Tool"
+    ],
+    "scale": "44 clinicians, 8 sites",
+    "status": "protocol",
+    "pmid": "43258127",
+    "doi": "10.2196/111815"
+  },
+  {
+    "id": "pmid:43257538",
+    "source": "pubmed",
+    "type": "review",
+    "title": "HRS scientific statement on the use of artificial intelligence in the journey of a patient with atrial fibrillation.",
+    "authors": [
+      "Bilchick KC",
+      "Isakadze N",
+      "Vaseghi M",
+      "Rosenberg MA",
+      "Tereshchenko LG",
+      "Navara R",
+      "Armoundas A",
+      "Rogers AJ",
+      "Vaidya V",
+      "Andrade J",
+      "Pundi K",
+      "Lorvidhaya P",
+      "Ng FS",
+      "Khera R",
+      "Zado ES",
+      "Noseworthy P"
+    ],
+    "abstract": "Scientific statement presenting a patient-centered framework for AI integration across AF care continuum. Covers AI-enabled ECG analysis, wearable monitoring, LLM-based clinical documentation and patient communication, procedural planning, and AI-enabled registries. Addresses challenges of generalizability, interpretability, bias, privacy, and governance including agentic AI oversight.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257538/",
+    "pdf_url": "",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "journal": "Heart Rhythm",
+    "tags": [
+      "AI",
+      "atrial fibrillation",
+      "LLM",
+      "clinical documentation",
+      "scientific statement",
+      "agentic AI",
+      "governance"
+    ],
+    "relevance": "medium",
+    "key_findings": "Patient-centered AI framework for AF care. LLM-based tools for documentation and patient communication. AI-enabled registries for real-time safety evaluation. Highlights challenges: generalizability, bias, interpretability, governance of agentic AI.",
+    "tools_evaluated": [
+      "AI-enabled ECG",
+      "wearable devices",
+      "LLM-based documentation tools"
+    ],
+    "scale": "scientific statement",
+    "status": "published",
+    "pmid": "43257538",
+    "doi": "10.1016/j.hrthm.2026.09.003"
+  },
+  {
+    "id": "pmid:43257474",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Performance of ChatGPT and Gemini on the 2025 Israeli Orthopaedic In-Training Examination: Comparative Cross-Sectional Study.",
+    "authors": [
+      "Vinograd O",
+      "Avisar E",
+      "Essa A",
+      "Debi R",
+      "Tal O"
+    ],
+    "abstract": "Compared GPT-5.1 Thinking via ChatGPT and Gemini 3 Pro on 95 questions from 2025 Israeli OITE. Both models scored 71.6% (68/95). Accuracy 90.5% without images vs 56.6% with images. Image presence strongly associated with lower odds of correct answer (aOR 0.08-0.10). No significant paired accuracy difference between models.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257474/",
+    "pdf_url": "",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "journal": "JMIR Formative Research",
+    "tags": [
+      "ChatGPT",
+      "Gemini",
+      "GPT-5.1",
+      "orthopaedic",
+      "benchmark",
+      "medical knowledge test",
+      "image-dependent"
+    ],
+    "relevance": "medium",
+    "key_findings": "GPT-5.1 and Gemini 3 Pro tie at 71.6% on Israeli OITE. Image questions halve accuracy (56.6% vs 90.5%). Longer stems improve Gemini performance. Supports independent verification of LLM answers for exam prep.",
+    "tools_evaluated": [
+      "GPT-5.1 Thinking (ChatGPT)",
+      "Gemini 3 Pro"
+    ],
+    "scale": "95 questions",
+    "status": "published",
+    "pmid": "43257474",
+    "doi": "10.2196/99512"
+  },
+  {
+    "id": "pmid:43257228",
+    "source": "pubmed",
+    "type": "review",
+    "title": "Effectiveness of Digital Health Interventions in Diabetic Nephropathy: A Systematic Review and Meta-analysis with Public Health Implications.",
+    "authors": [
+      "Zhu L",
+      "Shabbir MA",
+      "Han J"
+    ],
+    "abstract": "Systematic review and meta-analysis of mHealth, telehealth, CDSSs, and AI/ML prediction models in diabetic nephropathy. 18 sources. mHealth decreased HbA1c (MD -0.48%) and systolic BP (MD -4.02 mmHg). CDSSs increased RAS inhibitor use (OR 1.38). AI/ML models for CKD progression: AUROC 0.88-0.967. Only 1 of 6 AI sources externally validated. Evidence certainty moderate to very low.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257228/",
+    "pdf_url": "",
+    "published": "2026-12-11",
+    "updated": "2026-12-30",
+    "journal": "Journal of Visualized Experiments",
+    "tags": [
+      "CDSS",
+      "AI/ML",
+      "diabetic nephropathy",
+      "systematic review",
+      "meta-analysis",
+      "clinical prediction"
+    ],
+    "relevance": "medium",
+    "key_findings": "CDSSs significantly increase RAS inhibitor use (OR 1.38). AI/ML CKD progression models achieve AUROC 0.88-0.967 but only 1/6 externally validated. mHealth improves HbA1c and BP. Long-term trials with kidney endpoints needed.",
+    "tools_evaluated": [
+      "CDSS",
+      "AI/ML prediction models",
+      "mHealth"
+    ],
+    "scale": "18 sources, 15 empirical studies",
+    "status": "published",
+    "pmid": "43257228",
+    "doi": "10.3791/73266"
+  },
+  {
+    "id": "pmid:43256946",
+    "source": "pubmed",
+    "type": "review",
+    "title": "The Clinical Generalizability Gap in AI-Based Alzheimer Disease Diagnosis: Systematic Review of Structural Patterns and Evidence-Based Recommendations.",
+    "authors": [
+      "Afrashtehmehr M",
+      "Moghaddasi H",
+      "Hosseini A",
+      "Beigy H",
+      "Seddighi AS"
+    ],
+    "abstract": "PRISMA systematic review of 99 studies on AI-based AD diagnosis. 64.6% relied on ADNI dataset, 71.7% used sMRI. External validation in only 12.1% of studies. Identifies four structural patterns: data concentration, asymmetric innovation, reproducibility deficiencies, and validation gap. 82.8% did not report hyperparameter optimization.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256946/",
+    "pdf_url": "",
+    "published": "2026-12-07",
+    "updated": "2026-12-30",
+    "journal": "JMIR Medical Informatics",
+    "tags": [
+      "AI",
+      "Alzheimer disease",
+      "generalizability",
+      "systematic review",
+      "clinical validation",
+      "external validation"
+    ],
+    "relevance": "medium",
+    "key_findings": "Only 12.1% of 99 AI-AD studies performed external validation. 64.6% relied on single dataset (ADNI). 82.8% did not report hyperparameter optimization. Critical sMCI vs pMCI distinction investigated in only 7.1%.",
+    "tools_evaluated": [
+      "ML/DL models for AD diagnosis"
+    ],
+    "scale": "99 studies, 1207 records screened",
+    "status": "published",
+    "pmid": "43256946",
+    "doi": "10.2196/90632"
+  },
+  {
+    "id": "pmid:43256891",
+    "source": "pubmed",
+    "type": "study",
+    "title": "A retrieval-augmented large language model provides appropriate management and reasonable differential diagnoses at first hepatology referral.",
+    "authors": [
+      "Abedin N",
+      "Görz A",
+      "Freiherr von Beust M",
+      "Goerguele E",
+      "Pathil A",
+      "Mihm U",
+      "Zeuzem S",
+      "Dultz G"
+    ],
+    "abstract": "Retrospective study of 304 hepatology outpatients evaluating Claude Sonnet 4.5 with RAG over 14 guidelines. Management referrals with established diagnosis (n=71) assessed on treatment, guideline, and follow-up recommendations. Diagnostic referrals (n=220) assessed on ranked differential against hepatologist's first-visit diagnosis. Real-world RAG-based clinical AI evaluation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256891/",
+    "pdf_url": "",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "journal": "Hepatology Communications",
+    "tags": [
+      "RAG",
+      "LLM",
+      "hepatology",
+      "Claude Sonnet 4.5",
+      "clinical decision support",
+      "differential diagnosis",
+      "real-world evaluation"
+    ],
+    "relevance": "high",
+    "key_findings": "Real-world RAG-based LLM evaluation in hepatology. Claude Sonnet 4.5 with 14 guidelines. 304 patients, 71 management + 220 diagnostic referrals. Assesses treatment, guideline, follow-up recommendations and differential diagnosis quality.",
+    "tools_evaluated": [
+      "Claude Sonnet 4.5 with RAG"
+    ],
+    "scale": "304 patients, 1-year follow-up",
+    "status": "published",
+    "pmid": "43256891",
+    "doi": "10.1097/HC9.0000000000001102"
+  },
+  {
+    "id": "pmid:43256801",
+    "source": "pubmed",
+    "type": "study",
+    "title": "Anaesthesiologists' Knowledge, Attitudes, and Ethical Perceptions of Artificial Intelligence: A Cross-sectional Survey in Türkiye.",
+    "authors": [],
+    "abstract": "Cross-sectional survey of anaesthesiologists' knowledge, attitudes, and ethical perceptions of AI in clinical practice. Assesses physician-AI interaction, trust, and readiness for AI adoption in anaesthesiology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256801/",
+    "pdf_url": "",
+    "published": "2026-12-29",
+    "updated": "2026-12-30",
+    "journal": "Survey study",
+    "tags": [
+      "physician-AI interaction",
+      "anaesthesiology",
+      "survey",
+      "attitudes",
+      "ethics"
+    ],
+    "relevance": "low",
+    "key_findings": "Cross-sectional survey of anaesthesiologists' AI knowledge, attitudes, and ethical perceptions. Physician-AI interaction study.",
+    "tools_evaluated": [],
+    "scale": "survey",
+    "status": "published",
+    "pmid": "43256801"
+  },
+  {
+    "id": "pmid:43256608",
+    "source": "pubmed",
+    "type": "benchmark",
+    "title": "Evaluating the Accuracy, Consistency, and Credibility of ChatGPT Responses to Common Queries on Rosacea.",
+    "authors": [],
+    "abstract": "Evaluates ChatGPT accuracy, consistency, and credibility on common rosacea queries. LLM medical knowledge benchmark for dermatology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256608/",
+    "pdf_url": "",
+    "published": "2026-11-01",
+    "updated": "2026-12-30",
+    "journal": "Journal unknown",
+    "tags": [
+      "ChatGPT",
+      "rosacea",
+      "dermatology",
+      "accuracy",
+      "benchmark",
+      "medical knowledge"
+    ],
+    "relevance": "low",
+    "key_findings": "Evaluates ChatGPT accuracy, consistency, and credibility on rosacea queries. LLM medical knowledge assessment in dermatology.",
+    "tools_evaluated": [
+      "ChatGPT"
+    ],
+    "scale": "query-based evaluation",
+    "status": "published",
+    "pmid": "43256608"
+  },
+  {
+    "id": "pmid:43256453",
+    "source": "pubmed",
+    "type": "study",
+    "title": "Autonomy Budgets for Clinical AI: A Simulation Study of Performance-Gated Allocation of Human Oversight.",
+    "authors": [
+      "Middleton B"
+    ],
+    "abstract": "Introduces Performance-Gated Autonomy (PGA), a sequential control framework for clinical AI oversight. Reframes autonomy authorization as resource allocation using three gates: S-CPC, I-TEC, and DTE. Monte Carlo simulation shows value-of-information-ranked escalation prioritizes cases where review most reduces expected harm with diminishing marginal safety benefit.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256453/",
+    "pdf_url": "",
+    "published": "2026-12-01",
+    "updated": "2026-12-30",
+    "journal": "AMIA Annual Symposium Proceedings",
+    "tags": [
+      "clinical AI",
+      "autonomy",
+      "oversight",
+      "governance",
+      "simulation",
+      "human-in-the-loop"
+    ],
+    "relevance": "medium",
+    "key_findings": "Performance-Gated Autonomy framework for clinical AI oversight. Value-of-information-ranked escalation prioritizes high-harm cases. Diminishing marginal safety benefit as autonomy budget tightens. Reframes autonomy as resource allocation, not binary decision.",
+    "tools_evaluated": [
+      "clinical AI (general)"
+    ],
+    "scale": "Monte Carlo simulation",
+    "status": "published",
+    "pmid": "43256453"
+  },
+  {
+    "id": "pmid:43256440",
+    "source": "pubmed",
+    "type": "study",
+    "title": "Toward a Learning Oral Health System: A Scoping Review and HL7 FHIR CDS Hooks Framework Proposal for Integrating Dental Clinical Decision Support into Medical EHR Workflows.",
+    "authors": [
+      "Kamineni HS",
+      "Jones J"
+    ],
+    "abstract": "Scoping review and framework proposal for dental CDSS integration into medical EHRs. Proposes OSI-Hooks: four novel CDS Hooks specifications for dental-periodontal-risk, systemic-oral-alert, oral-infection-sepsis, and medication-dental-safety. 64 included articles across six databases.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256440/",
+    "pdf_url": "",
+    "published": "2026-12-01",
+    "updated": "2026-12-30",
+    "journal": "AMIA Annual Symposium Proceedings",
+    "tags": [
+      "CDSS",
+      "FHIR",
+      "CDS Hooks",
+      "dental",
+      "EHR",
+      "interoperability",
+      "framework"
+    ],
+    "relevance": "low",
+    "key_findings": "Proposes OSI-Hooks framework with 4 CDS Hooks for dental-medical EHR integration. Only 1 dental SMART on FHIR app published. CDS Hooks increased SMART app utilization 130% in medical settings. CMS-0057-F creates first federal FHIR mandate for dental-adjacent payers.",
+    "tools_evaluated": [
+      "CDS Hooks",
+      "SMART on FHIR"
+    ],
+    "scale": "64 articles, scoping review",
+    "status": "published",
+    "pmid": "43256440"
+  },
+  {
+    "id": "pmid:43256435",
+    "source": "pubmed",
+    "type": "study",
+    "title": "Ablation Study of a Fairness Auditing Agentic System for Bias Mitigation in Early-Onset Colorectal Cancer Detection.",
+    "authors": [
+      "Ionescu A",
+      "Hernandez JG",
+      "Chang JH",
+      "Wong EF",
+      "Wang P",
+      "Moore JH",
+      "Bright TJ"
+    ],
+    "abstract": "Two-agent AI system for fairness auditing of biomedical ML models in early-onset colorectal cancer. Domain Expert Agent synthesizes disparity literature; Fairness Consultant Agent recommends sensitive attributes and metrics. Ablation study compares Ollama LLMs (8B, 20B, 120B) across LLM-only, Agent without RAG, and Agent with RAG. Agent with RAG achieved highest semantic similarity to expert references.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256435/",
+    "pdf_url": "",
+    "published": "2026-12-01",
+    "updated": "2026-12-30",
+    "journal": "AMIA Annual Symposium Proceedings",
+    "tags": [
+      "agentic AI",
+      "RAG",
+      "fairness",
+      "bias mitigation",
+      "colorectal cancer",
+      "clinical AI evaluation"
+    ],
+    "relevance": "medium",
+    "key_findings": "Two-agent architecture with RAG outperforms LLM-only and Agent-without-RAG for fairness auditing. Agentic systems with retrieval may help scale fairness auditing in clinical AI. Tested across 3 LLM sizes (8B-120B).",
+    "tools_evaluated": [
+      "Ollama LLMs (8B, 20B, 120B)",
+      "Agent with RAG"
+    ],
+    "scale": "ablation study, 3 model sizes, 3 configurations",
+    "status": "published",
+    "pmid": "43256435"
+  },
+  {
+    "id": "pmid:43256433",
+    "source": "pubmed",
+    "type": "study",
+    "title": "MedSafeSum: Deployable Large Language Model Summarization with Rule-Gated Safety for Medication Lists.",
+    "authors": [
+      "Liu Y",
+      "Jeong S"
+    ],
+    "abstract": "Deployable framework enforcing safety contracts for LLM medication summarization. Deterministic rule layer computes required high-risk warning codes; LLM drafts explanations. Repair-and-gate wrapper validates schema and warning-set consistency. MedSafeSum eliminated contract violations across 300 controlled cases while preserving usable explanations.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256433/",
+    "pdf_url": "",
+    "published": "2026-12-01",
+    "updated": "2026-12-30",
+    "journal": "AMIA Annual Symposium Proceedings",
+    "tags": [
+      "LLM",
+      "medication safety",
+      "summarization",
+      "clinical safety",
+      "deployable",
+      "rule-gated"
+    ],
+    "relevance": "high",
+    "key_findings": "Rule-gated LLM safety framework for medication summarization. Eliminated all contract violations across 300 cases. Grounding reduced unsafe additions but missed required warnings. MedSafeSum combines deterministic rules with LLM generation for safe clinical use.",
+    "tools_evaluated": [
+      "LLM with rule-gated safety wrapper"
+    ],
+    "scale": "300 controlled cases, 4 conditions",
+    "status": "published",
+    "pmid": "43256433"
+  },
+  {
+    "id": "pmid:43256432",
+    "source": "pubmed",
+    "type": "study",
+    "title": "Same Inputs, Different EDSS: Measuring Specification Drift in Clinical Scoring Pipelines.",
+    "authors": [
+      "Hwang S",
+      "Thomas S",
+      "Williams H",
+      "Bar-Or A",
+      "Sharma V",
+      "Buijs F",
+      "Perrone C",
+      "Mowery D"
+    ],
+    "abstract": "Studies specification drift in clinical scoring pipelines using EDSS (Expanded Disability Status Scale) for multiple sclerosis. Compares three representations of the same rubric: prompt-executed natural language, LLM-generated code, and canonical reference implementation. Characterizes disagreement structure, distributional shifts, and clinically salient boundary flips.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256432/",
+    "pdf_url": "",
+    "published": "2026-12-01",
+    "updated": "2026-12-30",
+    "journal": "AMIA Annual Symposium Proceedings",
+    "tags": [
+      "LLM",
+      "clinical scoring",
+      "specification drift",
+      "EDSS",
+      "multiple sclerosis",
+      "NLP",
+      "verification"
+    ],
+    "relevance": "medium",
+    "key_findings": "Specification drift across NL instructions, LLM-generated code, and reference implementations for EDSS scoring. Proposes audit workflow treating endpoint computation as first-class verification target in clinical NLP systems.",
+    "tools_evaluated": [
+      "LLM-generated code",
+      "prompt-executed NL"
+    ],
+    "scale": "multiple sclerosis EDSS scoring",
+    "status": "published",
+    "pmid": "43256432"
+  },
+  {
+    "id": "pmid:43256431",
+    "source": "pubmed",
+    "type": "study",
+    "title": "AERO: An AI Agent for Adaptive Eligibility Refinement and Optimization of Clinical Trial Criteria in Real-World Trial Emulation.",
+    "authors": [
+      "Li X",
+      "James J",
+      "Pellikka PA",
+      "Zong N"
+    ],
+    "abstract": "Agentic framework using LLM-based reasoning and external clinical knowledge sources to classify and adapt clinical trial eligibility criteria. Evaluated by emulating WARCEF trial using Mayo Clinic Platform data. Optimized criteria yielded HR 1.561 (95% CI 0.980-2.49, p=0.0605), consistent with original neutral trial finding.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256431/",
+    "pdf_url": "",
+    "published": "2026-12-01",
+    "updated": "2026-12-30",
+    "journal": "AMIA Annual Symposium Proceedings",
+    "tags": [
+      "AI agent",
+      "LLM",
+      "clinical trial",
+      "eligibility",
+      "RAG",
+      "real-world evidence",
+      "Mayo Clinic"
+    ],
+    "relevance": "medium",
+    "key_findings": "AERO AI agent adapts clinical trial eligibility criteria using LLM reasoning. Optimized emulation of WARCEF trial consistent with original neutral finding. Eligibility handling materially influences observed treatment effects.",
+    "tools_evaluated": [
+      "AERO (AI agent with LLM reasoning)"
+    ],
+    "scale": "WARCEF trial emulation, Mayo Clinic data",
+    "status": "published",
+    "pmid": "43256431"
+  },
+  {
+    "id": "pmid:43256406",
+    "source": "pubmed",
+    "type": "study",
+    "title": "Evaluation of RAG-Based Approach for SNOMED CT Concept Mapping of Multi-Institutional Local Clinical Terminology.",
+    "authors": [
+      "Kim Y",
+      "Kim C",
+      "Lee S",
+      "Park M",
+      "Kim M",
+      "Kim J",
+      "Kim M",
+      "Chi N",
+      "Kim D",
+      "Oh I",
+      "Ko T",
+      "Lee J"
+    ],
+    "abstract": "RAG-based pipeline for mapping multi-institutional local clinical terminologies to SNOMED CT. 907,264 terminology entries from 9 healthcare institutions. 3,000 ground truth concepts. Top-10 accuracy 0.78, Top-1 accuracy 0.52. Reranking contributed more than expanding candidate pool. Best suited for human-in-the-loop workflows.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256406/",
+    "pdf_url": "",
+    "published": "2026-12-01",
+    "updated": "2026-12-30",
+    "journal": "AMIA Annual Symposium Proceedings",
+    "tags": [
+      "RAG",
+      "SNOMED CT",
+      "terminology mapping",
+      "clinical terminology",
+      "multi-institutional",
+      "EHR"
+    ],
+    "relevance": "medium",
+    "key_findings": "RAG pipeline for SNOMED CT mapping across 9 institutions. Top-10 accuracy 0.78, Top-1 0.52. Reranking more impactful than candidate pool expansion. Human-in-the-loop recommended for reliable mapping.",
+    "tools_evaluated": [
+      "RAG pipeline with sparse+dense retrieval+reranking"
+    ],
+    "scale": "907,264 entries, 9 institutions, 3,000 ground truth concepts",
+    "status": "published",
+    "pmid": "43256406"
+  },
+  {
+    "id": "pmid:43256389",
+    "source": "pubmed",
+    "type": "study",
+    "title": "LLM-Driven Target Trial Emulation with Human-in-the-Loop Validation for Randomized Trial: Automated Protocol Extraction and Real-World Outcome Evaluation.",
+    "authors": [
+      "Dey SK",
+      "Qureshi AI",
+      "Shyu CR"
+    ],
+    "abstract": "LLM-driven framework using RAG to extract trial design parameters from CREST-2 protocol and generate executable phenotyping pipelines for EHR data. Evaluates protocol extraction accuracy against gold-standard checklist and outcome validity via concordance with published trial endpoints. Human-in-the-loop validation of clinical logic.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256389/",
+    "pdf_url": "",
+    "published": "2026-12-01",
+    "updated": "2026-12-30",
+    "journal": "AMIA Annual Symposium Proceedings",
+    "tags": [
+      "LLM",
+      "RAG",
+      "target trial emulation",
+      "clinical trial",
+      "CREST-2",
+      "EHR",
+      "real-world evidence"
+    ],
+    "relevance": "medium",
+    "key_findings": "LLM-driven RAG framework for end-to-end target trial emulation. Extracts 5 core design parameters from CREST-2 protocol. Generates executable EHR phenotyping pipelines. Structured approach for LLM-driven protocol-to-pipeline translation.",
+    "tools_evaluated": [
+      "LLM with RAG"
+    ],
+    "scale": "CREST-2 trial emulation",
+    "status": "published",
+    "pmid": "43256389"
+  },
+  {
+    "id": "pmid:43256374",
+    "source": "pubmed",
+    "type": "study",
+    "title": "Alert Burden and Override Behavior Across Provider Roles: A Stratified Analysis by Burden Level.",
+    "authors": [
+      "Masud JHB",
+      "Chowdhury S",
+      "Colicchio TK"
+    ],
+    "abstract": "Retrospective analysis of 832,089 CDS alerts to 2,730 prescribers at UAB Hospital. High-burden providers (>5 alerts/day) were 4% of prescribers, mainly APPs (76%). APPs with >5 alerts/day showed higher override odds (OR 1.58, p<0.001). Most common in adult ICU (43%).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256374/",
+    "pdf_url": "",
+    "published": "2026-12-01",
+    "updated": "2026-12-30",
+    "journal": "AMIA Annual Symposium Proceedings",
+    "tags": [
+      "CDSS",
+      "alert fatigue",
+      "alert burden",
+      "override",
+      "provider roles",
+      "clinical decision support"
+    ],
+    "relevance": "low",
+    "key_findings": "832K alerts to 2,730 prescribers. 4% high-burden providers (mainly APPs) with OR 1.58 override odds. 65% saw <1 alert/day. High-burden concentrated in adult ICU. Volume of orders not significantly associated with override among APPs/residents.",
+    "tools_evaluated": [
+      "CDS alert system"
+    ],
+    "scale": "832,089 alerts, 2,730 prescribers",
+    "status": "published",
+    "pmid": "43256374"
   }
 ]
