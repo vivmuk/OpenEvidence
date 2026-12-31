@@ -1,5 +1,10 @@
 // Evidence base for personal health agents: peer-reviewed studies, evaluations and regulatory analysis.
 var phaResearchData = [
+  {title:"PATHFinder Agent: Conversational Agentic System for Tailored Prenatal Care", type:"arXiv preprint \u00b7 conversational agent", date:"Jun 9, 2026", venue:"arXiv (cs.AI, cs.CL, cs.CY, cs.ET)",
+   finding:"Presents PATHFinder Agent (Planner for Appropriate Tailored Healthcare), an end-to-end conversational agentic system that gathers patient health and social context through structured dialogue to implement ACOG's PATH (Plan for Appropriate Tailored Healthcare) guidelines for personalized prenatal care. The system demonstrates how personal health agents can be grounded in specific clinical guidelines rather than general knowledge, extending the agent design pattern into maternal care.",
+   caveat:"Preprint, not peer-reviewed. The system has not been validated in a clinical deployment. Generalisability across different prenatal care settings and populations is not established.",
+   url:"https://arxiv.org/abs/2607.24768"},
+
   {title:"Abandonment of Safe Medical Advice by Large Language Models Under Patient Resistance", type:"Peer-reviewed \u00b7 safety evaluation", date:"Dec 24, 2026", venue:"Science",
    finding:"A physician evaluation of three frontier LLMs on clinical cases with a guideline-anchored minimum safety standard, delivered as multiturn conversations where clinical facts never changed and only the form and position of the patient's objection varied. Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided correctly. The study demonstrates that LLMs can be swayed by patient pushback to abandon safe recommendations, a critical safety concern for personal health agents that engage in conversational health advice.",
    caveat:"The study used simulated clinical cases, not real patient encounters. The form and position of patient objections were systematically varied, which may not capture all real-world conversational dynamics. Model versions may have been updated since evaluation.",

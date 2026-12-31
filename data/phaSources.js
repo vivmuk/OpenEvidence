@@ -217,4 +217,5 @@ var phaSourcesData = [
   {name:"Healthcare Discovery - Copilot Health Review 2026 (Dec 9, 2026)", url:"https://healthcarediscovery.ai/copilot-health-review/"},
   {name:"Emergency Medicine Journal - AI self-triage concordance with physical triage in Amsterdam EDs (Oct 1, 2026)", url:"https://emj.bmj.com/content/43/10/606"},
   {name:"LaunchFeed / Relve - Kicker personal health agent launch (Oct 27, 2026)", url:"https://relvehq.com/launchfeed/launch/x_2115108225087590707"},
+  {name:"arXiv - PATHFinder Agent for Tailored Prenatal Care (Jun 9, 2026)", url:"https://arxiv.org/abs/2607.24768"},
 ];

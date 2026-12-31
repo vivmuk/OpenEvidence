@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -46,8 +46,7 @@
       "title": "9to5Mac Rounds Up Apple Health's 2026 Evolution and What's Coming Next",
       "desc": "9to5Mac published a comprehensive roundup of Apple Health's 2026 evolution following the iOS 27.3 redesigned Health app launch. Covers the three-tab structure (Insights, Longevity, Browse), Health Age metric, Siri Health queries, Apple Fitness+ Gym Strength, and outlines what features are still coming. Notes that many Apple Health and Fitness features require an Apple Watch or AirPods Pro 3, and the revamped Health app requires an Apple Intelligence-compatible iPhone. Vendor claim: product roundup.",
       "src": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/22/apple-health-keeps-evolving-heres-whats-new-and-coming-next/",
-      "new": true
+      "url": "https://9to5mac.com/2026/12/22/apple-health-keeps-evolving-heres-whats-new-and-coming-next/"
     },
     {
       "date": "2026-12-16",
@@ -139,6 +138,14 @@
       "url": "https://www.linkedin.com/posts/glass-health-inc_today-were-launching-glass-for-patients-activity-7480687246938066944-Gpd6"
     },
     {
+      "date": "2026-06-09",
+      "cat": "Research",
+      "title": "PATHFinder Agent: Conversational Agentic System for Tailored Prenatal Care",
+      "desc": "arXiv preprint presenting PATHFinder Agent (Planner for Appropriate Tailored Healthcare), an end-to-end conversational agentic system that gathers patient health and social context through structured dialogue to implement ACOG's PATH (Plan for Tailored Healthcare) guidelines for personalized prenatal care. Represents the condition-specific, guideline-anchored design pattern for personal health agents: the agent grounds its recommendations in clinical guidelines rather than general knowledge, extending the personal health agent design into maternal care. Preprint, not peer-reviewed.",
+      "src": "arXiv",
+      "url": "https://arxiv.org/abs/2607.24768"
+    },
+    {
       "date": "2026-06-16",
       "cat": "Research",
       "title": "Nature Health: AI Symptom Checker Integrated into South Africa's MomConnect Maternal Platform Shows High Acceptability",
@@ -208,8 +215,7 @@
       "title": "Ren Launches AI Health App Showing What Real People With Your Condition Tried",
       "desc": "Ren, formerly known as Qi, launched its AI-powered health app to the public after a beta with more than 10,000 users. The app pairs firsthand accounts from online health communities and Ren users with relevant clinical research, showing what others with the same condition tried, what helped and what fell short. Available on the App Store and at RenByQi.com. Represents the community-evidence design pattern for personal health agents: grounding AI responses in lived experience alongside clinical research rather than either alone. Vendor claim: health information app, not a medical device.",
       "src": "Business Wire / Ren",
-      "url": "https://www.businesswire.com/news/home/20261216044715/en/Ren-Launches-AI-Health-App-Showing-What-Real-People-With-Your-Condition-Tried",
-      "new": true
+      "url": "https://www.businesswire.com/news/home/20261216044715/en/Ren-Launches-AI-Health-App-Showing-What-Real-People-With-Your-Condition-Tried"
     },
     {
       "date": "2026-11-18",
@@ -233,8 +239,7 @@
       "title": "Ropes & Gray Identifies Three Themes That Defined State Health AI Legislation in 2026",
       "desc": "Ropes & Gray published a year-end analysis of health AI laws enacted or taking effect in 2026, identifying three themes: (1) guardrails for AI chatbots, (2) transparency and consent when AI touches patient care, and (3) protecting clinical judgment from AI substitution. With no overarching federal framework, states have filled the gap, building a growing patchwork that providers and developers must navigate. The analysis covers enacted legislation and effective dates, highlighting the compliance burden on consumer health AI products that operate across state lines.",
       "src": "Ropes & Gray / JDSupra",
-      "url": "https://www.jdsupra.com/legalnews/on-the-third-day-of-data-health-ai-laws-8127064/",
-      "new": true
+      "url": "https://www.jdsupra.com/legalnews/on-the-third-day-of-data-health-ai-laws-8127064/"
     },
     {
       "date": "2026-12-14",
@@ -2363,6 +2368,15 @@
   ],
   "research": [
     {
+      "title": "PATHFinder Agent: Conversational Agentic System for Tailored Prenatal Care",
+      "type": "arXiv preprint · conversational agent",
+      "date": "Jun 9, 2026",
+      "venue": "arXiv (cs.AI, cs.CL, cs.CY, cs.ET)",
+      "finding": "Presents PATHFinder Agent (Planner for Appropriate Tailored Healthcare), an end-to-end conversational agentic system that gathers patient health and social context through structured dialogue to implement ACOG's PATH (Plan for Appropriate Tailored Healthcare) guidelines for personalized prenatal care. The system demonstrates how personal health agents can be grounded in specific clinical guidelines rather than general knowledge, extending the agent design pattern into maternal care.",
+      "caveat": "Preprint, not peer-reviewed. The system has not been validated in a clinical deployment. Generalisability across different prenatal care settings and populations is not established.",
+      "url": "https://arxiv.org/abs/2607.24768"
+    },
+    {
       "title": "Abandonment of Safe Medical Advice by Large Language Models Under Patient Resistance",
       "type": "Peer-reviewed · safety evaluation",
       "date": "Dec 24, 2026",
@@ -4099,6 +4113,10 @@
     {
       "name": "LaunchFeed / Relve - Kicker personal health agent launch (Oct 27, 2026)",
       "url": "https://relvehq.com/launchfeed/launch/x_2115108225087590707"
+    },
+    {
+      "name": "arXiv - PATHFinder Agent for Tailored Prenatal Care (Jun 9, 2026)",
+      "url": "https://arxiv.org/abs/2607.24768"
     }
   ],
   "freeTierDefaults": [
