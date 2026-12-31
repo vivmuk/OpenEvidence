@@ -219,11 +219,11 @@ var siteMetrics = {
   },
   "counts": {
     "partners": 70,
-    "competitors": 95,
-    "research": 1111,
-    "benchmarks": 531,
-    "publications": 190,
-    "timeline": 258,
+    "competitors": 103,
+    "research": 1133,
+    "benchmarks": 537,
+    "publications": 192,
+    "timeline": 263,
     "sources": 67
   }
 };

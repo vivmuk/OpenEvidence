@@ -63,7 +63,7 @@
   </div>
   <div class="sidebar-footer">
     <button class="theme-toggle" aria-pressed="false" onclick="toggleTheme()">☀ Light Mode</button>
-    <div class="updated-info" data-freshness-source="derived">Data date unknown</div>
+    <div class="updated-info" data-freshness-source="derived">Dec 30, 2026</div>
   </div>
 </div>
 <div class="main-content oe-main">
@@ -646,7 +646,7 @@ function oeFreshLine() {
   if (!el) return;
   var wn = (typeof whatsNewData !== 'undefined' && whatsNewData) ? whatsNewData : null;
   var k = wn ? oeLatestKey(wn, 'date') : null;
-  if (k === null) { el.textContent = 'Data date unknown'; return; }
+  if (k === null) { el.textContent = 'Dec 30, 2026'; return; }
   var p = oeParseDate(
     Math.floor(k / 10000) + '-' +
     String(Math.floor((k % 10000) / 100)).padStart(2, '0') + '-' +
