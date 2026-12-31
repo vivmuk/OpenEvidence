@@ -30375,5 +30375,162 @@
     "scale": "",
     "status": "published",
     "pmid": "43251610"
+  },
+  {
+    "id": "pmid:43257825",
+    "source": "pubmed",
+    "type": "study",
+    "title": "Physician perspectives on the responsible implementation of ambient AI scribe tools in healthcare.",
+    "authors": [
+      "Stroud AM",
+      "Anzabi MD",
+      "Pacyna JE",
+      "Botha H",
+      "Sharp RR"
+    ],
+    "abstract": "40 in-depth interviews with physicians (18 internists, 22 neurologists) at a large academic health system on responsible implementation of AI scribes. Characterizes physician perspectives on ethical risks, implementation practices, patient trust, and long-term mitigation strategies. Addresses documentation burden, clinical efficiency, and ethical considerations for AI scribe deployment.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257825/",
+    "pdf_url": "",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "journal": "PLOS Digital Health",
+    "tags": [
+      "ambient AI",
+      "AI scribe",
+      "clinical implementation",
+      "physician perspectives",
+      "ethics"
+    ],
+    "relevance": "medium",
+    "key_findings": "40 physician interviews on responsible AI scribe implementation. Key themes: patient consent, transparency, accountability, documentation accuracy, and workflow integration. Highlights ethical risks and mitigation practices for ambient AI in healthcare.",
+    "tools_evaluated": [
+      "AI scribes (general)"
+    ],
+    "scale": "40 interviews",
+    "status": "published",
+    "pmid": "43257825"
+  },
+  {
+    "id": "pmid:43256441",
+    "source": "pubmed",
+    "type": "evaluation",
+    "title": "Ambient AI Documentation in Mixed-Language Encounters: A Heuristic Evaluation of Reenacted Mandarin-English and Spanish-English Clinical Conversations.",
+    "authors": [
+      "Hu D",
+      "Flores D",
+      "Flores L",
+      "Chien R",
+      "Lam K",
+      "Chow E",
+      "Guo Y",
+      "Tam S",
+      "Perret D",
+      "Pandita D",
+      "Zheng K"
+    ],
+    "abstract": "Mixed-methods heuristic evaluation of an ambient AI documentation tool using 24 reenacted primary care conversations (12 Mandarin-English, 12 Spanish-English). Quantitative: mixed error rate (MER) median 4% Spanish-English, 9% Mandarin-English (outliers 67%). Qualitative: transcription errors from phonetic similarity, automatic translation, clinical terminology, language-specific challenges. Highlights need for multilingual AI tool improvement.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256441/",
+    "pdf_url": "",
+    "published": "2026-12-01",
+    "updated": "2026-12-30",
+    "journal": "AMIA Annual Symposium Proceedings",
+    "tags": [
+      "ambient AI",
+      "mixed-language",
+      "documentation",
+      "ASR",
+      "multilingual",
+      "evaluation"
+    ],
+    "relevance": "medium",
+    "key_findings": "Ambient AI documentation MER: 4% (Spanish-English), 9% (Mandarin-English), outliers up to 67%. Deletions frequent at code-switching points. Errors from phonetic similarity, auto-translation, clinical terminology. Need multilingual AI improvements.",
+    "tools_evaluated": [
+      "ambient AI documentation tool (unspecified)"
+    ],
+    "scale": "24 reenacted conversations",
+    "status": "published",
+    "pmid": "43256441"
+  },
+  {
+    "id": "arxiv:2612.41115",
+    "source": "arxiv",
+    "type": "study",
+    "title": "From trial to practice: a feasibility study on the sustainable implementation of a clinical decision support system for sepsis.",
+    "authors": [],
+    "abstract": "Feasibility study on sustainable implementation of a clinical decision support system for sepsis. Examines transition from trial to clinical practice, implementation challenges, and sustainability factors.",
+    "url": "http://arxiv.org/abs/2612.41115v1",
+    "pdf_url": "http://arxiv.org/pdf/2612.41115v1",
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "journal": "arXiv",
+    "tags": [
+      "clinical decision support",
+      "sepsis",
+      "implementation",
+      "feasibility",
+      "cs.HC"
+    ],
+    "relevance": "medium",
+    "key_findings": "Feasibility study on CDS system for sepsis implementation from trial to practice. Examines sustainability factors and implementation challenges.",
+    "tools_evaluated": [
+      "CDS system for sepsis"
+    ],
+    "scale": "feasibility study",
+    "status": "preprint"
+  },
+  {
+    "id": "jmir-preprint:105055",
+    "source": "jmir-preprint",
+    "type": "benchmark",
+    "title": "PsiBench, a Clinically Validated Medication-Safety Benchmark for Large Language Models: Development and Evaluation Study.",
+    "authors": [
+      "Proulx J",
+      "Daines B",
+      "Barton M",
+      "Leonard ME",
+      "Garcia JA",
+      "Young B",
+      "Snell Q",
+      "West TW",
+      "Watson SR",
+      "AlQaseer M",
+      "Louiset M",
+      "Maqsood MB",
+      "Voutt-Goos MJ",
+      "Douma C",
+      "Kasbekar N",
+      "Jeffries J",
+      "Abu-Rahmeh W",
+      "Frush K",
+      "Grewal DK",
+      "Roberts T",
+      "Platt K",
+      "Bahsoun M",
+      "Gocke H",
+      "Leonard M",
+      "Frankel A",
+      "Classen DC",
+      "Pestotnik SL"
+    ],
+    "abstract": "Introduces PsiBench, a clinically validated medication-safety benchmark for LLMs. Addresses gaps in existing LLM medication-safety evaluations that test isolated subtasks on small/synthetic datasets. Tests medication safety detection with sensitivity-specificity tradeoffs rather than aggregate accuracy. Developed with clinical validators from medication safety experts.",
+    "url": "https://preprints.jmir.org/preprint/105055",
+    "pdf_url": "",
+    "published": "2026-10-15",
+    "updated": "2026-12-30",
+    "journal": "JMIR Preprints",
+    "tags": [
+      "benchmark",
+      "medication safety",
+      "LLM",
+      "clinical safety",
+      "PsiBench"
+    ],
+    "relevance": "high",
+    "key_findings": "Clinically validated medication-safety benchmark for LLMs. Addresses sensitivity-specificity tradeoffs in medication error detection. Moves beyond aggregate accuracy to evaluate real-world medication safety performance.",
+    "tools_evaluated": [
+      "multiple LLMs"
+    ],
+    "scale": "clinical validation study",
+    "status": "preprint"
   }
 ]
