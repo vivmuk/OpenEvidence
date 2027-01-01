@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "anchor_paper": {
     "title": "The anatomy of a personal health agent",
     "venue": "Nature",
@@ -54,8 +54,7 @@
       "title": "Nelson Advisors Analyzes Whether Apple Is Preparing New Healthcare Products and Services for 2027",
       "desc": "Nelson Advisors published an analysis separating three kinds of claims about Apple's 2027 healthcare plans: things Apple has announced or shipped, Bloomberg reporter Mark Gurman's reporting (strong record but dates have slipped), and analyst speculation. Asks which new AI features will arrive in Apple Health in 2027, how conversational they will be, and whether Apple will charge for them. Provides a framework for evaluating the maturity of Apple's health AI pipeline heading into 2027. Vendor claim: analyst analysis.",
       "src": "Nelson Advisors / Healthcare Digital",
-      "url": "https://www.healthcare.digital/single-post/nelson-advisors-is-apple-preparing-a-series-of-new-products-and-services-for-healthcare-in-2027",
-      "new": true
+      "url": "https://www.healthcare.digital/single-post/nelson-advisors-is-apple-preparing-a-series-of-new-products-and-services-for-healthcare-in-2027"
     },
     {
       "date": "2026-11-27",
@@ -64,6 +63,14 @@
       "desc": "arXiv preprint introducing ICUGuardian, a longitudinal clinical agentic assistant for ICU monitoring powered by LLMs. A multi-agent system with chronological clinical memory that coordinates ICU-specific tools to address the gap between conventional alarm systems and the contextual integration needed for patient-specific adaptability. Addresses the alarm fatigue problem in ICU monitoring by providing comprehensive contextual explanations. Preprint, not peer-reviewed.",
       "src": "arXiv",
       "url": "https://arxiv.org/abs/2611.37906"
+    },
+    {
+      "date": "2026-05-16",
+      "cat": "Trend",
+      "title": "SanoLabs Compares What AI Health Assistants Actually Do with Your Wearable Data",
+      "desc": "SanoLabs published a comparison of four AI health assistants available in 2026 (ChatGPT Health, WHOOP Coach, Oura Advisor, and Sam) by what they actually do with wearable data, distinguishing genuine LLMs reasoning over actual biometric history from rule-based engines retroactively rebranded as AI. The comparison finds that the phrase AI-powered covers an enormous range, from genuine large language models reasoning over actual biometric history to rule-based recommendation engines unchanged since 2019. Adds a data-usage-focused perspective to the wearable AI coach comparisons tracked in the SmartBodyTouch (Aug 21) and AllAIWear (Dec 1) entries.",
+      "src": "SanoLabs",
+      "url": "https://www.sanolabs.eu/en/blog/ai-health-assistants-wearable-data-compared"
     },
     {
       "date": "2026-05-21",
@@ -144,6 +151,14 @@
       "desc": "arXiv preprint presenting PATHFinder Agent (Planner for Appropriate Tailored Healthcare), an end-to-end conversational agentic system that gathers patient health and social context through structured dialogue to implement ACOG's PATH (Plan for Tailored Healthcare) guidelines for personalized prenatal care. Represents the condition-specific, guideline-anchored design pattern for personal health agents: the agent grounds its recommendations in clinical guidelines rather than general knowledge, extending the personal health agent design into maternal care. Preprint, not peer-reviewed.",
       "src": "arXiv",
       "url": "https://arxiv.org/abs/2607.24768"
+    },
+    {
+      "date": "2026-06-24",
+      "cat": "Regulatory",
+      "title": "Holt Law: Navigating Legal and Regulatory Landscape of Patient Consent for AI in Healthcare",
+      "desc": "Legal analysis examining how traditional informed consent frameworks apply to AI in healthcare, covering Colorado SB 24-205 (algorithmic discrimination in critical sectors including healthcare), state AI law enforcement, and the gap between existing consent forms and AI/ML data uses. Notes that if AI renders an adverse decision against a consumer, the deployer is legally obligated to provide a detailed statement disclosing the principal reasons. Directly relevant to personal health agents that collect and process consumer health data under varying state consent requirements.",
+      "src": "Holt Law",
+      "url": "https://djholtlaw.com/navigating-the-legal-and-regulatory-landscape-of-patient-consent-for-artificial-intelligence-in-healthcare/"
     },
     {
       "date": "2026-06-16",
@@ -505,6 +520,14 @@
       "desc": "Apple announced the Apple Health AI Usage Study, a virtual research study and associated app designed to evaluate trust, comprehension, and real-world health AI engagement. The study app answers health questions using trusted medical research and is conducted in collaboration with OpenEvidence. Aims to inform the responsible design of health AI experiences by examining what drives user trust, response quality, comprehension, and everyday health actions. Represents Apple's first direct-to-consumer health AI study app, testing whether grounding AI responses in trusted medical research can build user trust before broader deployment. Vendor claim: research study, not a medical device.",
       "src": "Apple / ABC News",
       "url": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/"
+    },
+    {
+      "date": "2026-11-15",
+      "cat": "Product",
+      "title": "Pravida Physician Guide: What Patients Can Do with Copilot Health, Including While It's Paused",
+      "desc": "Pravida Health published a physician-authored patient guide for Microsoft Copilot Health, explaining what the product does, what Microsoft promises, and how to prepare for a visit while the tool is temporarily unavailable during Microsoft's Copilot app transition. Notes that Copilot Health is a consumer product announced March 2026, opened in US preview May 29 for Microsoft 365 subscribers, and is temporarily unavailable while Copilot moves to a new app. Adds a patient-facing perspective from a physician on how to use consumer health AI tools during service interruptions. Vendor claim: patient guide, not a medical device.",
+      "src": "Pravida Health",
+      "url": "https://pravida.com/blog/microsoft-copilot-health-patient-guide.html"
     },
     {
       "date": "2026-11-16",
@@ -1121,6 +1144,14 @@
       "desc": "Vermont's Data Privacy and Online Surveillance Act (VDPOSA) takes effect January 1, 2028, with standalone consumer health data provisions that apply regardless of general applicability thresholds. The law prohibits geofencing within 1,850 feet of healthcare facilities, requires consent before selling consumer health data, and includes AI transparency requirements for controllers. Extends the trend of states creating health-specific privacy obligations outside HIPAA.",
       "src": "Bass, Berry & Sims",
       "url": "https://bassberry.com/news/vermonts-consumer-data-privacy-law-joins-the-national-wave/"
+    },
+    {
+      "date": "2026-06-24",
+      "cat": "Regulatory",
+      "title": "Holt Law: Navigating Legal and Regulatory Landscape of Patient Consent for AI in Healthcare",
+      "desc": "Legal analysis examining how traditional informed consent frameworks apply to AI in healthcare, covering Colorado SB 24-205 (algorithmic discrimination in critical sectors including healthcare), state AI law enforcement, and the gap between existing consent forms and AI/ML data uses. Notes that if AI renders an adverse decision against a consumer, the deployer is legally obligated to provide a detailed statement disclosing the principal reasons. Directly relevant to personal health agents that collect and process consumer health data under varying state consent requirements.",
+      "src": "Holt Law",
+      "url": "https://djholtlaw.com/navigating-the-legal-and-regulatory-landscape-of-patient-consent-for-artificial-intelligence-in-healthcare/"
     },
     {
       "date": "2026-06-16",
@@ -4117,6 +4148,18 @@
     {
       "name": "arXiv - PATHFinder Agent for Tailored Prenatal Care (Jun 9, 2026)",
       "url": "https://arxiv.org/abs/2607.24768"
+    },
+    {
+      "name": "SanoLabs - AI health assistants compared: wearable data usage (May 16, 2026)",
+      "url": "https://www.sanolabs.eu/en/blog/ai-health-assistants-wearable-data-compared"
+    },
+    {
+      "name": "Holt Law - Patient consent legal landscape for AI in healthcare (Jun 24, 2026)",
+      "url": "https://djholtlaw.com/navigating-the-legal-and-regulatory-landscape-of-patient-consent-for-artificial-intelligence-in-healthcare/"
+    },
+    {
+      "name": "Pravida Health - Microsoft Copilot Health patient guide (Nov 15, 2026)",
+      "url": "https://pravida.com/blog/microsoft-copilot-health-patient-guide.html"
     }
   ],
   "freeTierDefaults": [

@@ -218,4 +218,7 @@ var phaSourcesData = [
   {name:"Emergency Medicine Journal - AI self-triage concordance with physical triage in Amsterdam EDs (Oct 1, 2026)", url:"https://emj.bmj.com/content/43/10/606"},
   {name:"LaunchFeed / Relve - Kicker personal health agent launch (Oct 27, 2026)", url:"https://relvehq.com/launchfeed/launch/x_2115108225087590707"},
   {name:"arXiv - PATHFinder Agent for Tailored Prenatal Care (Jun 9, 2026)", url:"https://arxiv.org/abs/2607.24768"},
+  {name:"SanoLabs - AI health assistants compared: wearable data usage (May 16, 2026)", url:"https://www.sanolabs.eu/en/blog/ai-health-assistants-wearable-data-compared"},
+  {name:"Holt Law - Patient consent legal landscape for AI in healthcare (Jun 24, 2026)", url:"https://djholtlaw.com/navigating-the-legal-and-regulatory-landscape-of-patient-consent-for-artificial-intelligence-in-healthcare/"},
+  {name:"Pravida Health - Microsoft Copilot Health patient guide (Nov 15, 2026)", url:"https://pravida.com/blog/microsoft-copilot-health-patient-guide.html"},
 ];
