@@ -618,7 +618,7 @@
   ],
   "research": [
     {
-      "title": "NEJM Catalyst: Jefferson Health Abridge Deployment — Chart Closure and After-Hours Documentation",
+      "title": "NEJM Catalyst: Jefferson Health Abridge Deployment - Chart Closure and After-Hours Documentation",
       "type": "Peer-reviewed quasi-experimental study",
       "date": "Dec 9, 2026",
       "finding": "A study published in NEJM Catalyst spans 5,234 provisioned clinicians and more than 283,000 ambulatory encounters at Jefferson Health. Clinicians who used Abridge regularly closed charts 25-39% faster than non-users. After-hours documentation fell 9-17%. Clinicians with the heaviest documentation load gained the most.",
@@ -755,8 +755,7 @@
       "title": "CHOP Pediatrician Dr. Gregory Lawton on Using Abridge Assistant Across 31 Primary Care Sites",
       "desc": "Abridge published a case study with Dr. Gregory Lawton, a pediatrician and EHR medical director at Children's Hospital of Philadelphia, where primary care runs across 31 sites. Lawton describes using the Abridge Assistant to summarize charts for patients he has never met, integrating CHOP's own Local Pathways into clinical recommendations, and building a custom prompt to review labs ordered by other clinicians by retrieving the original ordering encounter's rationale. The case study is the first dedicated feature on a named CHOP physician and confirms CHOP's active use of Local Pathways in production across its primary care network.",
       "src": "Abridge",
-      "url": "https://www.abridge.com/blog/reshaping-clinical-practice-gregory-lawton",
-      "new": true
+      "url": "https://www.abridge.com/blog/reshaping-clinical-practice-gregory-lawton"
     },
     {
       "date": "2026-12-19",
@@ -773,8 +772,7 @@
       "title": "VA Details Consent and Data Retention for Abridge AI Scribes at Federal Facilities",
       "desc": "LikiWeeks reports the first operational details of Abridge's VA deployment across multiple facilities. The VA requires providers to ask veterans for verbal consent before recording; veterans can decline or opt out mid-visit without affecting care. Abridge holds audio and drafts in its cloud for up to 30 days before deletion, per a VA privacy assessment. At the Ozarks VA, 46 providers wrote more than 22,600 notes by Oct 27. Walter Reed, Minneapolis, Southern Nevada, and Greater Los Angeles VA facilities are also using the technology.",
       "src": "LikiWeeks / VA",
-      "url": "https://likiweeks.com/it-technology/va-ai-scribes-veterans-consent/",
-      "new": true
+      "url": "https://likiweeks.com/it-technology/va-ai-scribes-veterans-consent/"
     },
     {
       "date": "2026-12-09",
@@ -814,8 +812,7 @@
       "title": "JAMIA: Abridge Preferred 3-to-1 Over Nabla in OHSU Head-to-Head Evaluation",
       "desc": "A study published in JAMIA on Nov 24 and shared by Abridge on Dec 16 compared Abridge and Nabla among 100 providers over 90 days at Oregon Health & Science University across 16,479 encounters. Both tools achieved 76% note element accuracy in simulated encounters, but Abridge had higher usability scores (78.5 vs 73), lower speech recognition error rates, and was preferred 3-to-1 by clinicians. 95% of patients were neutral or positive. Scribes were used in 35.7% of visits, and total EHR time decreased ~5 minutes/day. The study is one of the few to compare two commercial scribes head-to-head within the same health system.",
       "src": "JAMIA / Clinical AI Weekly",
-      "url": "https://doi.org/10.1093/jamia/ocag192",
-      "new": true
+      "url": "https://doi.org/10.1093/jamia/ocag192"
     },
     {
       "date": "2026-12-15",
@@ -831,8 +828,7 @@
       "title": "HLTH Insights: Abridge Adds Desktop Dictation to Its Ambient AI Platform",
       "desc": "HLTH's industry insights platform published a concise analysis of Abridge's new desktop experience, noting it moves the company into more direct competition with established medical dictation vendors while giving health systems a path to consolidate standalone tools. The piece highlights that Abridge opened a waitlist for wider access to the desktop app.",
       "src": "HLTH",
-      "url": "https://hlth.com/insights/news/abridge-adds-desktop-dictation-to-its-ambient-ai-platform",
-      "new": true
+      "url": "https://hlth.com/insights/news/abridge-adds-desktop-dictation-to-its-ambient-ai-platform"
     },
     {
       "date": "2026-12-15",
@@ -945,6 +941,14 @@
       "desc": "A legal analysis on PhysEmp synthesizes six sources from the week ending Dec 1, 2026, examining the class-action lawsuits against Dayton Children's Hospital and Allegheny Health Network over Abridge AI recordings. The piece argues every ambient AI scribe rollout depends on one sentence clinicians must say before the visit starts, and that courts will test whether health systems obtained informed consent for recording, transmission, and AI training. The analysis frames patient consent as the defining legal risk for the ambient AI category.",
       "src": "PhysEmp",
       "url": "https://www.physemp.com/blog/ambient-scribes-in-court-who-asked-the-patient/"
+    },
+    {
+      "date": "2026-12-02",
+      "cat": "Competitor",
+      "title": "KLAS CEO Adam Gale: CFOs Pressuring Health Systems to Weigh Epic Native AI vs Top-Rated Scribes",
+      "desc": "KLAS Research CEO Adam Gale told the HealthSystemCIO podcast that finance leaders are pushing health systems to reconsider their loyalty to highly rated third-party ambient AI tools their clinicians like, as Epic's native AI charting tool enters limited release. Gale framed the dynamic as a tension between clinical preference and financial pressure, with CFOs questioning whether paying for standalone scribes is sustainable when the EHR vendor bundles a similar capability. The interview signals that Epic's native AI entry is shifting procurement conversations from clinical quality to cost consolidation.",
+      "src": "HealthSystemCIO",
+      "url": "https://healthsystemcio.com/2026/12/02/epic-ambient-ai-cfo-pressure/"
     },
     {
       "date": "2026-11-29",
@@ -2119,5 +2123,5 @@
       "url": "https://www.linkedin.com/posts/abridgehq_jefferson-health-nejm-catalyst-activity-7536446565645987840-SZ--"
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2027-01-02"
 }
